@@ -1,0 +1,56 @@
+{
+  "name": "Report a bug",
+  "description": "Describe a problem you can reproduce.",
+  "labels": [
+    "bug",
+    "ideas"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Please remove sensitive details and private media. This report will be public."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field0",
+      "attributes": {
+        "label": "Flux version, macOS version and Mac model"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field1",
+      "attributes": {
+        "label": "Steps to reproduce"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field2",
+      "attributes": {
+        "label": "Expected behavior"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field3",
+      "attributes": {
+        "label": "Actual behavior"
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}

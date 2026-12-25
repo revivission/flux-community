@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and community projects
+    url: https://github.com/revivission/flux-community/discussions
+    about: Ask for help or share your work with other Flux users.

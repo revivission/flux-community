@@ -1,0 +1,37 @@
+{
+  "name": "Request a feature",
+  "description": "Describe what you want to create.",
+  "labels": [
+    "feature",
+    "community-request",
+    "ideas"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Please remove sensitive details and private media. This report will be public."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field0",
+      "attributes": {
+        "label": "What are you trying to do?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field1",
+      "attributes": {
+        "label": "What would help?"
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Improve the documentation",
+  "description": "Report a missing step, incorrect example or broken link.",
+  "labels": [
+    "documentation",
+    "ideas"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Please remove sensitive details and private media. This report will be public."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field0",
+      "attributes": {
+        "label": "Page URL or patch name"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field1",
+      "attributes": {
+        "label": "What should change?"
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}
