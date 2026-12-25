@@ -121,7 +121,8 @@
         "Drift" : 0.18,
         "Gesture" : 0,
         "Return" : 0.88,
-        "Separation" : 0.32
+        "Separation" : 0.32,
+        "Touch Morph" : 1
       },
       "position" : [
         325,
