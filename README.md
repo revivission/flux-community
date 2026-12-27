@@ -8,6 +8,8 @@ Flux is a visual editor for real-time graphics, sound and interactive performanc
 
 Apple silicon with macOS 14 or later. Use Editor to create and save compositions or perform shows. Use Player to play the collection, open shared packs and export stickers. Both start silently and include **Help → Create with an Agent** for an editable handoff.
 
+[Create with a GenAI agent](https://revivission.github.io/flux-community/agent/) to compare four looping stickers, revise one detail and keep an editable project.
+
 See **Help → Sample License** for permissions to remix the examples, share projects and sell your own creative work. The included pictures, percussion and Recorded Wait reply use AI-generated material.
 
 **[Flux releases](https://github.com/revivission/flux-community/releases)** · [Get started](https://revivission.github.io/flux-community/start/) · [Patch reference](https://revivission.github.io/flux-community/generated/reference/) · [Example gallery](https://revivission.github.io/flux-community/gallery/)
