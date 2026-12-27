@@ -2,15 +2,15 @@
 
 Flux is a visual editor for real-time graphics, sound and interactive performances on macOS. Connect patches, play your compositions and learn from finished examples.
 
-## Flux 1.8 beta 1 for Mac
+## Flux 1.8 beta 2 for Mac
 
-[Download Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.1/Revivission-Flux-1.8.0-beta.1-arm64.zip) · [Download Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.1/Flux-Player-1.8.0-beta.1-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.1/SHA256SUMS) · [Beta 1 release page and installation notes](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.1)
+[Download Flux Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.2/Revivission-Flux-1.8.0-beta.2-arm64.zip) · [Download Flux Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.2/Flux-Player-1.8.0-beta.2-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.2/SHA256SUMS) · [Beta 2 release and installation notes](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2)
 
-Apple silicon with macOS 14 or later. Use Editor to create and save compositions or perform shows. Use Player to play the collection, open shared packs and export stickers. Both start silently and include **Help → Create with an Agent** for an editable handoff.
+Apple silicon with macOS 14 or later and Metal. **Flux Editor** opens editable projects, connects patches and makes shows. **Flux Player** performs examples, shared packs and loops. Both start silently. Choose **File → Examples…**, find Mercury and draw a circle on Full Pad.
 
-[Create with a GenAI agent](https://revivission.github.io/flux-community/agent/) to compare four looping stickers, revise one detail and keep an editable project.
+Upgrading from [beta 1](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.1)? Quit the earlier copies and keep them in a separate folder. The Editor ZIP still begins with `Revivission-Flux-`. Look for **Flux Editor** in Finder after unzipping. Use Open With to choose the new copy.
 
-See **Help → Sample License** for permissions to remix the examples, share projects and sell your own creative work. The included pictures, percussion and Recorded Wait reply use AI-generated material.
+[Create with a GenAI agent](https://revivission.github.io/flux-community/agent/) or open **Help → Create with an Agent** in either app. See **Help → Sample License** for remix and sharing rights and credits for AI-generated material.
 
 **[Flux releases](https://github.com/revivission/flux-community/releases)** · [Get started](https://revivission.github.io/flux-community/start/) · [Patch reference](https://revivission.github.io/flux-community/generated/reference/) · [Example gallery](https://revivission.github.io/flux-community/gallery/)
 
