@@ -2,7 +2,7 @@
 
 Flux is a visual editor for real-time graphics, sound and interactive performances on macOS. Connect patches, play your compositions and learn from finished examples.
 
-[Get started](https://revivission.github.io/flux-community/start/) · [Patch reference](https://revivission.github.io/flux-community/generated/reference/) · [Example gallery](https://revivission.github.io/flux-community/gallery/)
+**[Flux releases](https://github.com/revivission/flux-community/releases)** · [Get started](https://revivission.github.io/flux-community/start/) · [Patch reference](https://revivission.github.io/flux-community/generated/reference/) · [Example gallery](https://revivission.github.io/flux-community/gallery/)
 
 [Read the case study — We built a Mac app to practice shipping one](case-study/README.md)
 
