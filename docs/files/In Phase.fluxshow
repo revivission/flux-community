@@ -1,0 +1,5095 @@
+{
+  "bpm" : 120,
+  "cascade" : false,
+  "cues" : [
+    {
+      "fade" : {
+        "duration" : 2,
+        "style" : "Dissolve",
+        "unit" : "Beats"
+      },
+      "follow" : "Seconds",
+      "graph" : {
+        "fadeSeconds" : 0,
+        "library" : [
+
+        ],
+        "links" : [
+          {
+            "source" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "3F4A95BE-B7E0-43C3-9206-BCE50903E5F5",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "046FC210-E40F-4CF1-ACB4-770231825D35",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Landings"
+            },
+            "target" : {
+              "id" : "8F197656-3A35-4972-A93D-64CEC6701AE4",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "8F197656-3A35-4972-A93D-64CEC6701AE4",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "5AAC6FF3-AFE1-4B96-BBE5-BF2D16237948",
+              "name" : "Audio"
+            }
+          },
+          {
+            "source" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "66E5A85B-53A6-4507-995A-F9FB8DD72874",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "66E5A85B-53A6-4507-995A-F9FB8DD72874",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "C76271BE-77DD-49EE-AC23-E5C201256828",
+              "name" : "Image"
+            }
+          }
+        ],
+        "mappings" : [
+
+        ],
+        "patches" : [
+          {
+            "asset" : "TVRoZAAAAAYAAQACAeBNVHJrAAACewD\/UQMJiWgA\/1gEBAIYCACQPk4AkEFaAJBFZgCQTHKDYIA+ADyAQQA8gEUAPIBMADyQSjRagEoAgRaQTD99gEwAc5BRSoEggFEAUJBBVYFDgEEALZBKYIFmgEoACpA5TgCQQFoAkENmAJBKcoNggDkAPIBAADyAQwA8gEoAPJBMR1qATACBFpA5Un2AOQBzkFZdgSCAVgBQkENogUOAQwAtkExzgWaATAAKkDpOAJBBWgCQSGYAkE1yg2CAOgA8gEEAPIBIADyATQA8kFRaWoBUAIEWkEFlfYBBAHOQRnCBIIBGAFCQTTuBQ4BNAC2QVEaBZoBUAAqQN04AkD5aAJBFZgCQSnKDYIA3ADyAPgA8gEUAPIBKADyQVm1agFYAgRaQRTh9gEUAc5BKQ4EggEoAUJA3ToFDgDcALZBWWYFmgFYACpA5TgCQQFoAkENmAJBKcoNggDkAPIBAADyAQwA8gEoAPJBFQFqARQCBFpBKS32ASgBzkE9WgSCATwBQkEBhgUOAQAAtkEVsgWaARQAKkDpOAJBBWgCQSGYAkE1yg2CAOgA8gEEAPIBIADyATQA8kE1TWoBNAIEWkDpefYA6AHOQWWmBIIBZAFCQSDSBQ4BIAC2QTT+BZoBNAAqQN04AkD5aAJBFZgCQSnKDYIA3ADyAPgA8gEUAPIBKADyQUWZagFEAgRaQPnF9gD4Ac5BDPIEggEMAUJBKR4FDgEoALZBRUoFmgFEACpA+TgCQQVoAkEVmAJBMcoNggD4APIBBADyARQA8gEwAPJBYOVqAWACBFpBFRH2ARQBzkE1PgSCATQBQkD5agUOAPgAtkFhlgWaAWAAK\/y8ATVRyawAAAFsAkTJciyCBMgCDYJEtXIsggS0Ag2CRLlyLIIEuAINgkStciyCBKwCDYP9RAwehIACRLVyLIIEtAINgkS5ciyCBLgCDYJErXIsggSsAg2CRMlyLIIEyAINg\/y8A",
+            "colors" : {
+
+            },
+            "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+            "kind" : "MIDI File",
+            "numbers" : {
+              "Channel" : 0,
+              "Loop" : 1,
+              "Play" : 1,
+              "Position" : 0,
+              "Speed" : 1,
+              "Sync" : 0,
+              "Track" : 0
+            },
+            "position" : [
+              0,
+              0
+            ],
+            "text" : "Piano Rain.mid"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+            "kind" : "Note Rain",
+            "numbers" : {
+              "Fall" : 3.15,
+              "Ripples" : 0.86,
+              "Size" : 1.12,
+              "Spread" : 1.55,
+              "Trail" : 1.1
+            },
+            "position" : [
+              318,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "3F4A95BE-B7E0-43C3-9206-BCE50903E5F5",
+            "kind" : "MIDI Harmony",
+            "numbers" : {
+
+            },
+            "position" : [
+              318,
+              560
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "046FC210-E40F-4CF1-ACB4-770231825D35",
+            "kind" : "MIDI Notes",
+            "numbers" : {
+
+            },
+            "position" : [
+              636,
+              990
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "8F197656-3A35-4972-A93D-64CEC6701AE4",
+            "kind" : "MIDI Instrument",
+            "numbers" : {
+              "Level" : 0.42,
+              "Release" : 0.7,
+              "Spread" : 0.55,
+              "Tone" : 0.35,
+              "Voice" : 1
+            },
+            "position" : [
+              636,
+              560
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "5AAC6FF3-AFE1-4B96-BBE5-BF2D16237948",
+            "kind" : "Audio Output",
+            "numbers" : {
+
+            },
+            "position" : [
+              954,
+              560
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "66E5A85B-53A6-4507-995A-F9FB8DD72874",
+            "kind" : "Bloom",
+            "numbers" : {
+              "Intensity" : 0.4,
+              "Radius" : 8
+            },
+            "position" : [
+              636,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "C76271BE-77DD-49EE-AC23-E5C201256828",
+            "kind" : "Render",
+            "numbers" : {
+              "Glow" : 0.06
+            },
+            "position" : [
+              954,
+              0
+            ]
+          }
+        ],
+        "ports" : [
+          {
+            "direction" : "input",
+            "id" : "FBA2E087-ED0E-4878-B62B-D1156A186143",
+            "label" : "Fall",
+            "signal" : "number",
+            "socket" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Fall"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "8C2DF56F-A9B1-4042-85FA-66EF41D049CE",
+            "label" : "Trail",
+            "signal" : "number",
+            "socket" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Trail"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "1998428B-893B-4AC6-8184-671BDEA15AB9",
+            "label" : "Spread",
+            "signal" : "number",
+            "socket" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Spread"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "4C885E42-0BEA-4F24-8372-99EDF47BC6B5",
+            "label" : "Size",
+            "signal" : "number",
+            "socket" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Size"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "39D57818-0FBB-44F6-B1F0-262DEE1501C9",
+            "label" : "Ripples",
+            "signal" : "number",
+            "socket" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Ripples"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "496FC97C-208B-4CDD-9B3A-BE51F3C17C49",
+            "label" : "Level",
+            "signal" : "number",
+            "socket" : {
+              "id" : "8F197656-3A35-4972-A93D-64CEC6701AE4",
+              "name" : "Level"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "2033FC6B-5B5D-4FEE-B8FF-C33144232250",
+            "label" : "Landings",
+            "signal" : "notes",
+            "socket" : {
+              "id" : "8DF93B72-15B8-4C55-8257-2F6238D4EB4B",
+              "name" : "Landings"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "31B2451C-1957-43C6-AC72-AD2AE7315848",
+            "label" : "Speed",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Speed"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "1C2B42E6-94B3-4AA3-B000-B8CD8288F5C6",
+            "label" : "Play",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Play"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "5A92A441-E1A5-47F9-9F9D-DC7C637FE81D",
+            "label" : "Restart",
+            "signal" : "event",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Restart"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "89FC604E-B787-407F-A4F6-6569F368DED0",
+            "label" : "Position",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Position"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "18380961-F281-4CF8-B97C-0EC009492732",
+            "label" : "Loop",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Loop"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "473BCC27-751F-4037-A8FB-19EDD695DD8C",
+            "label" : "Sync",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Sync"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "AD5A0206-BC6E-46CD-8BBF-61C32EB2E722",
+            "label" : "Notes",
+            "signal" : "notes",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Notes"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "0FB54B6D-18D6-45EC-BB9E-BACD8A731DE0",
+            "label" : "Clock",
+            "signal" : "clock",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Clock"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "198847EB-098D-4719-8C81-062BBBAC8D5E",
+            "label" : "BPM",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "BPM"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "6D39900D-A4CF-43DA-A2AF-2FB113A01213",
+            "label" : "Progress",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Progress"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "52117F0D-FC29-49BF-BCF3-A466197E1D2D",
+            "label" : "Attack",
+            "signal" : "event",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Trigger"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "24EADDB2-2925-49A0-8B8C-1033D7254E19",
+            "label" : "Channel",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Channel"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "EDFA6D3A-CF68-4D15-9A8E-C553D7761B7D",
+            "label" : "Track",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7FBDF584-FE1E-4AB3-920D-EFF7AAE67F48",
+              "name" : "Track"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "E06065AC-D99C-47D3-A08E-120D8AC31355",
+            "label" : "Pitches",
+            "signal" : "series",
+            "socket" : {
+              "id" : "046FC210-E40F-4CF1-ACB4-770231825D35",
+              "name" : "Pitches"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "73FD8CBD-6BCD-48B7-B7F7-D3827F0EA0B7",
+            "label" : "Root",
+            "signal" : "number",
+            "socket" : {
+              "id" : "3F4A95BE-B7E0-43C3-9206-BCE50903E5F5",
+              "name" : "Root"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "2D24D448-A727-47D8-BF33-0C451BDD6F43",
+            "label" : "Chord",
+            "signal" : "number",
+            "socket" : {
+              "id" : "3F4A95BE-B7E0-43C3-9206-BCE50903E5F5",
+              "name" : "Chord"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "426D80CA-1D4C-45B6-8ADB-9CB9FA88CC65",
+            "label" : "Key",
+            "signal" : "number",
+            "socket" : {
+              "id" : "3F4A95BE-B7E0-43C3-9206-BCE50903E5F5",
+              "name" : "Key"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "52B24607-E0BC-4735-AE09-5EEA60C0DE2C",
+            "label" : "Scale",
+            "signal" : "number",
+            "socket" : {
+              "id" : "3F4A95BE-B7E0-43C3-9206-BCE50903E5F5",
+              "name" : "Scale"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "E9AA176C-4115-4FE6-809A-806E1D3761CE",
+            "label" : "Bloom",
+            "signal" : "number",
+            "socket" : {
+              "id" : "66E5A85B-53A6-4507-995A-F9FB8DD72874",
+              "name" : "Intensity"
+            }
+          }
+        ],
+        "presets" : [
+          {
+            "id" : "E7381B26-B2C0-4AB3-9826-6DAA90313975",
+            "name" : "First rain",
+            "values" : {
+              "@1998428B-893B-4AC6-8184-671BDEA15AB9" : {
+                "number" : {
+                  "_0" : 1.55
+                }
+              },
+              "@24EADDB2-2925-49A0-8B8C-1033D7254E19" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@31B2451C-1957-43C6-AC72-AD2AE7315848" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@39D57818-0FBB-44F6-B1F0-262DEE1501C9" : {
+                "number" : {
+                  "_0" : 0.86
+                }
+              },
+              "@4C885E42-0BEA-4F24-8372-99EDF47BC6B5" : {
+                "number" : {
+                  "_0" : 1.12
+                }
+              },
+              "@8C2DF56F-A9B1-4042-85FA-66EF41D049CE" : {
+                "number" : {
+                  "_0" : 1.1
+                }
+              },
+              "@E9AA176C-4115-4FE6-809A-806E1D3761CE" : {
+                "number" : {
+                  "_0" : 0.4
+                }
+              },
+              "@EDFA6D3A-CF68-4D15-9A8E-C553D7761B7D" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@FBA2E087-ED0E-4878-B62B-D1156A186143" : {
+                "number" : {
+                  "_0" : 3.15
+                }
+              }
+            }
+          },
+          {
+            "id" : "00E7E464-1E26-4427-8216-983E4027333C",
+            "name" : "Drizzle",
+            "values" : {
+              "@1998428B-893B-4AC6-8184-671BDEA15AB9" : {
+                "number" : {
+                  "_0" : 1.55
+                }
+              },
+              "@24EADDB2-2925-49A0-8B8C-1033D7254E19" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@31B2451C-1957-43C6-AC72-AD2AE7315848" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@39D57818-0FBB-44F6-B1F0-262DEE1501C9" : {
+                "number" : {
+                  "_0" : 0.86
+                }
+              },
+              "@4C885E42-0BEA-4F24-8372-99EDF47BC6B5" : {
+                "number" : {
+                  "_0" : 0.54
+                }
+              },
+              "@8C2DF56F-A9B1-4042-85FA-66EF41D049CE" : {
+                "number" : {
+                  "_0" : 0.32
+                }
+              },
+              "@E9AA176C-4115-4FE6-809A-806E1D3761CE" : {
+                "number" : {
+                  "_0" : 0.4
+                }
+              },
+              "@EDFA6D3A-CF68-4D15-9A8E-C553D7761B7D" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@FBA2E087-ED0E-4878-B62B-D1156A186143" : {
+                "number" : {
+                  "_0" : 1.8
+                }
+              }
+            }
+          },
+          {
+            "id" : "EE098E32-E308-4C39-A839-917FF1178C91",
+            "name" : "Long exposure",
+            "values" : {
+              "@1998428B-893B-4AC6-8184-671BDEA15AB9" : {
+                "number" : {
+                  "_0" : 1.55
+                }
+              },
+              "@24EADDB2-2925-49A0-8B8C-1033D7254E19" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@31B2451C-1957-43C6-AC72-AD2AE7315848" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@39D57818-0FBB-44F6-B1F0-262DEE1501C9" : {
+                "number" : {
+                  "_0" : 0.86
+                }
+              },
+              "@4C885E42-0BEA-4F24-8372-99EDF47BC6B5" : {
+                "number" : {
+                  "_0" : 1.36
+                }
+              },
+              "@8C2DF56F-A9B1-4042-85FA-66EF41D049CE" : {
+                "number" : {
+                  "_0" : 1.92
+                }
+              },
+              "@E9AA176C-4115-4FE6-809A-806E1D3761CE" : {
+                "number" : {
+                  "_0" : 0.4
+                }
+              },
+              "@EDFA6D3A-CF68-4D15-9A8E-C553D7761B7D" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@FBA2E087-ED0E-4878-B62B-D1156A186143" : {
+                "number" : {
+                  "_0" : 4.6
+                }
+              }
+            }
+          },
+          {
+            "id" : "1B42D6E4-E643-4571-AB13-155F7E2E3F46",
+            "name" : "Right hand",
+            "values" : {
+              "@1998428B-893B-4AC6-8184-671BDEA15AB9" : {
+                "number" : {
+                  "_0" : 1.9
+                }
+              },
+              "@24EADDB2-2925-49A0-8B8C-1033D7254E19" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@31B2451C-1957-43C6-AC72-AD2AE7315848" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@39D57818-0FBB-44F6-B1F0-262DEE1501C9" : {
+                "number" : {
+                  "_0" : 0.25
+                }
+              },
+              "@4C885E42-0BEA-4F24-8372-99EDF47BC6B5" : {
+                "number" : {
+                  "_0" : 1.12
+                }
+              },
+              "@8C2DF56F-A9B1-4042-85FA-66EF41D049CE" : {
+                "number" : {
+                  "_0" : 1.1
+                }
+              },
+              "@E9AA176C-4115-4FE6-809A-806E1D3761CE" : {
+                "number" : {
+                  "_0" : 0.4
+                }
+              },
+              "@EDFA6D3A-CF68-4D15-9A8E-C553D7761B7D" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@FBA2E087-ED0E-4878-B62B-D1156A186143" : {
+                "number" : {
+                  "_0" : 3.15
+                }
+              }
+            }
+          },
+          {
+            "id" : "91918960-6929-41D5-A25E-3977DB3370D7",
+            "name" : "Undertow",
+            "values" : {
+              "@1998428B-893B-4AC6-8184-671BDEA15AB9" : {
+                "number" : {
+                  "_0" : 0.73
+                }
+              },
+              "@24EADDB2-2925-49A0-8B8C-1033D7254E19" : {
+                "number" : {
+                  "_0" : 2
+                }
+              },
+              "@31B2451C-1957-43C6-AC72-AD2AE7315848" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@39D57818-0FBB-44F6-B1F0-262DEE1501C9" : {
+                "number" : {
+                  "_0" : 0.86
+                }
+              },
+              "@4C885E42-0BEA-4F24-8372-99EDF47BC6B5" : {
+                "number" : {
+                  "_0" : 1.8
+                }
+              },
+              "@8C2DF56F-A9B1-4042-85FA-66EF41D049CE" : {
+                "number" : {
+                  "_0" : 1.54
+                }
+              },
+              "@E9AA176C-4115-4FE6-809A-806E1D3761CE" : {
+                "number" : {
+                  "_0" : 0.4
+                }
+              },
+              "@EDFA6D3A-CF68-4D15-9A8E-C553D7761B7D" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@FBA2E087-ED0E-4878-B62B-D1156A186143" : {
+                "number" : {
+                  "_0" : 3.15
+                }
+              }
+            }
+          }
+        ],
+        "surface" : {
+          "autoPlay" : false,
+          "automation" : [
+
+          ],
+          "background" : {
+            "a" : 1,
+            "b" : 0.05,
+            "g" : 0.025,
+            "r" : 0.022
+          },
+          "color" : {
+            "a" : 1,
+            "b" : 1,
+            "g" : 0.78,
+            "r" : 0.24
+          },
+          "duration" : 16,
+          "installation" : false,
+          "instructions" : "Enable Sound at low volume and press Restart. Hear soft piano as each drop hits the water. Lower Fall to hear it sooner or drop a MIDI file to change the score.",
+          "loop" : true,
+          "saveState" : false,
+          "title" : "Piano Rain",
+          "typography" : "Rounded",
+          "widgets" : [
+            {
+              "id" : "7A0FC96C-0663-4CF4-8965-B926C1820465",
+              "kind" : "Presets",
+              "name" : "Looks"
+            },
+            {
+              "id" : "8EF8CCD9-ECDC-4E0F-9731-DAE92BC3C583",
+              "kind" : "Slider",
+              "name" : "Fall",
+              "port" : "FBA2E087-ED0E-4878-B62B-D1156A186143"
+            },
+            {
+              "id" : "FBC06DA8-22F8-480C-8943-D8835E125611",
+              "kind" : "Slider",
+              "name" : "Trail",
+              "port" : "8C2DF56F-A9B1-4042-85FA-66EF41D049CE"
+            },
+            {
+              "id" : "C150FA06-BE80-4DB9-8B43-065009BC8ACC",
+              "kind" : "Slider",
+              "name" : "Spread",
+              "port" : "1998428B-893B-4AC6-8184-671BDEA15AB9"
+            },
+            {
+              "id" : "18E6D90A-3491-477B-AFF1-DEB45FDC4A82",
+              "kind" : "Slider",
+              "name" : "Size",
+              "port" : "4C885E42-0BEA-4F24-8372-99EDF47BC6B5"
+            },
+            {
+              "id" : "25C37B87-E6B3-4841-BE0C-F07CE130DE44",
+              "kind" : "Slider",
+              "name" : "Ripples",
+              "port" : "39D57818-0FBB-44F6-B1F0-262DEE1501C9"
+            },
+            {
+              "id" : "5B6CA0DA-0D79-4AA0-8EF5-78B22D2FC370",
+              "kind" : "Slider",
+              "name" : "Level",
+              "port" : "496FC97C-208B-4CDD-9B3A-BE51F3C17C49"
+            },
+            {
+              "id" : "3133C819-25FD-4F1D-903F-497197B66D05",
+              "kind" : "Slider",
+              "name" : "Speed",
+              "port" : "31B2451C-1957-43C6-AC72-AD2AE7315848"
+            },
+            {
+              "id" : "D454DC3B-1ABA-40F5-A503-05CB9456CD80",
+              "kind" : "Slider",
+              "name" : "Play",
+              "port" : "1C2B42E6-94B3-4AA3-B000-B8CD8288F5C6"
+            },
+            {
+              "id" : "0D0E02A6-4D4C-4985-BCEF-244090ED5E7A",
+              "kind" : "Button",
+              "name" : "Restart",
+              "port" : "5A92A441-E1A5-47F9-9F9D-DC7C637FE81D"
+            },
+            {
+              "id" : "0FEA9AF3-F4BC-4EDA-A75B-EBBFC1E4206B",
+              "kind" : "Slider",
+              "name" : "Position",
+              "port" : "89FC604E-B787-407F-A4F6-6569F368DED0"
+            },
+            {
+              "id" : "39DB8018-40B1-4AE1-9496-D01C6EA1DFE2",
+              "kind" : "Slider",
+              "name" : "Loop",
+              "port" : "18380961-F281-4CF8-B97C-0EC009492732"
+            },
+            {
+              "id" : "9F5E357C-2831-4218-A385-88ADAA1B5C8E",
+              "kind" : "Slider",
+              "name" : "Sync",
+              "port" : "473BCC27-751F-4037-A8FB-19EDD695DD8C"
+            },
+            {
+              "id" : "FFCB41D4-EE3F-4D75-8FD1-F3463856A8F9",
+              "kind" : "Meter",
+              "name" : "BPM",
+              "port" : "198847EB-098D-4719-8C81-062BBBAC8D5E"
+            },
+            {
+              "id" : "1C1B7C16-489A-4532-A8AB-334DD499C1FA",
+              "kind" : "Meter",
+              "name" : "Progress",
+              "port" : "6D39900D-A4CF-43DA-A2AF-2FB113A01213"
+            },
+            {
+              "id" : "39484F3E-C21A-40C5-9A93-EDCECC22F0C8",
+              "kind" : "Slider",
+              "name" : "Channel",
+              "port" : "24EADDB2-2925-49A0-8B8C-1033D7254E19"
+            },
+            {
+              "id" : "62EFD6CF-1322-4322-A8AF-2D78D58C7529",
+              "kind" : "Slider",
+              "name" : "Track",
+              "port" : "EDFA6D3A-CF68-4D15-9A8E-C553D7761B7D"
+            },
+            {
+              "id" : "40873CC6-EE93-41BC-AF5B-8DD3549C5712",
+              "kind" : "Meter",
+              "name" : "Root",
+              "port" : "73FD8CBD-6BCD-48B7-B7F7-D3827F0EA0B7"
+            },
+            {
+              "id" : "99BECEB8-3B4E-4342-ADA4-4B8641F0C3CE",
+              "kind" : "Meter",
+              "name" : "Chord",
+              "port" : "2D24D448-A727-47D8-BF33-0C451BDD6F43"
+            },
+            {
+              "id" : "F8FA7C40-4A9C-451F-B044-083141AC97C3",
+              "kind" : "Meter",
+              "name" : "Key",
+              "port" : "426D80CA-1D4C-45B6-8ADB-9CB9FA88CC65"
+            },
+            {
+              "id" : "400305FC-27EC-4614-87B6-0B1CA36CA044",
+              "kind" : "Multitouch",
+              "name" : "Pad"
+            }
+          ]
+        },
+        "version" : 10
+      },
+      "hold" : 24,
+      "id" : "A68386D8-4F4C-4283-9F00-6353F2D3767F",
+      "name" : "Piano Rain"
+    },
+    {
+      "fade" : {
+        "duration" : 2,
+        "style" : "Dissolve",
+        "unit" : "Beats"
+      },
+      "follow" : "Seconds",
+      "graph" : {
+        "fadeSeconds" : 0,
+        "library" : [
+
+        ],
+        "links" : [
+          {
+            "source" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "256E4851-BB53-457B-AFDB-FF07951698A4",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "80A9C4A7-6507-4922-9EC3-E266AC16A01D",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "71E6D9F9-79D9-4A00-8985-212784C92EC6",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "E8B02A54-4312-4E02-94CA-25F357DED8E9",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Motes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "256E4851-BB53-457B-AFDB-FF07951698A4",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "80A9C4A7-6507-4922-9EC3-E266AC16A01D",
+              "name" : "Sine"
+            },
+            "target" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Bend"
+            }
+          },
+          {
+            "source" : {
+              "id" : "71E6D9F9-79D9-4A00-8985-212784C92EC6",
+              "name" : "Sine"
+            },
+            "target" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Orbit"
+            }
+          },
+          {
+            "source" : {
+              "id" : "E8B02A54-4312-4E02-94CA-25F357DED8E9",
+              "name" : "Cosine"
+            },
+            "target" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Tint"
+            }
+          },
+          {
+            "source" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "7613D85D-85C5-41D8-8A7E-33307FBEC47C",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "7613D85D-85C5-41D8-8A7E-33307FBEC47C",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "29D289B8-E1C7-49E8-9287-ACB9F6CD0750",
+              "name" : "Audio"
+            }
+          },
+          {
+            "source" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "E74C0F3D-9FED-4822-9D0A-051B485A76C7",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "E74C0F3D-9FED-4822-9D0A-051B485A76C7",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "065E30C9-EA85-44BD-A5E9-5957C2782A68",
+              "name" : "Image"
+            }
+          }
+        ],
+        "mappings" : [
+
+        ],
+        "patches" : [
+          {
+            "colors" : {
+
+            },
+            "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+            "kind" : "Phase Generator",
+            "numbers" : {
+              "Calibration" : 0,
+              "Difference" : 6
+            },
+            "position" : [
+              0,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+            "kind" : "Resonance Field",
+            "numbers" : {
+              "Motion" : 0.66,
+              "Rings" : 6,
+              "Spacing" : 0.52
+            },
+            "position" : [
+              636,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "256E4851-BB53-457B-AFDB-FF07951698A4",
+            "kind" : "Harmonic Divider",
+            "numbers" : {
+              "Divide" : 16
+            },
+            "position" : [
+              318,
+              0
+            ],
+            "title" : "÷ 16"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "80A9C4A7-6507-4922-9EC3-E266AC16A01D",
+            "kind" : "Harmonic Divider",
+            "numbers" : {
+              "Divide" : 4
+            },
+            "position" : [
+              318,
+              390
+            ],
+            "title" : "÷ 4"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "71E6D9F9-79D9-4A00-8985-212784C92EC6",
+            "kind" : "Harmonic Divider",
+            "numbers" : {
+              "Divide" : 32
+            },
+            "position" : [
+              318,
+              780
+            ],
+            "title" : "÷ 32"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "E8B02A54-4312-4E02-94CA-25F357DED8E9",
+            "kind" : "Harmonic Divider",
+            "numbers" : {
+              "Divide" : 128
+            },
+            "position" : [
+              318,
+              1170
+            ],
+            "title" : "÷ 128"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "7613D85D-85C5-41D8-8A7E-33307FBEC47C",
+            "kind" : "Binaural Oscillator",
+            "numbers" : {
+              "Gate" : 1,
+              "Level" : 0.12,
+              "Reference" : 200
+            },
+            "position" : [
+              318,
+              1560
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "29D289B8-E1C7-49E8-9287-ACB9F6CD0750",
+            "kind" : "Audio Output",
+            "numbers" : {
+
+            },
+            "position" : [
+              636,
+              1560
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "E74C0F3D-9FED-4822-9D0A-051B485A76C7",
+            "kind" : "Bloom",
+            "numbers" : {
+              "Intensity" : 0.13,
+              "Radius" : 8
+            },
+            "position" : [
+              954,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "065E30C9-EA85-44BD-A5E9-5957C2782A68",
+            "kind" : "Render",
+            "numbers" : {
+              "Glow" : 0.06
+            },
+            "position" : [
+              1272,
+              0
+            ]
+          }
+        ],
+        "ports" : [
+          {
+            "direction" : "input",
+            "id" : "61A42581-30AF-4AB5-80C1-84D8C450712C",
+            "label" : "Difference",
+            "signal" : "number",
+            "socket" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Difference"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "C5E6002E-C523-44B7-B144-813B6C55E310",
+            "label" : "Spacing",
+            "signal" : "number",
+            "socket" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Spacing"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "59A1791A-A5B8-4AF6-B22A-B7261A9EE1A3",
+            "label" : "Rings",
+            "signal" : "number",
+            "socket" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Rings"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "7EAFCCF6-62D7-4155-ADCF-19A04879BEE8",
+            "label" : "Motion",
+            "signal" : "number",
+            "socket" : {
+              "id" : "07126450-E356-4A4B-AB97-BA0F7A8B8AEA",
+              "name" : "Motion"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "EA262B5F-CBC3-4589-9D43-362B6ACE0DDB",
+            "label" : "Reference",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7613D85D-85C5-41D8-8A7E-33307FBEC47C",
+              "name" : "Reference"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "F454F542-0708-4014-AD59-80522D5FFEE7",
+            "label" : "Level",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7613D85D-85C5-41D8-8A7E-33307FBEC47C",
+              "name" : "Level"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "F1082A2A-2E04-4F9A-97AC-32745DA646AC",
+            "label" : "Gate",
+            "signal" : "number",
+            "socket" : {
+              "id" : "7613D85D-85C5-41D8-8A7E-33307FBEC47C",
+              "name" : "Gate"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "2CDA4E46-C00C-4B3C-8E3B-328A045E6012",
+            "label" : "Calibration",
+            "signal" : "number",
+            "socket" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Calibration"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "846846C5-35B6-4770-A655-5120243221D3",
+            "label" : "Phase",
+            "signal" : "phase",
+            "socket" : {
+              "id" : "41AEB3ED-F2F8-47B3-BB20-B7CA6D6C229F",
+              "name" : "Phase"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "115CD1E9-144D-4689-912D-8863AD1C864B",
+            "label" : "Orbit",
+            "signal" : "phase",
+            "socket" : {
+              "id" : "71E6D9F9-79D9-4A00-8985-212784C92EC6",
+              "name" : "Phase"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "6B2996E5-0C1F-462C-AFCA-147F70D58361",
+            "label" : "Tide",
+            "signal" : "number",
+            "socket" : {
+              "id" : "E8B02A54-4312-4E02-94CA-25F357DED8E9",
+              "name" : "Value"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "9F8D7CC3-D01B-4437-BC53-49F389BC1281",
+            "label" : "Bloom",
+            "signal" : "number",
+            "socket" : {
+              "id" : "E74C0F3D-9FED-4822-9D0A-051B485A76C7",
+              "name" : "Intensity"
+            }
+          }
+        ],
+        "presets" : [
+          {
+            "id" : "C9AE0BB3-C393-4B26-BFAD-B1A71E355DFC",
+            "name" : "Six hertz",
+            "values" : {
+              "@59A1791A-A5B8-4AF6-B22A-B7261A9EE1A3" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@61A42581-30AF-4AB5-80C1-84D8C450712C" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@7EAFCCF6-62D7-4155-ADCF-19A04879BEE8" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@9F8D7CC3-D01B-4437-BC53-49F389BC1281" : {
+                "number" : {
+                  "_0" : 0.13
+                }
+              },
+              "@C5E6002E-C523-44B7-B144-813B6C55E310" : {
+                "number" : {
+                  "_0" : 0.52
+                }
+              },
+              "@EA262B5F-CBC3-4589-9D43-362B6ACE0DDB" : {
+                "number" : {
+                  "_0" : 200
+                }
+              }
+            }
+          },
+          {
+            "id" : "8CA94BF6-F77C-429D-807D-F03EE242B529",
+            "name" : "Still water",
+            "values" : {
+              "@59A1791A-A5B8-4AF6-B22A-B7261A9EE1A3" : {
+                "number" : {
+                  "_0" : 4
+                }
+              },
+              "@61A42581-30AF-4AB5-80C1-84D8C450712C" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@7EAFCCF6-62D7-4155-ADCF-19A04879BEE8" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@9F8D7CC3-D01B-4437-BC53-49F389BC1281" : {
+                "number" : {
+                  "_0" : 0.13
+                }
+              },
+              "@C5E6002E-C523-44B7-B144-813B6C55E310" : {
+                "number" : {
+                  "_0" : 0.25
+                }
+              },
+              "@EA262B5F-CBC3-4589-9D43-362B6ACE0DDB" : {
+                "number" : {
+                  "_0" : 200
+                }
+              }
+            }
+          },
+          {
+            "id" : "2A51EBD3-3450-4EBC-9906-1E38BA146749",
+            "name" : "Tidal",
+            "values" : {
+              "@59A1791A-A5B8-4AF6-B22A-B7261A9EE1A3" : {
+                "number" : {
+                  "_0" : 3
+                }
+              },
+              "@61A42581-30AF-4AB5-80C1-84D8C450712C" : {
+                "number" : {
+                  "_0" : 2
+                }
+              },
+              "@7EAFCCF6-62D7-4155-ADCF-19A04879BEE8" : {
+                "number" : {
+                  "_0" : 0.94
+                }
+              },
+              "@9F8D7CC3-D01B-4437-BC53-49F389BC1281" : {
+                "number" : {
+                  "_0" : 0.13
+                }
+              },
+              "@C5E6002E-C523-44B7-B144-813B6C55E310" : {
+                "number" : {
+                  "_0" : 0.81
+                }
+              },
+              "@EA262B5F-CBC3-4589-9D43-362B6ACE0DDB" : {
+                "number" : {
+                  "_0" : 200
+                }
+              }
+            }
+          },
+          {
+            "id" : "6C832570-DA28-43A5-80B7-8E7771B0222A",
+            "name" : "Shells",
+            "values" : {
+              "@59A1791A-A5B8-4AF6-B22A-B7261A9EE1A3" : {
+                "number" : {
+                  "_0" : 8
+                }
+              },
+              "@61A42581-30AF-4AB5-80C1-84D8C450712C" : {
+                "number" : {
+                  "_0" : 4
+                }
+              },
+              "@7EAFCCF6-62D7-4155-ADCF-19A04879BEE8" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@9F8D7CC3-D01B-4437-BC53-49F389BC1281" : {
+                "number" : {
+                  "_0" : 0.13
+                }
+              },
+              "@C5E6002E-C523-44B7-B144-813B6C55E310" : {
+                "number" : {
+                  "_0" : 0.26
+                }
+              },
+              "@EA262B5F-CBC3-4589-9D43-362B6ACE0DDB" : {
+                "number" : {
+                  "_0" : 200
+                }
+              }
+            }
+          },
+          {
+            "id" : "B9E05449-0BA8-42D9-9297-849CA8BFE869",
+            "name" : "Close pair",
+            "values" : {
+              "@59A1791A-A5B8-4AF6-B22A-B7261A9EE1A3" : {
+                "number" : {
+                  "_0" : 5
+                }
+              },
+              "@61A42581-30AF-4AB5-80C1-84D8C450712C" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@7EAFCCF6-62D7-4155-ADCF-19A04879BEE8" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@9F8D7CC3-D01B-4437-BC53-49F389BC1281" : {
+                "number" : {
+                  "_0" : 0.13
+                }
+              },
+              "@C5E6002E-C523-44B7-B144-813B6C55E310" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@EA262B5F-CBC3-4589-9D43-362B6ACE0DDB" : {
+                "number" : {
+                  "_0" : 200
+                }
+              }
+            }
+          }
+        ],
+        "surface" : {
+          "autoPlay" : false,
+          "automation" : [
+
+          ],
+          "background" : {
+            "a" : 1,
+            "b" : 0.05,
+            "g" : 0.025,
+            "r" : 0.022
+          },
+          "color" : {
+            "a" : 1,
+            "b" : 0.9,
+            "g" : 0.92,
+            "r" : 0.25
+          },
+          "duration" : 16,
+          "installation" : false,
+          "instructions" : "Change Difference to move the two wave fields together. For sound, start at low volume with stereo headphones and enable Sound. Set Gate to zero to quiet the tones.",
+          "loop" : true,
+          "saveState" : false,
+          "title" : "Interference",
+          "typography" : "Rounded",
+          "widgets" : [
+            {
+              "id" : "C84202FC-2328-49F9-A123-66A302212305",
+              "kind" : "Presets",
+              "name" : "Looks"
+            },
+            {
+              "id" : "3107ACF8-CAD8-4E18-9E75-9E4BBFDE77AF",
+              "kind" : "Slider",
+              "name" : "Difference",
+              "port" : "61A42581-30AF-4AB5-80C1-84D8C450712C"
+            },
+            {
+              "id" : "28466DA7-4C94-4FBC-B3FC-CDF907DB4D8C",
+              "kind" : "Slider",
+              "name" : "Spacing",
+              "port" : "C5E6002E-C523-44B7-B144-813B6C55E310"
+            },
+            {
+              "id" : "B4CC8923-24E6-4ABE-B80B-AC4EA159EFFF",
+              "kind" : "Slider",
+              "name" : "Rings",
+              "port" : "59A1791A-A5B8-4AF6-B22A-B7261A9EE1A3"
+            },
+            {
+              "id" : "AD78229B-269E-4008-9330-C78D6815A9E7",
+              "kind" : "Slider",
+              "name" : "Motion",
+              "port" : "7EAFCCF6-62D7-4155-ADCF-19A04879BEE8"
+            },
+            {
+              "id" : "DE5E1FC8-C4F6-4919-B927-C40CB87576C2",
+              "kind" : "Slider",
+              "name" : "Reference",
+              "port" : "EA262B5F-CBC3-4589-9D43-362B6ACE0DDB"
+            },
+            {
+              "id" : "D3909E76-AC19-4A06-88E3-E03D7933E95C",
+              "kind" : "Slider",
+              "name" : "Level",
+              "port" : "F454F542-0708-4014-AD59-80522D5FFEE7"
+            },
+            {
+              "id" : "27EDDBA7-50F1-49AD-8D82-7531E6799CA8",
+              "kind" : "Slider",
+              "name" : "Gate",
+              "port" : "F1082A2A-2E04-4F9A-97AC-32745DA646AC"
+            },
+            {
+              "id" : "B4C092D5-C244-4DD7-B7B0-2D5C15EF44D0",
+              "kind" : "Slider",
+              "name" : "Calibration",
+              "port" : "2CDA4E46-C00C-4B3C-8E3B-328A045E6012"
+            },
+            {
+              "id" : "AFFDE1D4-DF58-4216-A1CA-DF1573F52E63",
+              "kind" : "Meter",
+              "name" : "Tide",
+              "port" : "6B2996E5-0C1F-462C-AFCA-147F70D58361"
+            },
+            {
+              "id" : "BC76D418-FFAE-4437-9396-DC037041CA76",
+              "kind" : "Slider",
+              "name" : "Bloom",
+              "port" : "9F8D7CC3-D01B-4437-BC53-49F389BC1281"
+            },
+            {
+              "id" : "90850A28-F6AF-479A-A8C7-0B5479F93D32",
+              "kind" : "Multitouch",
+              "name" : "Pad"
+            }
+          ]
+        },
+        "version" : 10
+      },
+      "hold" : 24,
+      "id" : "796F81C9-F19C-4AA4-9430-95E7F225426A",
+      "name" : "Interference"
+    },
+    {
+      "event" : "D7008584-F18C-4551-8743-3343411DEBDD",
+      "fade" : {
+        "duration" : 2,
+        "style" : "Dissolve",
+        "unit" : "Beats"
+      },
+      "follow" : "Event",
+      "graph" : {
+        "fadeSeconds" : 0,
+        "library" : [
+
+        ],
+        "links" : [
+          {
+            "source" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "78A407C0-6CA2-4D5A-A803-9C1E1AA41BCC",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "78A407C0-6CA2-4D5A-A803-9C1E1AA41BCC",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "C1F54D58-6642-477D-9CA0-93D0494172F6",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "299078D5-9E79-4D75-8AEB-817BDC54DAC8",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "299078D5-9E79-4D75-8AEB-817BDC54DAC8",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "03602189-E001-4514-B312-9E1ADBC97FB6",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "F4ADF003-12D3-4892-A04D-0E3EF15FE49A",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "F4ADF003-12D3-4892-A04D-0E3EF15FE49A",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "2D5EFDAC-3192-44F0-AF86-2E0D4E5ACC80",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "C1F54D58-6642-477D-9CA0-93D0494172F6",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "03602189-E001-4514-B312-9E1ADBC97FB6",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "03602189-E001-4514-B312-9E1ADBC97FB6",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "2D5EFDAC-3192-44F0-AF86-2E0D4E5ACC80",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "78A407C0-6CA2-4D5A-A803-9C1E1AA41BCC",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "8617CB1C-F391-4D66-9BD4-137CF754701F",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "299078D5-9E79-4D75-8AEB-817BDC54DAC8",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "B45E2577-3DB7-4A81-8189-2070D625F427",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "B45E2577-3DB7-4A81-8189-2070D625F427",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "C9EC5695-2169-4132-889B-C42E0B1B0AB0",
+              "name" : "Tone"
+            }
+          },
+          {
+            "source" : {
+              "id" : "299078D5-9E79-4D75-8AEB-817BDC54DAC8",
+              "name" : "Notes"
+            },
+            "target" : {
+              "id" : "C9EC5695-2169-4132-889B-C42E0B1B0AB0",
+              "name" : "Notes"
+            }
+          },
+          {
+            "source" : {
+              "id" : "C9EC5695-2169-4132-889B-C42E0B1B0AB0",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "81DE8390-0BC4-4578-9BB3-E042E80867A7",
+              "name" : "Audio"
+            }
+          },
+          {
+            "source" : {
+              "id" : "2D5EFDAC-3192-44F0-AF86-2E0D4E5ACC80",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "C11706FD-6A98-4A85-9CF8-0703B9C24E01",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "C11706FD-6A98-4A85-9CF8-0703B9C24E01",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "8A3DBCD3-A460-484D-9B44-5EEAE22A24D8",
+              "name" : "Image"
+            }
+          }
+        ],
+        "mappings" : [
+
+        ],
+        "patches" : [
+          {
+            "asset" : "TVRoZAAAAAYAAQADAeBNVHJrAAAEUwD\/UQMHoSAA\/1gEBAIYCACQPkEAsAF4eLABaXiQTEcAsAFaeLABSyiATABQgD4AAJBITQCwATx4sAEtKIBIAFCQRVMAsAEeeJBMVgCwAQ8ogEUAUJBBWQCwAQAogEwAULABDyiAQQBQkD5fALABHniwAS0ogD4AUJBMZQCwATx4sAFLKIBMAFCQSGsAsAFaeLABaSiASABQkEZBALABeHiwAWl4kENHALABWniwAUsogEMAUIBGAACQUU0AsAE8eLABLSiAUQBQkE1TALABHniQQ1YAsAEPKIBNAFCQSlkAsAEAKIBDAFCwAQ8ogEoAUJBGXwCwAR54sAEtKIBGAFCQQ2UAsAE8eLABSyiAQwBQkFFrALABWniwAWkogFEAUJBBQQCwAXh4sAFpeJA9RwCwAVp4sAFLKIA9AFCAQQAAkDpNALABPHiwAS0ogDoAUJBIUwCwAR54kD1WALABDyiASABQkERZALABACiAPQBQsAEPKIBEAFCQQV8AsAEeeLABLSiAQQBQkD1lALABPHiwAUsogD0AUJA6awCwAVp4sAFpKIA6AFCQS0EAsAF4eLABaXiQSEcAsAFaeLABSyiASABQgEsAAJBETQCwATx4sAEtKIBEAFCQQVMAsAEeeJBIVgCwAQ8ogEEAUJBPWQCwAQAogEgAULABDyiATwBQkEtfALABHniwAS0ogEsAUJBIZQCwATx4sAFLKIBIAFCQRGsAsAFaeLABaSiARABQkEpBALABeHiwAWl4kEZHALABWniwAUsogEYAUIBKAACQQ00AsAE8eLABLSiAQwBQkD9TALABHniQRlYAsAEPKIA\/AFCQPFkAsAEAKIBGAFCwAQ8ogDwAUJBKXwCwAR54sAEtKIBKAFCQRmUAsAE8eLABSyiARgBQkENrALABWniwAWkogEMAUJBDQQCwAXh4sAFpeJBRRwCwAVp4sAFLKIBRAFCAQwAAkE1NALABPHiwAS0ogE0AUJBKUwCwAR54kFFWALABDyiASgBQkEZZALABACiAUQBQsAEPKIBGAFCQQ18AsAEeeLABLSiAQwBQkFFlALABPHiwAUsogFEAUJBNawCwAVp4sAFpKIBNAFCQREEAsAF4eLABaXiQQUcAsAFaeLABSyiAQQBQgEQAAJBPTQCwATx4sAEtKIBPAFCQS1MAsAEeeJBBVgCwAQ8ogEsAUJBIWQCwAQAogEEAULABDyiASABQkERfALABHniwAS0ogEQAUJBBZQCwATx4sAFLKIBBAFCQT2sAsAFaeLABaSiATwBQkEVBALABeHiwAWl4kEFHALABWniwAUsogEEAUIBFAACQPk0AsAE8eLABLSiAPgBQkExTALABHniQQVYAsAEPKIBMAFCQSFkAsAEAKIBBAFCwAQ8ogEgAUJBFXwCwAR54sAEtKIBFAFCQQWUAsAE8eLABSyiAQQBQkD5rALABWniwAWkogD4AUP8vAE1UcmsAAADkAJEmb4RYgSYAeJEtb4JogS0AeJEmb4JogSYAgmiRK2+EWIErAHiRMm+CaIEyAHiRK2+CaIErAIJokSJvhFiBIgB4kSlvgmiBKQB4kSJvgmiBIgCCaJEpb4RYgSkAeJEwb4JogTAAeJEpb4JogSkAgmiRJG+EWIEkAHiRK2+CaIErAHiRJG+CaIEkAIJokStvhFiBKwB4kTJvgmiBMgB4kStvgmiBKwCCaJEpb4RYgSkAeJEwb4JogTAAeJEpb4JogSkAgmiRJm+EWIEmAHiRLW+CaIEtAHiRJm+CaIEmAIJo\/y8ATVRyawAAAnwAmSR4N4kkAIE5mSpCN4kqAIE5mSZ4N4kmAIE5mSpCN4kqAIE5mSR4N4kkAIE5mSpCN4kqAIE5mSZ4N4kmAEGZKkI3iSoAQZkqQjeJKgCBOZkkeDeJJACBOZkqQjeJKgCBOZkmeDeJJgCBOZkqQjeJKgCBOZkkeDeJJACBOZkqQjeJKgCBOZkmeDeJJgBBmSpCN4kqAEGZKkI3iSoAgTmZJHg3iSQAgTmZKkI3iSoAgTmZJng3iSYAgTmZKkI3iSoAgTmZJHg3iSQAgTmZKkI3iSoAgTmZJng3iSYAQZkqQjeJKgBBmSpCN4kqAIE5mSR4N4kkAIE5mSpCN4kqAIE5mSZ4N4kmAIE5mSpCN4kqAIE5mSR4N4kkAIE5mSpCN4kqAIE5mSZ4N4kmAEGZKkI3iSoAQZkqQjeJKgCBOZkkeDeJJACBOZkqQjeJKgCBOZkmeDeJJgCBOZkqQjeJKgCBOZkkeDeJJACBOZkqQjeJKgCBOZkmeDeJJgBBmSpCN4kqAEGZKkI3iSoAgTmZJHg3iSQAgTmZKkI3iSoAgTmZJng3iSYAgTmZKkI3iSoAgTmZJHg3iSQAgTmZKkI3iSoAgTmZJng3iSYAQZkqQjeJKgBBmSpCN4kqAIE5mSR4N4kkAIE5mSpCN4kqAIE5mSZ4N4kmAIE5mSpCN4kqAIE5mSR4N4kkAIE5mSpCN4kqAIE5mSZ4N4kmAEGZKkI3iSoAQZkqQjeJKgCBOZkkeDeJJACBOZkqQjeJKgCBOZkmeDeJJgCBOZkqQjeJKgCBOZkkeDeJJACBOZkqQjeJKgCBOZkmeDeJJgBBmSpCN4kqAEGZKkI3iSoAgTn\/LwA=",
+            "colors" : {
+
+            },
+            "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+            "kind" : "MIDI File",
+            "numbers" : {
+              "Loop" : 1,
+              "Play" : 1,
+              "Position" : 0,
+              "Speed" : 1,
+              "Sync" : 1
+            },
+            "position" : [
+              0,
+              0
+            ],
+            "text" : "Orchestrion.mid"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "78A407C0-6CA2-4D5A-A803-9C1E1AA41BCC",
+            "kind" : "MIDI Filter",
+            "numbers" : {
+              "Channel" : 2
+            },
+            "position" : [
+              318,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "299078D5-9E79-4D75-8AEB-817BDC54DAC8",
+            "kind" : "MIDI Filter",
+            "numbers" : {
+              "Channel" : 1
+            },
+            "position" : [
+              318,
+              590
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "F4ADF003-12D3-4892-A04D-0E3EF15FE49A",
+            "kind" : "MIDI Filter",
+            "numbers" : {
+              "Channel" : 10
+            },
+            "position" : [
+              318,
+              1180
+            ]
+          },
+          {
+            "colors" : {
+              "Color" : {
+                "a" : 1,
+                "b" : 1,
+                "g" : 0.5,
+                "r" : 0.16
+              },
+              "End" : {
+                "a" : 1,
+                "b" : 0.83,
+                "g" : 0.98,
+                "r" : 0.07
+              }
+            },
+            "id" : "C1F54D58-6642-477D-9CA0-93D0494172F6",
+            "kind" : "Note Burst",
+            "numbers" : {
+              "Life" : 4.9,
+              "Reach" : 0.74,
+              "Style" : 2
+            },
+            "position" : [
+              636,
+              0
+            ]
+          },
+          {
+            "colors" : {
+              "Color" : {
+                "a" : 1,
+                "b" : 0.96,
+                "g" : 0.18,
+                "r" : 0.67
+              },
+              "End" : {
+                "a" : 1,
+                "b" : 0.45,
+                "g" : 0.38,
+                "r" : 1
+              }
+            },
+            "id" : "03602189-E001-4514-B312-9E1ADBC97FB6",
+            "kind" : "Note Burst",
+            "numbers" : {
+              "Life" : 2.7,
+              "Light" : 0.69,
+              "Reach" : 0.65,
+              "Style" : 1
+            },
+            "position" : [
+              954,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "2D5EFDAC-3192-44F0-AF86-2E0D4E5ACC80",
+            "kind" : "Note Burst",
+            "numbers" : {
+              "Life" : 1.34,
+              "Reach" : 0.68
+            },
+            "position" : [
+              1272,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "8617CB1C-F391-4D66-9BD4-137CF754701F",
+            "kind" : "MIDI Cue",
+            "numbers" : {
+              "Channel" : 2,
+              "Note" : 36
+            },
+            "position" : [
+              636,
+              1180
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "B45E2577-3DB7-4A81-8189-2070D625F427",
+            "kind" : "MIDI Controller",
+            "numbers" : {
+              "CC" : 1,
+              "Channel" : 1,
+              "Curve" : 1
+            },
+            "position" : [
+              636,
+              590
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "C9EC5695-2169-4132-889B-C42E0B1B0AB0",
+            "kind" : "MIDI Instrument",
+            "numbers" : {
+              "Level" : 0.19,
+              "Release" : 0.38
+            },
+            "position" : [
+              954,
+              590
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "81DE8390-0BC4-4578-9BB3-E042E80867A7",
+            "kind" : "Audio Output",
+            "numbers" : {
+
+            },
+            "position" : [
+              1272,
+              590
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "C11706FD-6A98-4A85-9CF8-0703B9C24E01",
+            "kind" : "Bloom",
+            "numbers" : {
+              "Intensity" : 0.34,
+              "Radius" : 8
+            },
+            "position" : [
+              1590,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "8A3DBCD3-A460-484D-9B44-5EEAE22A24D8",
+            "kind" : "Render",
+            "numbers" : {
+              "Glow" : 0.06
+            },
+            "position" : [
+              1908,
+              0
+            ]
+          }
+        ],
+        "ports" : [
+          {
+            "direction" : "input",
+            "id" : "01542C03-1DE9-4A52-AE1A-9DBB7BA1A76F",
+            "label" : "Bass",
+            "signal" : "number",
+            "socket" : {
+              "id" : "C1F54D58-6642-477D-9CA0-93D0494172F6",
+              "name" : "Reach"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "D6F4E3AD-3A75-434C-8A61-9238146AD46C",
+            "label" : "Bass decay",
+            "signal" : "number",
+            "socket" : {
+              "id" : "C1F54D58-6642-477D-9CA0-93D0494172F6",
+              "name" : "Life"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "00610668-9E49-4B50-8D5F-0232C8D9A60B",
+            "label" : "Strings",
+            "signal" : "number",
+            "socket" : {
+              "id" : "03602189-E001-4514-B312-9E1ADBC97FB6",
+              "name" : "Reach"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "9D018D6A-D5B9-4662-B40C-B2FE5D885DF6",
+            "label" : "Strings decay",
+            "signal" : "number",
+            "socket" : {
+              "id" : "03602189-E001-4514-B312-9E1ADBC97FB6",
+              "name" : "Life"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "8B6546D3-BCB1-43A3-ADA2-7ACADDB207DE",
+            "label" : "Drums",
+            "signal" : "number",
+            "socket" : {
+              "id" : "2D5EFDAC-3192-44F0-AF86-2E0D4E5ACC80",
+              "name" : "Reach"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "8DB71BA5-4E00-46A0-BC2C-89CF45B729E1",
+            "label" : "Drums decay",
+            "signal" : "number",
+            "socket" : {
+              "id" : "2D5EFDAC-3192-44F0-AF86-2E0D4E5ACC80",
+              "name" : "Life"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "250A6C21-6BF1-4727-BB14-EE7A0A94359A",
+            "label" : "Level",
+            "signal" : "number",
+            "socket" : {
+              "id" : "C9EC5695-2169-4132-889B-C42E0B1B0AB0",
+              "name" : "Level"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "E36E6E5F-C802-4C89-A229-7C51C4D59BC9",
+            "label" : "Curve",
+            "signal" : "number",
+            "socket" : {
+              "id" : "B45E2577-3DB7-4A81-8189-2070D625F427",
+              "name" : "Curve"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "0693DF33-7A6C-4B26-B972-5487D0AAED15",
+            "label" : "Speed",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Speed"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "D5A1043C-2FBF-40BA-9244-DD4D1ACAEA0C",
+            "label" : "Play",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Play"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "3B976747-E6F3-4313-9486-36623718E66B",
+            "label" : "Restart",
+            "signal" : "event",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Restart"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "8D9AFD43-ADA3-46DD-B2E8-BC5FC5745162",
+            "label" : "Position",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Position"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "403576EC-ECF8-4234-8E07-3EC4C604D0F1",
+            "label" : "Loop",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Loop"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "A70A9890-2330-4AD0-ACD1-7BC8771866F2",
+            "label" : "Sync",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Sync"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "BE5F2018-E545-422A-8DAB-D2805097EDEF",
+            "label" : "Notes",
+            "signal" : "notes",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Notes"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "85F33596-B73C-4473-99DB-1349E66E316E",
+            "label" : "Clock",
+            "signal" : "clock",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Clock"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "648DF3A7-2FAF-492D-8A0C-5C1861F56DBB",
+            "label" : "BPM",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "BPM"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "0CB34D62-FD17-4E92-8645-8CABA0F85FE2",
+            "label" : "Progress",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Progress"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "C517B9CC-7404-4566-AA5F-318FE3AB1991",
+            "label" : "Attack",
+            "signal" : "event",
+            "socket" : {
+              "id" : "FDA0395B-75D0-4801-8E73-B6B949DA31B2",
+              "name" : "Trigger"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "D7008584-F18C-4551-8743-3343411DEBDD",
+            "label" : "Low C",
+            "signal" : "event",
+            "socket" : {
+              "id" : "8617CB1C-F391-4D66-9BD4-137CF754701F",
+              "name" : "Trigger"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "19A41A99-EC5D-45B7-94C7-F9E138DE9BC3",
+            "label" : "Bloom",
+            "signal" : "number",
+            "socket" : {
+              "id" : "C11706FD-6A98-4A85-9CF8-0703B9C24E01",
+              "name" : "Intensity"
+            }
+          }
+        ],
+        "presets" : [
+          {
+            "id" : "D58BC98E-BB89-4988-B91D-14D1C01BC660",
+            "name" : "Overture",
+            "values" : {
+              "@00610668-9E49-4B50-8D5F-0232C8D9A60B" : {
+                "number" : {
+                  "_0" : 0.65
+                }
+              },
+              "@01542C03-1DE9-4A52-AE1A-9DBB7BA1A76F" : {
+                "number" : {
+                  "_0" : 0.74
+                }
+              },
+              "@0693DF33-7A6C-4B26-B972-5487D0AAED15" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@19A41A99-EC5D-45B7-94C7-F9E138DE9BC3" : {
+                "number" : {
+                  "_0" : 0.34
+                }
+              },
+              "@8B6546D3-BCB1-43A3-ADA2-7ACADDB207DE" : {
+                "number" : {
+                  "_0" : 0.68
+                }
+              },
+              "@8DB71BA5-4E00-46A0-BC2C-89CF45B729E1" : {
+                "number" : {
+                  "_0" : 1.34
+                }
+              },
+              "@9D018D6A-D5B9-4662-B40C-B2FE5D885DF6" : {
+                "number" : {
+                  "_0" : 2.7
+                }
+              },
+              "@D6F4E3AD-3A75-434C-8A61-9238146AD46C" : {
+                "number" : {
+                  "_0" : 4.9
+                }
+              },
+              "@E36E6E5F-C802-4C89-A229-7C51C4D59BC9" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "1C49E7A2-F643-464F-BC4E-3327D0797E9F",
+            "name" : "Summits",
+            "values" : {
+              "@00610668-9E49-4B50-8D5F-0232C8D9A60B" : {
+                "number" : {
+                  "_0" : 0.14
+                }
+              },
+              "@01542C03-1DE9-4A52-AE1A-9DBB7BA1A76F" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@0693DF33-7A6C-4B26-B972-5487D0AAED15" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@19A41A99-EC5D-45B7-94C7-F9E138DE9BC3" : {
+                "number" : {
+                  "_0" : 0.34
+                }
+              },
+              "@8B6546D3-BCB1-43A3-ADA2-7ACADDB207DE" : {
+                "number" : {
+                  "_0" : 0.68
+                }
+              },
+              "@8DB71BA5-4E00-46A0-BC2C-89CF45B729E1" : {
+                "number" : {
+                  "_0" : 0.7
+                }
+              },
+              "@9D018D6A-D5B9-4662-B40C-B2FE5D885DF6" : {
+                "number" : {
+                  "_0" : 2.7
+                }
+              },
+              "@D6F4E3AD-3A75-434C-8A61-9238146AD46C" : {
+                "number" : {
+                  "_0" : 4.9
+                }
+              },
+              "@E36E6E5F-C802-4C89-A229-7C51C4D59BC9" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "E235721D-7CF7-454F-8705-98D88B76211F",
+            "name" : "Garlands",
+            "values" : {
+              "@00610668-9E49-4B50-8D5F-0232C8D9A60B" : {
+                "number" : {
+                  "_0" : 0.65
+                }
+              },
+              "@01542C03-1DE9-4A52-AE1A-9DBB7BA1A76F" : {
+                "number" : {
+                  "_0" : 0.74
+                }
+              },
+              "@0693DF33-7A6C-4B26-B972-5487D0AAED15" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@19A41A99-EC5D-45B7-94C7-F9E138DE9BC3" : {
+                "number" : {
+                  "_0" : 0.34
+                }
+              },
+              "@8B6546D3-BCB1-43A3-ADA2-7ACADDB207DE" : {
+                "number" : {
+                  "_0" : 0.3
+                }
+              },
+              "@8DB71BA5-4E00-46A0-BC2C-89CF45B729E1" : {
+                "number" : {
+                  "_0" : 1.34
+                }
+              },
+              "@9D018D6A-D5B9-4662-B40C-B2FE5D885DF6" : {
+                "number" : {
+                  "_0" : 4.7
+                }
+              },
+              "@D6F4E3AD-3A75-434C-8A61-9238146AD46C" : {
+                "number" : {
+                  "_0" : 1.2
+                }
+              },
+              "@E36E6E5F-C802-4C89-A229-7C51C4D59BC9" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "747FE304-6815-462F-9AE1-80A5480ADC63",
+            "name" : "Sparks",
+            "values" : {
+              "@00610668-9E49-4B50-8D5F-0232C8D9A60B" : {
+                "number" : {
+                  "_0" : 0.65
+                }
+              },
+              "@01542C03-1DE9-4A52-AE1A-9DBB7BA1A76F" : {
+                "number" : {
+                  "_0" : 0.74
+                }
+              },
+              "@0693DF33-7A6C-4B26-B972-5487D0AAED15" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@19A41A99-EC5D-45B7-94C7-F9E138DE9BC3" : {
+                "number" : {
+                  "_0" : 0.34
+                }
+              },
+              "@8B6546D3-BCB1-43A3-ADA2-7ACADDB207DE" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@8DB71BA5-4E00-46A0-BC2C-89CF45B729E1" : {
+                "number" : {
+                  "_0" : 2.6
+                }
+              },
+              "@9D018D6A-D5B9-4662-B40C-B2FE5D885DF6" : {
+                "number" : {
+                  "_0" : 0.67
+                }
+              },
+              "@D6F4E3AD-3A75-434C-8A61-9238146AD46C" : {
+                "number" : {
+                  "_0" : 4.9
+                }
+              },
+              "@E36E6E5F-C802-4C89-A229-7C51C4D59BC9" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "D7CB54FF-C44D-4B90-9A6A-078FD936107B",
+            "name" : "Staccato",
+            "values" : {
+              "@00610668-9E49-4B50-8D5F-0232C8D9A60B" : {
+                "number" : {
+                  "_0" : 0.65
+                }
+              },
+              "@01542C03-1DE9-4A52-AE1A-9DBB7BA1A76F" : {
+                "number" : {
+                  "_0" : 0.74
+                }
+              },
+              "@0693DF33-7A6C-4B26-B972-5487D0AAED15" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@19A41A99-EC5D-45B7-94C7-F9E138DE9BC3" : {
+                "number" : {
+                  "_0" : 0.34
+                }
+              },
+              "@8B6546D3-BCB1-43A3-ADA2-7ACADDB207DE" : {
+                "number" : {
+                  "_0" : 0.68
+                }
+              },
+              "@8DB71BA5-4E00-46A0-BC2C-89CF45B729E1" : {
+                "number" : {
+                  "_0" : 0.52
+                }
+              },
+              "@9D018D6A-D5B9-4662-B40C-B2FE5D885DF6" : {
+                "number" : {
+                  "_0" : 0.6
+                }
+              },
+              "@D6F4E3AD-3A75-434C-8A61-9238146AD46C" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@E36E6E5F-C802-4C89-A229-7C51C4D59BC9" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          }
+        ],
+        "surface" : {
+          "autoPlay" : false,
+          "automation" : [
+
+          ],
+          "background" : {
+            "a" : 1,
+            "b" : 0.05,
+            "g" : 0.025,
+            "r" : 0.022
+          },
+          "color" : {
+            "a" : 1,
+            "b" : 0.14,
+            "g" : 0.54,
+            "r" : 1
+          },
+          "duration" : 16,
+          "installation" : false,
+          "instructions" : "Raise Bass to lift the ridges, Strings to widen the ribbons and Drums to scatter the sparks. Enable Sound at low volume to hear the lead line.",
+          "loop" : true,
+          "saveState" : false,
+          "title" : "Orchestrion",
+          "typography" : "Rounded",
+          "widgets" : [
+            {
+              "id" : "1E46F974-6A24-4917-B42C-CE28497673C3",
+              "kind" : "Presets",
+              "name" : "Looks"
+            },
+            {
+              "id" : "6CE034A5-47D3-456A-8B02-7236506A0A63",
+              "kind" : "Slider",
+              "name" : "Bass",
+              "port" : "01542C03-1DE9-4A52-AE1A-9DBB7BA1A76F"
+            },
+            {
+              "id" : "F659CD24-000A-4574-9D88-A9CBDDE0CBEC",
+              "kind" : "Slider",
+              "name" : "Bass decay",
+              "port" : "D6F4E3AD-3A75-434C-8A61-9238146AD46C"
+            },
+            {
+              "id" : "D68AB5A3-0E1C-453B-9764-56F5AC0B503C",
+              "kind" : "Slider",
+              "name" : "Strings",
+              "port" : "00610668-9E49-4B50-8D5F-0232C8D9A60B"
+            },
+            {
+              "id" : "85ED0BD7-C077-4A1E-B641-38EC6158A8F6",
+              "kind" : "Slider",
+              "name" : "Strings decay",
+              "port" : "9D018D6A-D5B9-4662-B40C-B2FE5D885DF6"
+            },
+            {
+              "id" : "95135164-10EC-4238-8610-B7E8FC318A74",
+              "kind" : "Slider",
+              "name" : "Drums",
+              "port" : "8B6546D3-BCB1-43A3-ADA2-7ACADDB207DE"
+            },
+            {
+              "id" : "368B76DF-028E-44FD-8822-59585A9C02A2",
+              "kind" : "Slider",
+              "name" : "Drums decay",
+              "port" : "8DB71BA5-4E00-46A0-BC2C-89CF45B729E1"
+            },
+            {
+              "id" : "EA3C34CE-E691-4C28-AAE3-3ACD9EB6A711",
+              "kind" : "Slider",
+              "name" : "Level",
+              "port" : "250A6C21-6BF1-4727-BB14-EE7A0A94359A"
+            },
+            {
+              "id" : "8072FE21-6ECD-4CC9-8DC4-CFB3E7658BC2",
+              "kind" : "Slider",
+              "name" : "Curve",
+              "port" : "E36E6E5F-C802-4C89-A229-7C51C4D59BC9"
+            },
+            {
+              "id" : "22C1615C-6569-440E-AB37-05B2A625A021",
+              "kind" : "Slider",
+              "name" : "Speed",
+              "port" : "0693DF33-7A6C-4B26-B972-5487D0AAED15"
+            },
+            {
+              "id" : "8AD608A9-5C74-4EE5-A3CC-6961B2F22F65",
+              "kind" : "Slider",
+              "name" : "Play",
+              "port" : "D5A1043C-2FBF-40BA-9244-DD4D1ACAEA0C"
+            },
+            {
+              "id" : "C3BBE1D6-61F0-48C5-BFB8-B3832E0A1015",
+              "kind" : "Button",
+              "name" : "Restart",
+              "port" : "3B976747-E6F3-4313-9486-36623718E66B"
+            },
+            {
+              "id" : "1F011C0F-397C-48C6-BACE-285B8650D1A1",
+              "kind" : "Slider",
+              "name" : "Position",
+              "port" : "8D9AFD43-ADA3-46DD-B2E8-BC5FC5745162"
+            },
+            {
+              "id" : "B731F67B-7D84-4F94-BD7A-DD7FE2749A5D",
+              "kind" : "Slider",
+              "name" : "Loop",
+              "port" : "403576EC-ECF8-4234-8E07-3EC4C604D0F1"
+            },
+            {
+              "id" : "DCA0F123-93D3-46DF-959E-C56EF08A56CC",
+              "kind" : "Slider",
+              "name" : "Sync",
+              "port" : "A70A9890-2330-4AD0-ACD1-7BC8771866F2"
+            },
+            {
+              "id" : "FBEFD36B-9558-4F76-A8BB-1CAF1C8223C3",
+              "kind" : "Meter",
+              "name" : "BPM",
+              "port" : "648DF3A7-2FAF-492D-8A0C-5C1861F56DBB"
+            },
+            {
+              "id" : "8DFC0851-F7E0-4748-A179-CD5155939C99",
+              "kind" : "Meter",
+              "name" : "Progress",
+              "port" : "0CB34D62-FD17-4E92-8645-8CABA0F85FE2"
+            },
+            {
+              "id" : "62120DF2-6A26-4D79-AAB0-F0111EA70898",
+              "kind" : "Slider",
+              "name" : "Bloom",
+              "port" : "19A41A99-EC5D-45B7-94C7-F9E138DE9BC3"
+            },
+            {
+              "id" : "7E699C23-37ED-4194-B1F8-55FFCFD6CF66",
+              "kind" : "Multitouch",
+              "name" : "Pad"
+            }
+          ]
+        },
+        "version" : 10
+      },
+      "hold" : 24,
+      "id" : "6C5FADAF-886B-4D59-A9D4-66793C786307",
+      "name" : "Orchestrion"
+    },
+    {
+      "fade" : {
+        "duration" : 2,
+        "style" : "Dissolve",
+        "unit" : "Beats"
+      },
+      "follow" : "Seconds",
+      "graph" : {
+        "fadeSeconds" : 0,
+        "library" : [
+
+        ],
+        "links" : [
+          {
+            "source" : {
+              "id" : "D3458340-CB60-4939-BC6C-4242EC77D1A0",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "08A702B2-8B31-4953-8B3A-56B7C7C81973",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "08A702B2-8B31-4953-8B3A-56B7C7C81973",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "A1893B0C-9093-4757-B0B0-3E1CA6C41D6B",
+              "name" : "Audio"
+            }
+          },
+          {
+            "source" : {
+              "id" : "08A702B2-8B31-4953-8B3A-56B7C7C81973",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "26C214E8-13A0-4E73-A6BD-4A47A8868844",
+              "name" : "Audio"
+            }
+          },
+          {
+            "source" : {
+              "id" : "26C214E8-13A0-4E73-A6BD-4A47A8868844",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "FD854EE2-2A47-4D23-9588-89BBEF29AD7F",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "FD854EE2-2A47-4D23-9588-89BBEF29AD7F",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "7A6DCA6E-A8B5-407A-AAAB-C66BB220B705",
+              "name" : "Image"
+            }
+          }
+        ],
+        "mappings" : [
+
+        ],
+        "patches" : [
+          {
+            "colors" : {
+
+            },
+            "id" : "D3458340-CB60-4939-BC6C-4242EC77D1A0",
+            "kind" : "Phase Generator",
+            "numbers" : {
+              "Calibration" : 0,
+              "Difference" : 0.8
+            },
+            "position" : [
+              0,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "08A702B2-8B31-4953-8B3A-56B7C7C81973",
+            "kind" : "Binaural Oscillator",
+            "numbers" : {
+              "Gate" : 1,
+              "Level" : 0.12,
+              "Reference" : 200
+            },
+            "position" : [
+              318,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "A1893B0C-9093-4757-B0B0-3E1CA6C41D6B",
+            "kind" : "Audio Output",
+            "numbers" : {
+
+            },
+            "position" : [
+              636,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "26C214E8-13A0-4E73-A6BD-4A47A8868844",
+            "kind" : "Phase Scope",
+            "numbers" : {
+              "Copies" : 6,
+              "Depth" : 0.65,
+              "Gain" : 14,
+              "Stroke" : 1.2
+            },
+            "position" : [
+              636,
+              380
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "FD854EE2-2A47-4D23-9588-89BBEF29AD7F",
+            "kind" : "Bloom",
+            "numbers" : {
+              "Intensity" : 0.62,
+              "Radius" : 8
+            },
+            "position" : [
+              954,
+              380
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "7A6DCA6E-A8B5-407A-AAAB-C66BB220B705",
+            "kind" : "Render",
+            "numbers" : {
+              "Glow" : 0.06
+            },
+            "position" : [
+              1272,
+              380
+            ]
+          }
+        ],
+        "ports" : [
+          {
+            "direction" : "input",
+            "id" : "A7E8998B-6418-4A06-A78A-E404F1FACAA1",
+            "label" : "Reference",
+            "signal" : "number",
+            "socket" : {
+              "id" : "08A702B2-8B31-4953-8B3A-56B7C7C81973",
+              "name" : "Reference"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "8D1D0720-6E4C-4DCE-B80E-A191616B0508",
+            "label" : "Level",
+            "signal" : "number",
+            "socket" : {
+              "id" : "08A702B2-8B31-4953-8B3A-56B7C7C81973",
+              "name" : "Level"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "6905AB66-FDBA-40D4-9FCA-17BE3B512786",
+            "label" : "Gate",
+            "signal" : "number",
+            "socket" : {
+              "id" : "08A702B2-8B31-4953-8B3A-56B7C7C81973",
+              "name" : "Gate"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "B4D8AB8E-036E-420D-85C7-70618A4E024F",
+            "label" : "Calibration",
+            "signal" : "number",
+            "socket" : {
+              "id" : "D3458340-CB60-4939-BC6C-4242EC77D1A0",
+              "name" : "Calibration"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "F9543DD3-E132-4E28-910C-63C48EE7A89C",
+            "label" : "Difference",
+            "signal" : "number",
+            "socket" : {
+              "id" : "D3458340-CB60-4939-BC6C-4242EC77D1A0",
+              "name" : "Difference"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "87DDC588-3B1F-44DF-921A-6F726E779594",
+            "label" : "Gain",
+            "signal" : "number",
+            "socket" : {
+              "id" : "26C214E8-13A0-4E73-A6BD-4A47A8868844",
+              "name" : "Gain"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "45C987DE-B89F-4DCD-B2DC-0677B2B48C00",
+            "label" : "Depth",
+            "signal" : "number",
+            "socket" : {
+              "id" : "26C214E8-13A0-4E73-A6BD-4A47A8868844",
+              "name" : "Depth"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "405FD0D8-80CB-425C-946D-96752AEC10C2",
+            "label" : "Copies",
+            "signal" : "number",
+            "socket" : {
+              "id" : "26C214E8-13A0-4E73-A6BD-4A47A8868844",
+              "name" : "Copies"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "D0CD05D7-7A77-4203-9A33-2237321B6A3E",
+            "label" : "Stroke",
+            "signal" : "number",
+            "socket" : {
+              "id" : "26C214E8-13A0-4E73-A6BD-4A47A8868844",
+              "name" : "Stroke"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "03D4C2D1-3093-4561-A543-6CC9E93E1DC8",
+            "label" : "Phase",
+            "signal" : "phase",
+            "socket" : {
+              "id" : "D3458340-CB60-4939-BC6C-4242EC77D1A0",
+              "name" : "Phase"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "C28DE84A-4866-4C6D-A480-B0A8D0DFF70E",
+            "label" : "Bloom",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FD854EE2-2A47-4D23-9588-89BBEF29AD7F",
+              "name" : "Intensity"
+            }
+          }
+        ],
+        "presets" : [
+          {
+            "id" : "1CE5538B-5EAC-4074-A977-59FA5AC72B54",
+            "name" : "Prism",
+            "values" : {
+              "@405FD0D8-80CB-425C-946D-96752AEC10C2" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@45C987DE-B89F-4DCD-B2DC-0677B2B48C00" : {
+                "number" : {
+                  "_0" : 0.65
+                }
+              },
+              "@87DDC588-3B1F-44DF-921A-6F726E779594" : {
+                "number" : {
+                  "_0" : 14
+                }
+              },
+              "@A7E8998B-6418-4A06-A78A-E404F1FACAA1" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@C28DE84A-4866-4C6D-A480-B0A8D0DFF70E" : {
+                "number" : {
+                  "_0" : 0.62
+                }
+              },
+              "@D0CD05D7-7A77-4203-9A33-2237321B6A3E" : {
+                "number" : {
+                  "_0" : 1.2
+                }
+              },
+              "@F9543DD3-E132-4E28-910C-63C48EE7A89C" : {
+                "number" : {
+                  "_0" : 0.8
+                }
+              }
+            }
+          },
+          {
+            "id" : "E87BC7AD-7BE7-4097-8A95-CB01EF306680",
+            "name" : "Scope",
+            "values" : {
+              "@405FD0D8-80CB-425C-946D-96752AEC10C2" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@45C987DE-B89F-4DCD-B2DC-0677B2B48C00" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@87DDC588-3B1F-44DF-921A-6F726E779594" : {
+                "number" : {
+                  "_0" : 14
+                }
+              },
+              "@A7E8998B-6418-4A06-A78A-E404F1FACAA1" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@C28DE84A-4866-4C6D-A480-B0A8D0DFF70E" : {
+                "number" : {
+                  "_0" : 0.62
+                }
+              },
+              "@D0CD05D7-7A77-4203-9A33-2237321B6A3E" : {
+                "number" : {
+                  "_0" : 1.2
+                }
+              },
+              "@F9543DD3-E132-4E28-910C-63C48EE7A89C" : {
+                "number" : {
+                  "_0" : 0.26
+                }
+              }
+            }
+          },
+          {
+            "id" : "B563AE1F-9D9A-4990-95E2-E9892D5327FC",
+            "name" : "Helix",
+            "values" : {
+              "@405FD0D8-80CB-425C-946D-96752AEC10C2" : {
+                "number" : {
+                  "_0" : 10
+                }
+              },
+              "@45C987DE-B89F-4DCD-B2DC-0677B2B48C00" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@87DDC588-3B1F-44DF-921A-6F726E779594" : {
+                "number" : {
+                  "_0" : 14
+                }
+              },
+              "@A7E8998B-6418-4A06-A78A-E404F1FACAA1" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@C28DE84A-4866-4C6D-A480-B0A8D0DFF70E" : {
+                "number" : {
+                  "_0" : 0.62
+                }
+              },
+              "@D0CD05D7-7A77-4203-9A33-2237321B6A3E" : {
+                "number" : {
+                  "_0" : 1.2
+                }
+              },
+              "@F9543DD3-E132-4E28-910C-63C48EE7A89C" : {
+                "number" : {
+                  "_0" : 0.43
+                }
+              }
+            }
+          },
+          {
+            "id" : "94BDC360-D850-4F01-A32D-7FDEDED4D00F",
+            "name" : "Silk",
+            "values" : {
+              "@405FD0D8-80CB-425C-946D-96752AEC10C2" : {
+                "number" : {
+                  "_0" : 12
+                }
+              },
+              "@45C987DE-B89F-4DCD-B2DC-0677B2B48C00" : {
+                "number" : {
+                  "_0" : 0.48
+                }
+              },
+              "@87DDC588-3B1F-44DF-921A-6F726E779594" : {
+                "number" : {
+                  "_0" : 14
+                }
+              },
+              "@A7E8998B-6418-4A06-A78A-E404F1FACAA1" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@C28DE84A-4866-4C6D-A480-B0A8D0DFF70E" : {
+                "number" : {
+                  "_0" : 0.62
+                }
+              },
+              "@D0CD05D7-7A77-4203-9A33-2237321B6A3E" : {
+                "number" : {
+                  "_0" : 0.53
+                }
+              },
+              "@F9543DD3-E132-4E28-910C-63C48EE7A89C" : {
+                "number" : {
+                  "_0" : 0.8
+                }
+              }
+            }
+          },
+          {
+            "id" : "F87B2ED5-455E-4F9A-B0AE-7C7ED9EA9268",
+            "name" : "Orbit",
+            "values" : {
+              "@405FD0D8-80CB-425C-946D-96752AEC10C2" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@45C987DE-B89F-4DCD-B2DC-0677B2B48C00" : {
+                "number" : {
+                  "_0" : 0.93
+                }
+              },
+              "@87DDC588-3B1F-44DF-921A-6F726E779594" : {
+                "number" : {
+                  "_0" : 10
+                }
+              },
+              "@A7E8998B-6418-4A06-A78A-E404F1FACAA1" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@C28DE84A-4866-4C6D-A480-B0A8D0DFF70E" : {
+                "number" : {
+                  "_0" : 0.62
+                }
+              },
+              "@D0CD05D7-7A77-4203-9A33-2237321B6A3E" : {
+                "number" : {
+                  "_0" : 1.2
+                }
+              },
+              "@F9543DD3-E132-4E28-910C-63C48EE7A89C" : {
+                "number" : {
+                  "_0" : 0.12
+                }
+              }
+            }
+          }
+        ],
+        "surface" : {
+          "autoPlay" : false,
+          "automation" : [
+
+          ],
+          "background" : {
+            "a" : 1,
+            "b" : 0.05,
+            "g" : 0.025,
+            "r" : 0.022
+          },
+          "color" : {
+            "a" : 1,
+            "b" : 1,
+            "g" : 0.58,
+            "r" : 0.68
+          },
+          "duration" : 16,
+          "installation" : false,
+          "instructions" : "Choose Scope to plot the left channel across and the right channel up. Change Difference slowly. Try Helix to see copies of that same trace in depth.",
+          "loop" : true,
+          "saveState" : false,
+          "title" : "Lissajous",
+          "typography" : "Rounded",
+          "widgets" : [
+            {
+              "id" : "4402DC7D-6D14-45D9-8B0F-3411FF52B40B",
+              "kind" : "Presets",
+              "name" : "Looks"
+            },
+            {
+              "id" : "A76B7117-8EF5-4CFF-B11E-28A4F15FD2BA",
+              "kind" : "Slider",
+              "name" : "Reference",
+              "port" : "A7E8998B-6418-4A06-A78A-E404F1FACAA1"
+            },
+            {
+              "id" : "92726C1A-E23C-4C98-8AF1-A97DF40525D0",
+              "kind" : "Slider",
+              "name" : "Level",
+              "port" : "8D1D0720-6E4C-4DCE-B80E-A191616B0508"
+            },
+            {
+              "id" : "8F41E930-3CCA-45D7-A056-96D332CE98DB",
+              "kind" : "Slider",
+              "name" : "Gate",
+              "port" : "6905AB66-FDBA-40D4-9FCA-17BE3B512786"
+            },
+            {
+              "id" : "F35F973B-85DA-44D2-913F-7149E3DDE7D5",
+              "kind" : "Slider",
+              "name" : "Calibration",
+              "port" : "B4D8AB8E-036E-420D-85C7-70618A4E024F"
+            },
+            {
+              "id" : "6A231226-3775-4739-9ABF-552CDEAD02F3",
+              "kind" : "Slider",
+              "name" : "Difference",
+              "port" : "F9543DD3-E132-4E28-910C-63C48EE7A89C"
+            },
+            {
+              "id" : "F6F3C490-6A90-4FE5-A525-E39A80CCFC2E",
+              "kind" : "Slider",
+              "name" : "Gain",
+              "port" : "87DDC588-3B1F-44DF-921A-6F726E779594"
+            },
+            {
+              "id" : "96049809-DCA4-4B23-875D-C92AE8F604E5",
+              "kind" : "Slider",
+              "name" : "Depth",
+              "port" : "45C987DE-B89F-4DCD-B2DC-0677B2B48C00"
+            },
+            {
+              "id" : "7EB503F2-2931-425D-9C91-1F0C50553762",
+              "kind" : "Slider",
+              "name" : "Copies",
+              "port" : "405FD0D8-80CB-425C-946D-96752AEC10C2"
+            },
+            {
+              "id" : "F0D8F607-E5CC-48C4-9733-EED84192C52B",
+              "kind" : "Slider",
+              "name" : "Stroke",
+              "port" : "D0CD05D7-7A77-4203-9A33-2237321B6A3E"
+            },
+            {
+              "id" : "400930F8-BE44-41A0-AF9F-4C2BDAA06917",
+              "kind" : "Slider",
+              "name" : "Bloom",
+              "port" : "C28DE84A-4866-4C6D-A480-B0A8D0DFF70E"
+            },
+            {
+              "id" : "BE385285-5EB5-4F98-B021-4C7C00480023",
+              "kind" : "Multitouch",
+              "name" : "Pad"
+            }
+          ]
+        },
+        "version" : 10
+      },
+      "hold" : 24,
+      "id" : "5353D354-6E78-48BE-8DB3-289161E29360",
+      "name" : "Lissajous"
+    },
+    {
+      "fade" : {
+        "duration" : 2,
+        "style" : "Dissolve",
+        "unit" : "Beats"
+      },
+      "follow" : "Seconds",
+      "graph" : {
+        "fadeSeconds" : 0,
+        "library" : [
+
+        ],
+        "links" : [
+          {
+            "source" : {
+              "id" : "776B7DB7-BF41-4964-835C-F7D8A856F03E",
+              "name" : "Local X"
+            },
+            "target" : {
+              "id" : "016AC3D9-520B-4B02-90FC-65CF11A63F87",
+              "name" : "reach"
+            }
+          },
+          {
+            "source" : {
+              "id" : "776B7DB7-BF41-4964-835C-F7D8A856F03E",
+              "name" : "Local Y"
+            },
+            "target" : {
+              "id" : "016AC3D9-520B-4B02-90FC-65CF11A63F87",
+              "name" : "height"
+            }
+          },
+          {
+            "source" : {
+              "id" : "776B7DB7-BF41-4964-835C-F7D8A856F03E",
+              "name" : "Down"
+            },
+            "target" : {
+              "id" : "016AC3D9-520B-4B02-90FC-65CF11A63F87",
+              "name" : "active"
+            }
+          },
+          {
+            "source" : {
+              "id" : "016AC3D9-520B-4B02-90FC-65CF11A63F87",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "455CA7FD-5256-4D65-9A26-5F4F4E2DDD69",
+              "name" : "Frequency"
+            }
+          },
+          {
+            "source" : {
+              "id" : "776B7DB7-BF41-4964-835C-F7D8A856F03E",
+              "name" : "Down"
+            },
+            "target" : {
+              "id" : "455CA7FD-5256-4D65-9A26-5F4F4E2DDD69",
+              "name" : "Gate"
+            }
+          },
+          {
+            "source" : {
+              "id" : "016AC3D9-520B-4B02-90FC-65CF11A63F87",
+              "name" : "Y"
+            },
+            "target" : {
+              "id" : "B084E109-19C8-4546-B237-F19809AECAD5",
+              "name" : "Value"
+            }
+          },
+          {
+            "source" : {
+              "id" : "B084E109-19C8-4546-B237-F19809AECAD5",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Voice 1"
+            }
+          },
+          {
+            "source" : {
+              "id" : "455CA7FD-5256-4D65-9A26-5F4F4E2DDD69",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "E560F448-F122-4265-92B1-9F368E12E01F",
+              "name" : "A"
+            }
+          },
+          {
+            "source" : {
+              "id" : "3B6FE2E4-7092-440E-9A9F-69A0480CE83A",
+              "name" : "Local X"
+            },
+            "target" : {
+              "id" : "C454A785-240A-4FF5-9666-C27AEC2DE479",
+              "name" : "reach"
+            }
+          },
+          {
+            "source" : {
+              "id" : "3B6FE2E4-7092-440E-9A9F-69A0480CE83A",
+              "name" : "Local Y"
+            },
+            "target" : {
+              "id" : "C454A785-240A-4FF5-9666-C27AEC2DE479",
+              "name" : "height"
+            }
+          },
+          {
+            "source" : {
+              "id" : "3B6FE2E4-7092-440E-9A9F-69A0480CE83A",
+              "name" : "Down"
+            },
+            "target" : {
+              "id" : "C454A785-240A-4FF5-9666-C27AEC2DE479",
+              "name" : "active"
+            }
+          },
+          {
+            "source" : {
+              "id" : "C454A785-240A-4FF5-9666-C27AEC2DE479",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "9B0C471A-AEF9-4ACE-B5FB-6D11A78E2E27",
+              "name" : "Frequency"
+            }
+          },
+          {
+            "source" : {
+              "id" : "3B6FE2E4-7092-440E-9A9F-69A0480CE83A",
+              "name" : "Down"
+            },
+            "target" : {
+              "id" : "9B0C471A-AEF9-4ACE-B5FB-6D11A78E2E27",
+              "name" : "Gate"
+            }
+          },
+          {
+            "source" : {
+              "id" : "C454A785-240A-4FF5-9666-C27AEC2DE479",
+              "name" : "Y"
+            },
+            "target" : {
+              "id" : "ADE65046-AD97-4E83-BE8E-0CD827C6F302",
+              "name" : "Value"
+            }
+          },
+          {
+            "source" : {
+              "id" : "ADE65046-AD97-4E83-BE8E-0CD827C6F302",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Voice 2"
+            }
+          },
+          {
+            "source" : {
+              "id" : "9B0C471A-AEF9-4ACE-B5FB-6D11A78E2E27",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "E560F448-F122-4265-92B1-9F368E12E01F",
+              "name" : "B"
+            }
+          },
+          {
+            "source" : {
+              "id" : "A1D0CFAF-E018-4A5F-B59B-60909FC3E2C6",
+              "name" : "Local X"
+            },
+            "target" : {
+              "id" : "3B8A8BEA-57AF-4CBC-8B63-B949F7D81ECB",
+              "name" : "reach"
+            }
+          },
+          {
+            "source" : {
+              "id" : "A1D0CFAF-E018-4A5F-B59B-60909FC3E2C6",
+              "name" : "Local Y"
+            },
+            "target" : {
+              "id" : "3B8A8BEA-57AF-4CBC-8B63-B949F7D81ECB",
+              "name" : "height"
+            }
+          },
+          {
+            "source" : {
+              "id" : "A1D0CFAF-E018-4A5F-B59B-60909FC3E2C6",
+              "name" : "Down"
+            },
+            "target" : {
+              "id" : "3B8A8BEA-57AF-4CBC-8B63-B949F7D81ECB",
+              "name" : "active"
+            }
+          },
+          {
+            "source" : {
+              "id" : "3B8A8BEA-57AF-4CBC-8B63-B949F7D81ECB",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "424AE050-312E-4D99-9588-B626AD6243CF",
+              "name" : "Frequency"
+            }
+          },
+          {
+            "source" : {
+              "id" : "A1D0CFAF-E018-4A5F-B59B-60909FC3E2C6",
+              "name" : "Down"
+            },
+            "target" : {
+              "id" : "424AE050-312E-4D99-9588-B626AD6243CF",
+              "name" : "Gate"
+            }
+          },
+          {
+            "source" : {
+              "id" : "3B8A8BEA-57AF-4CBC-8B63-B949F7D81ECB",
+              "name" : "Y"
+            },
+            "target" : {
+              "id" : "C17BB19D-9327-45E5-9468-8597C0771211",
+              "name" : "Value"
+            }
+          },
+          {
+            "source" : {
+              "id" : "C17BB19D-9327-45E5-9468-8597C0771211",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Voice 3"
+            }
+          },
+          {
+            "source" : {
+              "id" : "424AE050-312E-4D99-9588-B626AD6243CF",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "E560F448-F122-4265-92B1-9F368E12E01F",
+              "name" : "C"
+            }
+          },
+          {
+            "source" : {
+              "id" : "64E38997-0263-4F9D-B545-9903E7D20C0E",
+              "name" : "Local X"
+            },
+            "target" : {
+              "id" : "C24FE830-CF1C-4DAE-9C5D-77DAC8DEB0C3",
+              "name" : "reach"
+            }
+          },
+          {
+            "source" : {
+              "id" : "64E38997-0263-4F9D-B545-9903E7D20C0E",
+              "name" : "Local Y"
+            },
+            "target" : {
+              "id" : "C24FE830-CF1C-4DAE-9C5D-77DAC8DEB0C3",
+              "name" : "height"
+            }
+          },
+          {
+            "source" : {
+              "id" : "64E38997-0263-4F9D-B545-9903E7D20C0E",
+              "name" : "Down"
+            },
+            "target" : {
+              "id" : "C24FE830-CF1C-4DAE-9C5D-77DAC8DEB0C3",
+              "name" : "active"
+            }
+          },
+          {
+            "source" : {
+              "id" : "C24FE830-CF1C-4DAE-9C5D-77DAC8DEB0C3",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "68B4FC0D-5355-42C6-8037-253C5306169B",
+              "name" : "Frequency"
+            }
+          },
+          {
+            "source" : {
+              "id" : "64E38997-0263-4F9D-B545-9903E7D20C0E",
+              "name" : "Down"
+            },
+            "target" : {
+              "id" : "68B4FC0D-5355-42C6-8037-253C5306169B",
+              "name" : "Gate"
+            }
+          },
+          {
+            "source" : {
+              "id" : "C24FE830-CF1C-4DAE-9C5D-77DAC8DEB0C3",
+              "name" : "Y"
+            },
+            "target" : {
+              "id" : "2C8232DF-326D-41C3-953E-83CC5FEC287C",
+              "name" : "Value"
+            }
+          },
+          {
+            "source" : {
+              "id" : "2C8232DF-326D-41C3-953E-83CC5FEC287C",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Voice 4"
+            }
+          },
+          {
+            "source" : {
+              "id" : "68B4FC0D-5355-42C6-8037-253C5306169B",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "E560F448-F122-4265-92B1-9F368E12E01F",
+              "name" : "D"
+            }
+          },
+          {
+            "source" : {
+              "id" : "E3F38F85-6BC1-465D-A431-CA2F8226CBC1",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "0143A882-C27A-4AA2-A60C-D78243BACA6B",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "0143A882-C27A-4AA2-A60C-D78243BACA6B",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Orbit"
+            }
+          },
+          {
+            "source" : {
+              "id" : "0143A882-C27A-4AA2-A60C-D78243BACA6B",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "D5E3BCCE-E3D8-4557-BE00-61DED313691D",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "E560F448-F122-4265-92B1-9F368E12E01F",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "D5E3BCCE-E3D8-4557-BE00-61DED313691D",
+              "name" : "Audio"
+            }
+          },
+          {
+            "source" : {
+              "id" : "D5E3BCCE-E3D8-4557-BE00-61DED313691D",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "E59C473A-11D2-4953-8CD9-547EFFCCE179",
+              "name" : "Audio"
+            }
+          },
+          {
+            "source" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "CF75B6E1-ABF7-4EB8-9641-295A93616EA3",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "CF75B6E1-ABF7-4EB8-9641-295A93616EA3",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "9CDFBB93-8FF8-42F4-B48E-B162D7743721",
+              "name" : "Image"
+            }
+          }
+        ],
+        "mappings" : [
+
+        ],
+        "patches" : [
+          {
+            "colors" : {
+
+            },
+            "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+            "kind" : "Harmonic Garden",
+            "numbers" : {
+              "Motion" : 0.66,
+              "Petals" : 5,
+              "Spread" : 0.62
+            },
+            "position" : [
+              1272,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "E560F448-F122-4265-92B1-9F368E12E01F",
+            "kind" : "Audio Mixer",
+            "numbers" : {
+              "Level" : 0.6
+            },
+            "position" : [
+              1272,
+              690
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "E3F38F85-6BC1-465D-A431-CA2F8226CBC1",
+            "kind" : "Phase Generator",
+            "numbers" : {
+              "Difference" : 1
+            },
+            "position" : [
+              636,
+              2260
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "D5E3BCCE-E3D8-4557-BE00-61DED313691D",
+            "kind" : "Spatial Orbit",
+            "numbers" : {
+              "Height" : 0
+            },
+            "position" : [
+              1590,
+              690
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "E59C473A-11D2-4953-8CD9-547EFFCCE179",
+            "kind" : "Audio Output",
+            "numbers" : {
+
+            },
+            "position" : [
+              1908,
+              690
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "776B7DB7-BF41-4964-835C-F7D8A856F03E",
+            "kind" : "Player Corner",
+            "numbers" : {
+              "Player" : 0
+            },
+            "position" : [
+              0,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "016AC3D9-520B-4B02-90FC-65CF11A63F87",
+            "kind" : "Expression",
+            "numbers" : {
+
+            },
+            "position" : [
+              318,
+              0
+            ],
+            "text" : "110 * (1 + floor(reach * 3.99) \/ 4), active * (1 - height * 0.76)"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "455CA7FD-5256-4D65-9A26-5F4F4E2DDD69",
+            "kind" : "Oscillator",
+            "numbers" : {
+              "Level" : 0.085,
+              "Release" : 0.46,
+              "Tone" : 0.13
+            },
+            "position" : [
+              636,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "B084E109-19C8-4546-B237-F19809AECAD5",
+            "kind" : "Smooth",
+            "numbers" : {
+              "Seconds" : 0.14
+            },
+            "position" : [
+              954,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "3B6FE2E4-7092-440E-9A9F-69A0480CE83A",
+            "kind" : "Player Corner",
+            "numbers" : {
+              "Player" : 1
+            },
+            "position" : [
+              0,
+              560
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "C454A785-240A-4FF5-9666-C27AEC2DE479",
+            "kind" : "Expression",
+            "numbers" : {
+
+            },
+            "position" : [
+              318,
+              560
+            ],
+            "text" : "165 * (1 + floor(reach * 3.99) \/ 4), active * (1 - height * 0.76)"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "9B0C471A-AEF9-4ACE-B5FB-6D11A78E2E27",
+            "kind" : "Oscillator",
+            "numbers" : {
+              "Level" : 0.085,
+              "Release" : 0.46,
+              "Tone" : 0.13
+            },
+            "position" : [
+              636,
+              560
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "ADE65046-AD97-4E83-BE8E-0CD827C6F302",
+            "kind" : "Smooth",
+            "numbers" : {
+              "Seconds" : 0.14
+            },
+            "position" : [
+              954,
+              560
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "A1D0CFAF-E018-4A5F-B59B-60909FC3E2C6",
+            "kind" : "Player Corner",
+            "numbers" : {
+              "Player" : 2
+            },
+            "position" : [
+              0,
+              1120
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "3B8A8BEA-57AF-4CBC-8B63-B949F7D81ECB",
+            "kind" : "Expression",
+            "numbers" : {
+
+            },
+            "position" : [
+              318,
+              1120
+            ],
+            "text" : "220 * (1 + floor(reach * 3.99) \/ 4), active * (1 - height * 0.76)"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "424AE050-312E-4D99-9588-B626AD6243CF",
+            "kind" : "Oscillator",
+            "numbers" : {
+              "Level" : 0.085,
+              "Release" : 0.46,
+              "Tone" : 0.13
+            },
+            "position" : [
+              636,
+              1120
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "C17BB19D-9327-45E5-9468-8597C0771211",
+            "kind" : "Smooth",
+            "numbers" : {
+              "Seconds" : 0.14
+            },
+            "position" : [
+              954,
+              1120
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "64E38997-0263-4F9D-B545-9903E7D20C0E",
+            "kind" : "Player Corner",
+            "numbers" : {
+              "Player" : 3
+            },
+            "position" : [
+              0,
+              1680
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "C24FE830-CF1C-4DAE-9C5D-77DAC8DEB0C3",
+            "kind" : "Expression",
+            "numbers" : {
+
+            },
+            "position" : [
+              318,
+              1680
+            ],
+            "text" : "330 * (1 + floor(reach * 3.99) \/ 4), active * (1 - height * 0.76)"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "68B4FC0D-5355-42C6-8037-253C5306169B",
+            "kind" : "Oscillator",
+            "numbers" : {
+              "Level" : 0.085,
+              "Release" : 0.46,
+              "Tone" : 0.13
+            },
+            "position" : [
+              636,
+              1680
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "2C8232DF-326D-41C3-953E-83CC5FEC287C",
+            "kind" : "Smooth",
+            "numbers" : {
+              "Seconds" : 0.14
+            },
+            "position" : [
+              954,
+              1680
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "0143A882-C27A-4AA2-A60C-D78243BACA6B",
+            "kind" : "Harmonic Divider",
+            "numbers" : {
+              "Divide" : 16
+            },
+            "position" : [
+              954,
+              2260
+            ],
+            "title" : "÷ 16"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "CF75B6E1-ABF7-4EB8-9641-295A93616EA3",
+            "kind" : "Bloom",
+            "numbers" : {
+              "Intensity" : 0.29,
+              "Radius" : 8
+            },
+            "position" : [
+              1590,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "9CDFBB93-8FF8-42F4-B48E-B162D7743721",
+            "kind" : "Render",
+            "numbers" : {
+              "Glow" : 0.06
+            },
+            "position" : [
+              1908,
+              0
+            ]
+          }
+        ],
+        "ports" : [
+          {
+            "direction" : "output",
+            "id" : "C384C85C-409C-4703-9B7B-C1EE433A1AA9",
+            "label" : "Voice 1",
+            "signal" : "number",
+            "socket" : {
+              "id" : "B084E109-19C8-4546-B237-F19809AECAD5",
+              "name" : "Value"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "58ADCDED-BAE0-45BB-AB5A-8B51EAC0E35F",
+            "label" : "Voice 2",
+            "signal" : "number",
+            "socket" : {
+              "id" : "ADE65046-AD97-4E83-BE8E-0CD827C6F302",
+              "name" : "Value"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "B822DBDD-843D-4131-B67D-26881F12E3AE",
+            "label" : "Voice 3",
+            "signal" : "number",
+            "socket" : {
+              "id" : "C17BB19D-9327-45E5-9468-8597C0771211",
+              "name" : "Value"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "2BEE1E5D-91AA-4F1D-88FB-6F921549E19A",
+            "label" : "Voice 4",
+            "signal" : "number",
+            "socket" : {
+              "id" : "2C8232DF-326D-41C3-953E-83CC5FEC287C",
+              "name" : "Value"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "43392256-CB0C-4848-8BB7-A23FD785BC4D",
+            "label" : "Petals",
+            "signal" : "number",
+            "socket" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Petals"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "96EAA40F-DD24-4AFE-9486-DB76DA76FB82",
+            "label" : "Spread",
+            "signal" : "number",
+            "socket" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Spread"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "48251F0E-438E-40A0-8D92-9317A31D63F5",
+            "label" : "Motion",
+            "signal" : "number",
+            "socket" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Motion"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "6603FEFB-03C4-45BD-B03E-CCB2F7691F62",
+            "label" : "Level",
+            "signal" : "number",
+            "socket" : {
+              "id" : "E560F448-F122-4265-92B1-9F368E12E01F",
+              "name" : "Level"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "6D62CDA6-E0FB-4E79-A8B7-DFC99ADDE7CE",
+            "label" : "Height",
+            "signal" : "number",
+            "socket" : {
+              "id" : "D5E3BCCE-E3D8-4557-BE00-61DED313691D",
+              "name" : "Height"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "E62547F8-4839-4CBC-98F1-96DCA166FE73",
+            "label" : "Orbit rate",
+            "signal" : "number",
+            "socket" : {
+              "id" : "E3F38F85-6BC1-465D-A431-CA2F8226CBC1",
+              "name" : "Difference"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "52000941-1C14-436D-A31B-DCBD8824C4C9",
+            "label" : "Notes",
+            "signal" : "notes",
+            "socket" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Notes"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "46AF44F6-43BC-40FC-95BD-E58872A0E905",
+            "label" : "Clock",
+            "signal" : "clock",
+            "socket" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Clock"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "1D89DAA8-3634-43C8-A64F-1E0053C5E0CB",
+            "label" : "Phase",
+            "signal" : "phase",
+            "socket" : {
+              "id" : "9532068D-21D7-4AA3-98FC-2A2C89B5C91B",
+              "name" : "Phase"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "786F87FA-DF2E-48F3-8318-89FB975FAC7E",
+            "label" : "Orbit",
+            "signal" : "phase",
+            "socket" : {
+              "id" : "0143A882-C27A-4AA2-A60C-D78243BACA6B",
+              "name" : "Phase"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "D08C0334-71E6-49FA-A5D6-BFCD541C7C6B",
+            "label" : "Bloom",
+            "signal" : "number",
+            "socket" : {
+              "id" : "CF75B6E1-ABF7-4EB8-9641-295A93616EA3",
+              "name" : "Intensity"
+            }
+          }
+        ],
+        "presets" : [
+          {
+            "id" : "384C8289-E4D5-489C-8854-1AC814CA3A99",
+            "name" : "Quartet",
+            "values" : {
+              "@43392256-CB0C-4848-8BB7-A23FD785BC4D" : {
+                "number" : {
+                  "_0" : 5
+                }
+              },
+              "@48251F0E-438E-40A0-8D92-9317A31D63F5" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@6D62CDA6-E0FB-4E79-A8B7-DFC99ADDE7CE" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@96EAA40F-DD24-4AFE-9486-DB76DA76FB82" : {
+                "number" : {
+                  "_0" : 0.62
+                }
+              },
+              "@D08C0334-71E6-49FA-A5D6-BFCD541C7C6B" : {
+                "number" : {
+                  "_0" : 0.29
+                }
+              },
+              "@E62547F8-4839-4CBC-98F1-96DCA166FE73" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "E2DBA7FC-C855-4408-B5DA-60369188F6E9",
+            "name" : "Clover",
+            "values" : {
+              "@43392256-CB0C-4848-8BB7-A23FD785BC4D" : {
+                "number" : {
+                  "_0" : 3
+                }
+              },
+              "@48251F0E-438E-40A0-8D92-9317A31D63F5" : {
+                "number" : {
+                  "_0" : 0.35
+                }
+              },
+              "@6D62CDA6-E0FB-4E79-A8B7-DFC99ADDE7CE" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@96EAA40F-DD24-4AFE-9486-DB76DA76FB82" : {
+                "number" : {
+                  "_0" : 0.41
+                }
+              },
+              "@D08C0334-71E6-49FA-A5D6-BFCD541C7C6B" : {
+                "number" : {
+                  "_0" : 0.29
+                }
+              },
+              "@E62547F8-4839-4CBC-98F1-96DCA166FE73" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "A90E8931-A47A-44D4-8B7C-0AE07E49CE17",
+            "name" : "Orchids",
+            "values" : {
+              "@43392256-CB0C-4848-8BB7-A23FD785BC4D" : {
+                "number" : {
+                  "_0" : 8
+                }
+              },
+              "@48251F0E-438E-40A0-8D92-9317A31D63F5" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@6D62CDA6-E0FB-4E79-A8B7-DFC99ADDE7CE" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@96EAA40F-DD24-4AFE-9486-DB76DA76FB82" : {
+                "number" : {
+                  "_0" : 0.94
+                }
+              },
+              "@D08C0334-71E6-49FA-A5D6-BFCD541C7C6B" : {
+                "number" : {
+                  "_0" : 0.29
+                }
+              },
+              "@E62547F8-4839-4CBC-98F1-96DCA166FE73" : {
+                "number" : {
+                  "_0" : 1.32
+                }
+              }
+            }
+          },
+          {
+            "id" : "B6881BF8-F8EE-4399-B9FA-89B669CD1C11",
+            "name" : "Pollen",
+            "values" : {
+              "@43392256-CB0C-4848-8BB7-A23FD785BC4D" : {
+                "number" : {
+                  "_0" : 10
+                }
+              },
+              "@48251F0E-438E-40A0-8D92-9317A31D63F5" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@6D62CDA6-E0FB-4E79-A8B7-DFC99ADDE7CE" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@96EAA40F-DD24-4AFE-9486-DB76DA76FB82" : {
+                "number" : {
+                  "_0" : 0.19
+                }
+              },
+              "@D08C0334-71E6-49FA-A5D6-BFCD541C7C6B" : {
+                "number" : {
+                  "_0" : 0.29
+                }
+              },
+              "@E62547F8-4839-4CBC-98F1-96DCA166FE73" : {
+                "number" : {
+                  "_0" : 2
+                }
+              }
+            }
+          },
+          {
+            "id" : "D1684CC9-5FFD-47E0-AD3F-353E9FD27AD5",
+            "name" : "Canopy",
+            "values" : {
+              "@43392256-CB0C-4848-8BB7-A23FD785BC4D" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@48251F0E-438E-40A0-8D92-9317A31D63F5" : {
+                "number" : {
+                  "_0" : 0.12
+                }
+              },
+              "@6D62CDA6-E0FB-4E79-A8B7-DFC99ADDE7CE" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@96EAA40F-DD24-4AFE-9486-DB76DA76FB82" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@D08C0334-71E6-49FA-A5D6-BFCD541C7C6B" : {
+                "number" : {
+                  "_0" : 0.29
+                }
+              },
+              "@E62547F8-4839-4CBC-98F1-96DCA166FE73" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          }
+        ],
+        "surface" : {
+          "autoPlay" : false,
+          "automation" : [
+
+          ],
+          "background" : {
+            "a" : 1,
+            "b" : 0.05,
+            "g" : 0.025,
+            "r" : 0.022
+          },
+          "color" : {
+            "a" : 1,
+            "b" : 0.69,
+            "g" : 1,
+            "r" : 0.24
+          },
+          "duration" : 16,
+          "installation" : false,
+          "instructions" : "Hold a corner to open its flower. Slide across for pitch and up for size. Enable Sound at low volume and listen for the voices moving with the gold seed.",
+          "loop" : true,
+          "saveState" : false,
+          "title" : "Harmonic Garden",
+          "typography" : "Rounded",
+          "widgets" : [
+            {
+              "id" : "56FC076F-75EF-4FD5-B435-CF147CB144B1",
+              "kind" : "Presets",
+              "name" : "Looks"
+            },
+            {
+              "id" : "834B3674-69CA-4C1C-8EAA-0597DB000353",
+              "kind" : "Meter",
+              "name" : "Voice 1",
+              "port" : "C384C85C-409C-4703-9B7B-C1EE433A1AA9"
+            },
+            {
+              "id" : "874972C3-85C6-4459-B333-C8340D04B010",
+              "kind" : "Meter",
+              "name" : "Voice 2",
+              "port" : "58ADCDED-BAE0-45BB-AB5A-8B51EAC0E35F"
+            },
+            {
+              "id" : "420DE2E9-76A4-4460-8E2B-85D388DEF722",
+              "kind" : "Meter",
+              "name" : "Voice 3",
+              "port" : "B822DBDD-843D-4131-B67D-26881F12E3AE"
+            },
+            {
+              "id" : "F2CC7C67-E59D-4168-A22D-89CA60EDD7F9",
+              "kind" : "Meter",
+              "name" : "Voice 4",
+              "port" : "2BEE1E5D-91AA-4F1D-88FB-6F921549E19A"
+            },
+            {
+              "id" : "DB9199CC-F5E1-41D3-BE42-8516D700F663",
+              "kind" : "Slider",
+              "name" : "Petals",
+              "port" : "43392256-CB0C-4848-8BB7-A23FD785BC4D"
+            },
+            {
+              "id" : "E1AC466D-F301-400B-AA99-D2B83DD62F17",
+              "kind" : "Slider",
+              "name" : "Spread",
+              "port" : "96EAA40F-DD24-4AFE-9486-DB76DA76FB82"
+            },
+            {
+              "id" : "AC83CCCD-BF5E-4213-BDC9-2F76CEB2A6F6",
+              "kind" : "Slider",
+              "name" : "Motion",
+              "port" : "48251F0E-438E-40A0-8D92-9317A31D63F5"
+            },
+            {
+              "id" : "35F152FF-726D-438D-B0BA-88D74F7E6512",
+              "kind" : "Slider",
+              "name" : "Level",
+              "port" : "6603FEFB-03C4-45BD-B03E-CCB2F7691F62"
+            },
+            {
+              "id" : "A1FF0998-23FD-429C-B14E-369C257EB2CE",
+              "kind" : "Slider",
+              "name" : "Height",
+              "port" : "6D62CDA6-E0FB-4E79-A8B7-DFC99ADDE7CE"
+            },
+            {
+              "id" : "45BA30D7-E2C5-4E39-BD44-64A7D6E22D1E",
+              "kind" : "Slider",
+              "name" : "Orbit rate",
+              "port" : "E62547F8-4839-4CBC-98F1-96DCA166FE73"
+            },
+            {
+              "id" : "87EDF271-B9F8-4594-937E-3D46215370D1",
+              "kind" : "Slider",
+              "name" : "Bloom",
+              "port" : "D08C0334-71E6-49FA-A5D6-BFCD541C7C6B"
+            },
+            {
+              "id" : "D7B725CF-2FBC-427F-B14E-D2033CDDCB4B",
+              "kind" : "Multitouch",
+              "name" : "Pad"
+            }
+          ]
+        },
+        "version" : 10
+      },
+      "hold" : 24,
+      "id" : "577546E0-4898-4B69-B83C-F49BFFA38225",
+      "name" : "Harmonic Garden"
+    },
+    {
+      "fade" : {
+        "duration" : 2,
+        "style" : "Dissolve",
+        "unit" : "Beats"
+      },
+      "follow" : "Seconds",
+      "graph" : {
+        "fadeSeconds" : 0,
+        "library" : [
+
+        ],
+        "links" : [
+          {
+            "source" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "8EADF99D-1B3A-4440-B4FF-8E89A4B61840",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "8EADF99D-1B3A-4440-B4FF-8E89A4B61840",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "DA731F3F-9414-4B7F-AB5B-8D9F0764BF06",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "Progress"
+            },
+            "target" : {
+              "id" : "B476FB6F-E2D5-4F0E-8757-FBEFF5F293DB",
+              "name" : "progress"
+            }
+          },
+          {
+            "source" : {
+              "id" : "B476FB6F-E2D5-4F0E-8757-FBEFF5F293DB",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "DA731F3F-9414-4B7F-AB5B-8D9F0764BF06",
+              "name" : "Flow"
+            }
+          },
+          {
+            "source" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "Phase"
+            },
+            "target" : {
+              "id" : "F224FACB-A26B-4658-9769-47DD0F770C3E",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "F224FACB-A26B-4658-9769-47DD0F770C3E",
+              "name" : "Audio"
+            },
+            "target" : {
+              "id" : "592CC216-102C-474F-AA1B-5B707AC7623A",
+              "name" : "Audio"
+            }
+          },
+          {
+            "source" : {
+              "id" : "DA731F3F-9414-4B7F-AB5B-8D9F0764BF06",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "FCC75CBB-3E56-4472-A4BD-45AACD1E551E",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "FCC75CBB-3E56-4472-A4BD-45AACD1E551E",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "4137A2C0-A023-485C-A0A1-ABADD3C4DF5D",
+              "name" : "Image"
+            }
+          }
+        ],
+        "mappings" : [
+
+        ],
+        "patches" : [
+          {
+            "colors" : {
+
+            },
+            "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+            "kind" : "Frequency Journey",
+            "numbers" : {
+              "Calibration" : 0,
+              "High" : 12,
+              "Low" : 6,
+              "Minutes" : 20
+            },
+            "position" : [
+              0,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "DA731F3F-9414-4B7F-AB5B-8D9F0764BF06",
+            "kind" : "Cymatics",
+            "numbers" : {
+              "Motion" : 0.66,
+              "Order" : 5,
+              "Radius" : 0.91
+            },
+            "position" : [
+              636,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "B476FB6F-E2D5-4F0E-8757-FBEFF5F293DB",
+            "kind" : "Expression",
+            "numbers" : {
+
+            },
+            "position" : [
+              318,
+              410
+            ],
+            "text" : "smoothstep(0.15, 0.6, progress) * (1 - smoothstep(0.85, 1, progress))"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "8EADF99D-1B3A-4440-B4FF-8E89A4B61840",
+            "kind" : "Harmonic Divider",
+            "numbers" : {
+              "Divide" : 128
+            },
+            "position" : [
+              318,
+              0
+            ],
+            "title" : "÷ 128"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "F224FACB-A26B-4658-9769-47DD0F770C3E",
+            "kind" : "Binaural Oscillator",
+            "numbers" : {
+              "Gate" : 1,
+              "Level" : 0.12,
+              "Reference" : 200
+            },
+            "position" : [
+              318,
+              890
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "592CC216-102C-474F-AA1B-5B707AC7623A",
+            "kind" : "Audio Output",
+            "numbers" : {
+
+            },
+            "position" : [
+              636,
+              890
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "FCC75CBB-3E56-4472-A4BD-45AACD1E551E",
+            "kind" : "Bloom",
+            "numbers" : {
+              "Intensity" : 0.22,
+              "Radius" : 8
+            },
+            "position" : [
+              954,
+              0
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "4137A2C0-A023-485C-A0A1-ABADD3C4DF5D",
+            "kind" : "Render",
+            "numbers" : {
+              "Glow" : 0.06
+            },
+            "position" : [
+              1272,
+              0
+            ]
+          }
+        ],
+        "ports" : [
+          {
+            "direction" : "input",
+            "id" : "95D86F52-069B-4A1D-A2EB-6B1E6F5BAF41",
+            "label" : "Radius",
+            "signal" : "number",
+            "socket" : {
+              "id" : "DA731F3F-9414-4B7F-AB5B-8D9F0764BF06",
+              "name" : "Radius"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "1D3A6E3C-5481-4D82-B527-F7CAD6E1D927",
+            "label" : "Order",
+            "signal" : "number",
+            "socket" : {
+              "id" : "DA731F3F-9414-4B7F-AB5B-8D9F0764BF06",
+              "name" : "Order"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "63B7FEA2-770C-4166-954C-4FA651CEE899",
+            "label" : "Motion",
+            "signal" : "number",
+            "socket" : {
+              "id" : "DA731F3F-9414-4B7F-AB5B-8D9F0764BF06",
+              "name" : "Motion"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "86B95C86-867D-4C49-A69C-FBD40D5F41EE",
+            "label" : "Minutes",
+            "signal" : "number",
+            "socket" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "Minutes"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "884C9555-EA5B-4CF7-80E0-71D734F299F9",
+            "label" : "High",
+            "signal" : "number",
+            "socket" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "High"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "8F6500AE-1EAD-4772-A7CE-F46E9CE30D44",
+            "label" : "Low",
+            "signal" : "number",
+            "socket" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "Low"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "DE051210-CBA3-4C22-9E94-66DCB3615D62",
+            "label" : "Reference",
+            "signal" : "number",
+            "socket" : {
+              "id" : "F224FACB-A26B-4658-9769-47DD0F770C3E",
+              "name" : "Reference"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "3AFB2CCE-73C6-4711-81AD-1BF39A44A80F",
+            "label" : "Level",
+            "signal" : "number",
+            "socket" : {
+              "id" : "F224FACB-A26B-4658-9769-47DD0F770C3E",
+              "name" : "Level"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "C750AB82-B66A-4DA7-8559-D33762498855",
+            "label" : "Gate",
+            "signal" : "number",
+            "socket" : {
+              "id" : "F224FACB-A26B-4658-9769-47DD0F770C3E",
+              "name" : "Gate"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "913ED861-F32F-4FDF-B0B5-E255C63E96C4",
+            "label" : "Calibration",
+            "signal" : "number",
+            "socket" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "Calibration"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "CC56D03E-B6D9-43DB-844E-9D2A93C5CD65",
+            "label" : "Phase",
+            "signal" : "phase",
+            "socket" : {
+              "id" : "8EADF99D-1B3A-4440-B4FF-8E89A4B61840",
+              "name" : "Phase"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "79255A3B-260B-410B-BE34-4728427121A8",
+            "label" : "Progress",
+            "signal" : "number",
+            "socket" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "Progress"
+            }
+          },
+          {
+            "direction" : "output",
+            "id" : "0D8D9E03-5C32-4069-B856-D325CEDFD9A9",
+            "label" : "Difference",
+            "signal" : "number",
+            "socket" : {
+              "id" : "76BE562A-B7E2-400C-91A4-0BBD1736F2D4",
+              "name" : "Frequency"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "F7AA1340-520A-49D7-8F72-AC9320C56F0A",
+            "label" : "Bloom",
+            "signal" : "number",
+            "socket" : {
+              "id" : "FCC75CBB-3E56-4472-A4BD-45AACD1E551E",
+              "name" : "Intensity"
+            }
+          }
+        ],
+        "presets" : [
+          {
+            "id" : "A8AA4078-31B6-4491-AF33-0C2CB0212F1C",
+            "name" : "Descent",
+            "values" : {
+              "@1D3A6E3C-5481-4D82-B527-F7CAD6E1D927" : {
+                "number" : {
+                  "_0" : 5
+                }
+              },
+              "@63B7FEA2-770C-4166-954C-4FA651CEE899" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@884C9555-EA5B-4CF7-80E0-71D734F299F9" : {
+                "number" : {
+                  "_0" : 12
+                }
+              },
+              "@8F6500AE-1EAD-4772-A7CE-F46E9CE30D44" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@95D86F52-069B-4A1D-A2EB-6B1E6F5BAF41" : {
+                "number" : {
+                  "_0" : 0.91
+                }
+              },
+              "@DE051210-CBA3-4C22-9E94-66DCB3615D62" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@F7AA1340-520A-49D7-8F72-AC9320C56F0A" : {
+                "number" : {
+                  "_0" : 0.22
+                }
+              }
+            }
+          },
+          {
+            "id" : "D2ADEE7F-2610-4337-ABD9-524BBC5A35C6",
+            "name" : "Crystal",
+            "values" : {
+              "@1D3A6E3C-5481-4D82-B527-F7CAD6E1D927" : {
+                "number" : {
+                  "_0" : 8
+                }
+              },
+              "@63B7FEA2-770C-4166-954C-4FA651CEE899" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@884C9555-EA5B-4CF7-80E0-71D734F299F9" : {
+                "number" : {
+                  "_0" : 12
+                }
+              },
+              "@8F6500AE-1EAD-4772-A7CE-F46E9CE30D44" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@95D86F52-069B-4A1D-A2EB-6B1E6F5BAF41" : {
+                "number" : {
+                  "_0" : 0.8
+                }
+              },
+              "@DE051210-CBA3-4C22-9E94-66DCB3615D62" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@F7AA1340-520A-49D7-8F72-AC9320C56F0A" : {
+                "number" : {
+                  "_0" : 0.22
+                }
+              }
+            }
+          },
+          {
+            "id" : "87E557B5-3AF9-4C25-8BF0-1FE2F0E920FF",
+            "name" : "Rosette",
+            "values" : {
+              "@1D3A6E3C-5481-4D82-B527-F7CAD6E1D927" : {
+                "number" : {
+                  "_0" : 4
+                }
+              },
+              "@63B7FEA2-770C-4166-954C-4FA651CEE899" : {
+                "number" : {
+                  "_0" : 0.66
+                }
+              },
+              "@884C9555-EA5B-4CF7-80E0-71D734F299F9" : {
+                "number" : {
+                  "_0" : 12
+                }
+              },
+              "@8F6500AE-1EAD-4772-A7CE-F46E9CE30D44" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@95D86F52-069B-4A1D-A2EB-6B1E6F5BAF41" : {
+                "number" : {
+                  "_0" : 1.12
+                }
+              },
+              "@DE051210-CBA3-4C22-9E94-66DCB3615D62" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@F7AA1340-520A-49D7-8F72-AC9320C56F0A" : {
+                "number" : {
+                  "_0" : 0.22
+                }
+              }
+            }
+          },
+          {
+            "id" : "31663D0B-CEA5-4590-B766-06872FA44F53",
+            "name" : "Wide arc",
+            "values" : {
+              "@1D3A6E3C-5481-4D82-B527-F7CAD6E1D927" : {
+                "number" : {
+                  "_0" : 3
+                }
+              },
+              "@63B7FEA2-770C-4166-954C-4FA651CEE899" : {
+                "number" : {
+                  "_0" : 0.82
+                }
+              },
+              "@884C9555-EA5B-4CF7-80E0-71D734F299F9" : {
+                "number" : {
+                  "_0" : 12
+                }
+              },
+              "@8F6500AE-1EAD-4772-A7CE-F46E9CE30D44" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@95D86F52-069B-4A1D-A2EB-6B1E6F5BAF41" : {
+                "number" : {
+                  "_0" : 1.26
+                }
+              },
+              "@DE051210-CBA3-4C22-9E94-66DCB3615D62" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@F7AA1340-520A-49D7-8F72-AC9320C56F0A" : {
+                "number" : {
+                  "_0" : 0.22
+                }
+              }
+            }
+          },
+          {
+            "id" : "F70BDCC3-77F2-4C95-BC76-D3DF2B05600C",
+            "name" : "In miniature",
+            "values" : {
+              "@1D3A6E3C-5481-4D82-B527-F7CAD6E1D927" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@63B7FEA2-770C-4166-954C-4FA651CEE899" : {
+                "number" : {
+                  "_0" : 0.24
+                }
+              },
+              "@884C9555-EA5B-4CF7-80E0-71D734F299F9" : {
+                "number" : {
+                  "_0" : 12
+                }
+              },
+              "@8F6500AE-1EAD-4772-A7CE-F46E9CE30D44" : {
+                "number" : {
+                  "_0" : 6
+                }
+              },
+              "@95D86F52-069B-4A1D-A2EB-6B1E6F5BAF41" : {
+                "number" : {
+                  "_0" : 0.61
+                }
+              },
+              "@DE051210-CBA3-4C22-9E94-66DCB3615D62" : {
+                "number" : {
+                  "_0" : 200
+                }
+              },
+              "@F7AA1340-520A-49D7-8F72-AC9320C56F0A" : {
+                "number" : {
+                  "_0" : 0.22
+                }
+              }
+            }
+          }
+        ],
+        "surface" : {
+          "autoPlay" : false,
+          "automation" : [
+
+          ],
+          "background" : {
+            "a" : 1,
+            "b" : 0.05,
+            "g" : 0.025,
+            "r" : 0.022
+          },
+          "color" : {
+            "a" : 1,
+            "b" : 0.38,
+            "g" : 0.75,
+            "r" : 0.95
+          },
+          "duration" : 1200,
+          "installation" : false,
+          "instructions" : "Watch the plate dissolve into waves and return. Lower Minutes to preview the full arc. For sound, use stereo headphones at low volume and enable Sound.",
+          "loop" : false,
+          "saveState" : false,
+          "title" : "Descent",
+          "typography" : "Rounded",
+          "widgets" : [
+            {
+              "id" : "06BB96BE-9FC0-4FC8-9617-3EF09CC0F0F4",
+              "kind" : "Presets",
+              "name" : "Looks"
+            },
+            {
+              "id" : "24922D35-A297-484B-85CA-66E5ED302735",
+              "kind" : "Slider",
+              "name" : "Radius",
+              "port" : "95D86F52-069B-4A1D-A2EB-6B1E6F5BAF41"
+            },
+            {
+              "id" : "80D24D5F-3182-43C8-9101-9924F0746F53",
+              "kind" : "Slider",
+              "name" : "Order",
+              "port" : "1D3A6E3C-5481-4D82-B527-F7CAD6E1D927"
+            },
+            {
+              "id" : "ACEDB22C-5103-4A63-9104-FC91BB4D7364",
+              "kind" : "Slider",
+              "name" : "Motion",
+              "port" : "63B7FEA2-770C-4166-954C-4FA651CEE899"
+            },
+            {
+              "id" : "1081500B-16DB-48C5-AB8B-D43FA4DD33D3",
+              "kind" : "Slider",
+              "name" : "Minutes",
+              "port" : "86B95C86-867D-4C49-A69C-FBD40D5F41EE"
+            },
+            {
+              "id" : "80E1D2EC-5F38-480E-991A-7F782A2CD085",
+              "kind" : "Slider",
+              "name" : "High",
+              "port" : "884C9555-EA5B-4CF7-80E0-71D734F299F9"
+            },
+            {
+              "id" : "CF531298-45CF-46BC-A8F9-87DCEE7F0C57",
+              "kind" : "Slider",
+              "name" : "Low",
+              "port" : "8F6500AE-1EAD-4772-A7CE-F46E9CE30D44"
+            },
+            {
+              "id" : "545B44D3-112D-41D7-B734-133EBC300646",
+              "kind" : "Slider",
+              "name" : "Reference",
+              "port" : "DE051210-CBA3-4C22-9E94-66DCB3615D62"
+            },
+            {
+              "id" : "4B5FB91C-5B2F-44A2-BF63-BF9C7EEE0648",
+              "kind" : "Slider",
+              "name" : "Level",
+              "port" : "3AFB2CCE-73C6-4711-81AD-1BF39A44A80F"
+            },
+            {
+              "id" : "CFDA09CE-5F5D-4E70-B7D5-EC1A616D1B04",
+              "kind" : "Slider",
+              "name" : "Gate",
+              "port" : "C750AB82-B66A-4DA7-8559-D33762498855"
+            },
+            {
+              "id" : "24B3165B-C71B-4077-B27E-E7DE1642B06E",
+              "kind" : "Slider",
+              "name" : "Calibration",
+              "port" : "913ED861-F32F-4FDF-B0B5-E255C63E96C4"
+            },
+            {
+              "id" : "6938F3C5-46FC-4799-8D1E-873EBABFD97D",
+              "kind" : "Meter",
+              "name" : "Progress",
+              "port" : "79255A3B-260B-410B-BE34-4728427121A8"
+            },
+            {
+              "id" : "56E42CE0-D643-4BDD-8254-244B5CE9D1D5",
+              "kind" : "Meter",
+              "name" : "Difference",
+              "port" : "0D8D9E03-5C32-4069-B856-D325CEDFD9A9"
+            },
+            {
+              "id" : "A9D0F854-6DAD-4DEE-8B65-181946D7226B",
+              "kind" : "Slider",
+              "name" : "Bloom",
+              "port" : "F7AA1340-520A-49D7-8F72-AC9320C56F0A"
+            },
+            {
+              "id" : "63974BA0-63F8-4DBE-9827-D284E5FEE0A9",
+              "kind" : "Multitouch",
+              "name" : "Pad"
+            }
+          ]
+        },
+        "version" : 10
+      },
+      "hold" : 1200,
+      "id" : "EAB84FBC-1A93-4494-9C91-EDB29DBE1E41",
+      "name" : "Descent"
+    }
+  ],
+  "grid" : "Now",
+  "loop" : false,
+  "size" : {
+    "height" : 720,
+    "width" : 1280
+  },
+  "version" : 3
+}
