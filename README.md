@@ -18,6 +18,7 @@ Upgrading from [beta 1](https://github.com/revivission/flux-community/releases/t
 
 ## Community
 
+- [Help test Flux on a Mac](testing/README.md)
 - [Ask a question or share a composition](https://github.com/revivission/flux-community/discussions)
 - [Report a bug](https://github.com/revivission/flux-community/issues/new?template=bug.yml)
 - [Request a feature](https://github.com/revivission/flux-community/issues/new?template=feature.yml)
