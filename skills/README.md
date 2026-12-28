@@ -2,6 +2,16 @@
 
 A skill gives an agent a repeatable way to help you make something in Flux. You can also follow its instructions in Flux Editor. Each example leaves you with a composition you can change.
 
+## Bring a picture to life
+
+![A small cutter crosses a sunset harbor as a beam sweeps from the lighthouse](flux-living-picture/examples/home.png)
+
+> Make the water move and bring the boat home. Keep the lighthouse planted. Let me steer the boat or just watch.
+
+**[Try Home Light](flux-living-picture/examples/home.md)** · [Read the skill](flux-living-picture/SKILL.md) · [Check the result](flux-living-picture/tests/crossing.md)
+
+The example draws its own harbor and accepts a replacement PNG. Use Flux Editor on an Apple silicon Mac and Python 3 for the optional builder.
+
 ## Make objects talk
 
 ![Three frames of a lamp speaking through its light, a kettle interrupting with steam and the kettle finishing alone](flux-waveform-lip-sync/examples/kitchen.png)
