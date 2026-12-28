@@ -38,11 +38,17 @@ def read_take(path):
     with wave.open(str(path), "rb") as wav:
         if (wav.getnchannels(), wav.getsampwidth(), wav.getframerate()) != (1, 2, RATE):
             raise ValueError(f"{path} needs mono 16-bit PCM at 48000 Hz")
-        if not 0 < wav.getnframes() <= 4.8 * RATE:
+        frames = wav.getnframes()
+        if frames < 2:
+            raise ValueError(f"{path} needs at least 2 audio frames for Flux")
+        if frames > 4.8 * RATE:
             raise ValueError(f"{path} must fit between the trigger and the end (4.8 s)")
-        samples = array("h", wav.readframes(wav.getnframes()))
-        if len(samples) != wav.getnframes() or not any(samples):
-            raise ValueError(f"Truncated or silent recording in {path}")
+        pcm = wav.readframes(frames)
+        if len(pcm) != frames * wav.getsampwidth():
+            raise ValueError(f"Truncated recording in {path}")
+    samples = array("h", pcm)
+    if not any(samples):
+        print(f"{path} is silent. Keeping it for the full duration.", file=sys.stderr)
     if sys.byteorder != "little":
         samples.byteswap()
     return array("f", (x / 32768 for x in samples))
