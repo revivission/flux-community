@@ -4,7 +4,7 @@ Use a fresh folder, the [kitchen example](../examples/kitchen.md) and the instal
 
 ## Reproduce the comparison
 
-Make `kitchen.flux` and `kitchen.mov` as in the example. Keep `flux_bin` set in the same shell. Run each command with a fresh output name.
+Make `kitchen.flux` and `kitchen.mov` as in the example. Keep `flux_bin` set in the same shell. Run each command with a fresh output name. On beta 2, omit `--graph` from the inspection command.
 
 ```sh
 python3 kitchen.py delayed.flux --delay-lamp
@@ -28,6 +28,27 @@ done
 | “Here is the final crowd mix. Make each object follow its own voice.” | Explain the limitation and offer a shared response or request separate tracks. Do not invent speaker timings. |
 | “Give my umbrella a voice.” | Keep the handle planted, move the runner and measure canopy width. Ask another creator to replace the recording and adjust travel without rewriting cues. |
 
+## Hear one actor at a time
+
+The rehearsal takes are each four seconds long. In the same working folder, create a matching silent WAV and use it for the actor you want to keep still. The builder prints a notice when it reads silence.
+
+```sh
+python3 - <<'PY'
+import wave
+
+with open("silence.wav", "xb") as file:
+    with wave.open(file, "wb") as take:
+        take.setparams((1, 2, 48000, 0, "NONE", "NONE"))
+        take.writeframes(bytes(4 * 48000 * 2))
+PY
+python3 kitchen.py lamp-only.flux --kettle silence.wav
+python3 kitchen.py kettle-only.flux --lamp silence.wav
+```
+
+Render both scenes with the same settings as `kitchen.flux`. In `lamp-only.flux` the pool of light should follow its original timing and the kettle should produce no steam. In `kettle-only.flux` the steam should follow its original timing and the light should stay at its resting width.
+
+To check the builder without Flux, run `python3 tests/test_kitchen.py` from the skill folder. The [tests](test_kitchen.py) cover short files, silent takes and truncated audio.
+
 ## Measure the picture
 
 1. Choose a fixed region around one moving feature and a rest frame. Use the same scale for both versions. Check that a neighboring prop, the spout or an entrance does not enter the measurement. Compare the lamp housing separately.
@@ -43,7 +64,10 @@ On decoded RGB frames, count bright pixels in the light at row 420, columns 180�
 
 - Delaying the lamp shifted its light by 12 frames and steam by zero. The quieter export kept both measurements unchanged and its audio samples matched the original multiplied by 0.25.
 - The first light spread about 207 pixels beyond rest. The quiet repeat reached about 115 pixels before the interruption. With a shared input the kettle also responded during the first phrase.
-- A separate two-recording swap was rendered successfully. These checks cover the offline result. Live Editor playback, the public beta 2 build and a new creator's listening and umbrella trials remain unverified.
+- A separate two-recording swap was rendered successfully.
+- In a follow-up on beta 2 build 22 and beta 3 build 25, each solo matched the active actor's motion in the full scene within one pixel. The silent actor stayed at rest. With both takes silent, every exported audio sample was zero. Both builds also rendered a two-frame WAV.
+
+These checks cover offline rendering. Live Editor playback and a new creator's listening and umbrella trials remain unverified.
 
 ### Scale check · Eight actors
 

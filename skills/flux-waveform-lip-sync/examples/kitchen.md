@@ -39,13 +39,13 @@ Record the lamp and kettle separately, away from room sound. One performer can d
 | Lamp | “Pick me.” Much softer this time. | 1.70 s | 1.90–2.90 s |
 | Kettle | “You had your turn!” | 2.20 s | 2.40–3.70 s |
 
-Keep speech natural. These times place whole lines. The sound supplies the syllables. For the builder use uncompressed mono 16-bit PCM WAV at 48 kHz, up to 4.8 seconds per file including silence. From the same folder, run
+Keep speech natural. These times place whole lines. The sound supplies the syllables. Use uncompressed mono 16-bit PCM WAV at 48 kHz. Each file must contain at least 2 audio frames and last at most 4.8 seconds including silence. From the same folder, run
 
 ```sh
 python3 kitchen.py dialogue.flux --lamp lamp.wav --kettle kettle.wav
 ```
 
-You can supply either file by itself. The other actor keeps its rehearsal sound. The builder embeds the samples. Check permission before sharing a scene containing a voice.
+You can supply either file by itself. The other actor keeps its rehearsal sound. To keep an actor still, supply a [silent WAV](../tests/audition.md#hear-one-actor-at-a-time) for that actor. The builder prints a notice when it reads silence. It embeds both takes in the scene, so check permission before sharing a scene containing a voice.
 
 **Keep an existing edit.** Open a copy of the edited scene. Select **Lamp take** or **Kettle take** and replace File in the Sample Player Inspector. Keep the full slice and check leading silence. Restart from zero. Adjust Gain on that actor's follower or edit **Pool width** or **Rise** expressions to change its travel. The builder always creates a fresh stage.
 
