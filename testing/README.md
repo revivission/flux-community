@@ -2,6 +2,8 @@
 
 Want to try one thing? Run the **ten-minute check** below. If this is your first time with Flux, ask someone to run the [first-use session](first-use.md) with you before reading the instructions here.
 
+**Interested in creative editing?** Try [one reversible change](countdown.md) on the public beta. The same guide includes separate candidate checks for lighting and sound, proposed changes, title effects and Player handoff. [Read the findings and direction](https://revivission.github.io/flux-community/countdown/).
+
 **Already testing 1.8.0 (26)?** Start with the [build 26 field test](build-26.md). Allow about 15 minutes for the basics and Stop Everything in both apps. If you have **1.8.0 (25)**, use the [build 25 plan](build-25.md). The ZIP names can match. Keep each kit in its own folder and check **About** in each app. Keep private builds and results within your test group.
 
 A test result belongs to a particular app, build and setup. Keep a [copy of the report](report.md) locally. A useful finding can be as simple as “I let go when I thought the number had stopped changing, but the picture kept changing.”

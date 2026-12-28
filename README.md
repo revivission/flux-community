@@ -18,6 +18,7 @@ Upgrading from [beta 1](https://github.com/revivission/flux-community/releases/t
 
 ## Community
 
+- [What we learned from a countdown](https://revivission.github.io/flux-community/countdown/) · [Try a reversible edit](testing/countdown.md)
 - [Help test Flux on a Mac](testing/README.md)
 - [Ask a question or share a composition](https://github.com/revivission/flux-community/discussions)
 - [Report a bug](https://github.com/revivission/flux-community/issues/new?template=bug.yml)
