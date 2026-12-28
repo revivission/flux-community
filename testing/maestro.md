@@ -1,6 +1,6 @@
 # Can someone else continue the piece?
 
-[Build 25 sessions](build-25.md) · [Setup and stop conditions](README.md#before-you-start) · [Report](report.md)
+[Build 26 sessions](build-26.md) · [Build 25 sessions](build-25.md) · [Setup and stop conditions](README.md#before-you-start) · [Report](report.md)
 
 ## First attempt
 
@@ -16,7 +16,7 @@ Try Editor and Player separately. A second try by the same person measures learn
 
 **MAE-02 · Editor and Player.** In each app open **Help → Create with an Agent → Prepare Maestro Folder…**. Choose an empty test location. Use a separate folder for each role. Can you locate both in Finder and explain which files came from Flux? Expect two editable examples, a guide, a handoff and a sample license in each. No open personal document should be included. Stop if you see personal material.
 
-Use **Copy Command**, review it and run it in Terminal. Expect the release to include **Build 25**. Did the path point to the copy you launched? Can you find the exercise with the Mac offline?
+Use **Copy Command**, review it and run it in Terminal. Match the release in the output to About. Expect **Build 26** for 1.8.0 (26) or **Build 25** for 1.8.0 (25). Stop if they differ. Did the path point to the copy you launched? Can you find the exercise with the Mac offline?
 
 For the next cases, open Terminal **in one prepared folder**. Follow the opening of `FluxMaestro.md`. Set `flux_cli` to the quoted executable path from **Copy Command**, omitting the trailing `maestro --json`. Define the helper from the guide in the same window. Check `"$flux_cli" --help` for the build. Use fresh output names. Skip the example-copy commands when the two files already exist.
 
@@ -35,5 +35,23 @@ Expect one changed control and intact originals. Record the card, old and new va
 **MAE-04 · Hand back the work.** Give a second person the comparison frames, contact sheet, editable copies, revised pack and a short note about the change. Ask which file they would edit tomorrow and which they would perform. Let them choose before explaining the extensions.
 
 In Editor choose **File → Open…** for the revised `.flux`. Confirm the alternatives remain, try another change and undo it. In Player choose **File → Open Pack or Loop…** for the `.fluxpack` offline. Compare the bend, horizon and palette with the revised frame at a similar moment. Try a temporary control, close and reopen. Does the pack return to the approved look? Record each role separately and note any help needed to find the right file.
+
+## MAE-05 · Compare an excerpt by ear and eye
+
+**Build 26 · Either installed app · 10–15 minutes.** Work offline in a [fresh prepared folder](#prepare-a-folder). No agent is needed. Confirm the tool matches About and lists `--review` in its help. Read **Compare a stereo excerpt** in the bundled guide. The road scene can be silent. For a visible event with sound, try Piano Rain below.
+
+Check that none of the five filenames already exist. Terminal’s `>` can overwrite a report. Use a new empty subfolder if needed, keeping the same Terminal window and absolute `flux_cli` path. These commands create a local example copy, two movies and two reports.
+
+```sh
+"$flux_cli" example piano-rain --output keys.flux
+"$flux_cli" render keys.flux --format stereo --review --time 0 --duration 18 --fps 30 --width 960 --height 540 --output whole.mov > whole.json
+"$flux_cli" render keys.flux --format stereo --review --time 8 --duration 6 --fps 30 --width 960 --height 540 --output part.mov > part.json
+```
+
+1. Before reading the reports, watch **8–14 seconds** of the full movie and **0–6 seconds** of the cut in the same player at normal speed. Keep volume low and use the same output. Pick a note landing in the middle. Compare the attack, ripple, brightness, trail and sound level. Did the gap grow, or was it present from the first event?
+2. Review omits the usual 10 ms end fades. A hard cut can click. Record an edge click separately from a changed entrance inside the excerpt. Keep the same master for both renders. If deliberately comparing `--master` settings later, lower the listening level first and use new names.
+3. Now check the reports. Can you tell how the cut relates to the full take? The excerpt’s 180 entries in `stereo.frameHashes` correspond to absolute frames 240–419. Leave the entry-by-entry comparison to automation. Even matching entries cannot tell us if the encoded movies look and sound alike in your player.
+
+If available, repeat with a copy of a familiar non-flashing piece that has a delayed response or a trail. Record the first difference by time and the intended effect in your own words. Keep all media and reports private. [Return to build 26](build-26.md).
 
 **What automation can check** · Folder contents, card identity, changed values, output frames and preserved inputs. A person decides whether the agent waited, the visual change met the brief and the next person could take over confidently.

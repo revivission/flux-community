@@ -23,6 +23,22 @@
 
 For first use, include elapsed time, first hesitation and any hint for every case, even a pass. Distinguish independent success from completion after help.
 
+## Build 26 observations
+
+Use the rows above for your [build 26 session](build-26.md). Write down the first impression before consulting a meter, file list or comparison report. Give each app, device change and retry its own row. A normal stop does not establish recovery during a renderer error.
+
+| Cases | What to record if you tried them |
+| --- | --- |
+| STOP-01 | Piece, panel in front, last picture and sound, delay to black or silence, external display behavior, what resumed and any old preview. Distinguish a normal stop from a stop during recovery. |
+| MIC-01, MIC-02 | Prior permission, prompt seen or skipped, expected input, meter and system indicator, reaction to a tap, status after Stop, Resume, unplug and reconnect. Omit recordings and device names. |
+| AUD-03, AUD-04 | Approximate duration, cancelled or completed load, first attack, landmarks around 80 seconds and at the end, half-rate slice, deck change, warning and build used to reopen each file. |
+| EDT-03, MED-05 | First open or repeat, display scaling, gesture, linked or offline status, what lagged, time to recover and whether relinking was needed. |
+| SAVE-06 | Jobs expected, stage at cancellation, finished items before Pause, first restarted item, files checked afterwards and any warnings about space. |
+| SHOW-02 | Installed app or locally exported piece, startup and update commands seen. Record a macOS block on the export separately. |
+| MAE-05 | App that supplied the tool, playback app, output route, master, corresponding times, first visible or audible difference, edge or interior, then whether the reports agreed. |
+
+Mark a missed timing window **Skipped**. Use **Blocked** if you tried and a prerequisite prevented the check. Keep reports, terminal output, device details and private media out of public posts.
+
 ## Build 25 observations
 
 Use only the prompts relevant to your [session](build-25.md). Keep one row per attempt when the setup or result changes. Record the first prediction before showing the expected result.

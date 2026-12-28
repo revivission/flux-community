@@ -40,7 +40,13 @@ In Editor connect **Text Emitter → Particle Renderer → Render**. Use two sho
 
 Are both lines legible and aligned as expected from the audience position? Check for clipping or changed type on a second Mac. Note whether it was clear that Elasticity belongs to the extra patch. Record unavailable fonts separately.
 
-For build 25, repeat the [cue and cable cases](build-25.md#predict-a-cue) with your normal scale and keyboard setup. Check the labels, scrolling, focus return and whether the difference between saved and effective values is clear without relying on color.
+For builds 25 and 26, repeat the [cue and cable cases](build-25.md#predict-a-cue) with your normal scale and keyboard setup. Check the labels, scrolling, focus return and whether the difference between saved and effective values is clear without relying on color.
+
+## EDT-03 · Keep a busy canvas readable
+
+**Build 26 · Editor.** Use a disposable, non-flashing composition with many patches, a changing preview and a recognizable cable. Start with a fresh open at laptop size. Zoom out, pan, drag a patch and undo. Repeat after the previews settle. Enter a Stage and return. Watch the pointer, wire ends, live values, selection and the area the patch just left.
+
+If available, move the window between the built-in and external displays at different scaling, then change appearance and repeat. Restore your usual settings. Did a shadow, thumbnail, cable or highlight stay behind? Did a number lag after you let go? Note whether it cleared on its own or only after another action. Compare how the first view felt with later visits. Then try [a missing movie](media.md#med-05--a-movie-goes-offline).
 
 **What automation can check** · Simulated gestures, layout state, control identity, saved settings, wiring and representative images. It cannot judge physical effort, reachability, VoiceOver phrasing, locating a window in peripheral vision or the instant a drag feels wrong.
 

@@ -2,7 +2,7 @@
 
 [All sessions](README.md) · 15 minutes for a short pass · Editor, then Player where indicated
 
-Follow the [setup and stop conditions](README.md#before-you-start). Work away from a live audience. Use a known local output at low volume for listening checks only. Keep external MIDI destinations, microphones and streaming off. Skip any unfamiliar hardware. End each run with **Stop Everything** (⇧⌘.). Stop immediately on unexpected output, discomfort or loss of control.
+Follow the [setup and stop conditions](README.md#before-you-start). Work away from a live audience. Use a known local output at low volume for listening checks only. Keep external MIDI destinations, microphones and streaming off. The optional [build 26 microphone test](build-26.md#microphone) is a separate session with its own consent steps. Skip any unfamiliar hardware. End each run with **Stop Everything** (⇧⌘.). Stop immediately on unexpected output, discomfort or loss of control.
 
 ## AUD-01 · Listen for the first note
 
@@ -31,6 +31,8 @@ In Editor play **Undertow** with camera off. Try **Speed**, then **Design → St
 
 This export is locally signed and has no Apple notarization. Record any macOS block separately from the downloaded Editor and Player. Leave security settings intact. Can you exit full screen and regain control without guessing?
 
+**Build 26 · Update check.** In the installed Editor and Player, locate **Check for Updates…** in the app menu and **What’s New** in Help. Do not start a download. Compare the standalone piece’s name, icon and menus. It should offer neither command. Ask a second person which app they would update and how they would get a newer copy of the artwork. Does anything suggest that installing Player would update the piece? Repeat on another test Mac only if that standalone is already approved for use there.
+
 ## SHOW-03 · Longer session
 
 Choose a familiar workload you would actually perform. Start with a 20-minute attended run. Use a longer rehearsal if that reflects your use. Note the power source, displays, workload, duration and pauses. At the start, midpoint and end, repeat one slow slider move and a cue transition. If sound is in use, compare the same attack and visual event each time. Optionally note memory use in Activity Monitor for the same app at each checkpoint.
@@ -39,7 +41,7 @@ Record rising delay, fan noise, stutter, audio drift, a stuck frame or a change 
 
 ## SHOW-04 · Interrupted stereo recording
 
-**Build 25 · Editor · Optional, 10 minutes.** Use a disposable local show with a familiar, non-flashing piece and built-in sound. Keep output low and leave microphones, streaming and external connections off. Do this only in rehearsal with no other recording in progress.
+**Builds 25 and 26 · Editor · Optional, 10 minutes.** Use a disposable local show with a familiar, non-flashing piece and built-in sound. Keep output low and leave microphones, streaming and external connections off. Do this only in rehearsal with no other recording in progress.
 
 1. Enable audio in **Sound**. Choose **Record → Record H.264…**, confirm that the movie includes stereo and use a fresh name. Play several seconds with a visible event and a sound. Click the running timer to stop recording and check the saved clip.
 2. Repeat with another unused name. Once you have seen and heard several seconds, choose **Stop audio** in Sound during capture. Muting alone leaves audio running. Leave the hardware connected. Does the recording stop with a clear explanation? If offered **Show Partial Movie in Finder**, open that copy and check what survived. A partial should be distinguishable from a completed take.

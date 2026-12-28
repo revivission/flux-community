@@ -1,6 +1,6 @@
 # Pictures and moving a project
 
-[All sessions](README.md) · 15–25 minutes per route · Editor, then Player
+[All sessions](README.md) · 15–25 minutes per picture route or 5–10 minutes for a linked movie · Editor, then Player
 
 Read the [setup and stop conditions](README.md#before-you-start). These cases need builds with the features named below. Start with copies of small, nonpersonal images. Make the subjects, silhouettes and colors easy to distinguish, even as particles. Give them short names such as **A** (red circle), **B** (blue stripes), **C** (yellow star), **D** (green tree) and **X** (white cross). Use an empty destination. Never move the only copy of a file.
 
@@ -51,3 +51,13 @@ Expect the conflicting names to be refused. Can you tell why and recover without
 **What automation can check** · Source identity, preserved cables, old files, label rules and rendered endpoints. A person can spot a momentary wrong image, a convincing but incorrect blend or a label that leads them to replace the wrong photo.
 
 [Record results](report.md) with the exact active inputs, Mix value, expected pair and observed pair. Use the letters instead of sharing pictures.
+
+## MED-05 · A movie goes offline
+
+**Build 26 · Editor.** Use a disposable copy of a short, distinctive local movie. In a new composition, drag it onto empty Edit canvas space. Select its movie patch. Check the linked status and inspector progress while playing. Save the test project under a fresh name before moving the movie. Keep recording, copying and export off throughout.
+
+1. In Finder rename only the test movie. Alternatively, safely eject a dedicated test volume if Finder allows it. Never force an eject. Pan and drag while the source is missing. Give the label and inspector a few seconds to update. Does either freeze, say the file is still linked indefinitely, or leave you unsure which movie to fix? A cached frame alone cannot tell you the drive is online.
+2. Restore the original name or reconnect at the same location. Watch for the status to recover without a graph edit. Note whether playback resumes or needs a separate action. Move the test copy again and use the movie card’s **… → Relink…** in Media. Choose the moved copy. Confirm the right movie, movement and progress return.
+3. While the original path is still empty, reopen the project saved before the move. Keep the relinked version under another name if you want it. Could you keep using the canvas while Flux identified the problem? Relink, save under a fresh name and reopen. Record any stale warning, lost gesture or unexpected file choice.
+
+[Report](report.md#build-26-observations) the delay you felt and what brought the correct picture back. [Return to build 26](build-26.md).
