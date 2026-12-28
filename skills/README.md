@@ -1,0 +1,25 @@
+# Flux Community skills
+
+A skill gives an agent a repeatable way to help you make something in Flux. You can also follow its instructions in Flux Editor. Each example leaves you with a composition you can change.
+
+## Make objects talk
+
+![Three frames of a lamp speaking through its light, a kettle interrupting with steam and the kettle finishing alone](flux-waveform-lip-sync/examples/kitchen.png)
+
+> Make my desk lamp and kettle argue. Keep the lamp still and let its light speak. Let the kettle interrupt with steam. I want to swap a recording and have the timing follow it.
+
+**[Try the five-second example](flux-waveform-lip-sync/examples/kitchen.md)** · [Read the skill](flux-waveform-lip-sync/SKILL.md) · [Check the result](flux-waveform-lip-sync/tests/audition.md)
+
+Start with Flux Editor on an Apple silicon Mac. The example can generate its own test sounds with Python 3. For dialogue, bring a separate recording for each object.
+
+## Use a skill with an agent
+
+1. Read the skill and example first. Keep the skill's folder together, including the supporting files. Give your agent the path or link to `SKILL.md` and your creative brief. If it supports installed skills, use its usual installation method for that folder.
+2. Follow [Create with an agent](https://revivission.github.io/flux-community/agent/) to work in a separate folder. Use copies you have permission to share. Check what your agent sends to its provider before giving it recordings.
+3. Ask for the editable scene, a short preview and the control to try first. Open the result, change one thing and see what stays the same.
+
+## Contribute a skill
+
+Start a folder named `skills/flux-<action>/`. Match the `name` in `SKILL.md` to the folder. Write a short description that tells an agent when to use it. Include one real creator request, the steps that matter, an editable example or a recipe in `examples/` and a repeatable check in `tests/`. Put longer notes in `references/` as needed. Use relative links so a single folder travels well.
+
+Add your entry here and open a pull request. Say which build you used, what you tried, what still needs a person and where any media came from. State what others may reuse. Leave out private projects, account details and machine-specific paths. Check embedded files too. [Discuss an idea](https://github.com/revivission/flux-community/discussions) or [share a result from the first exercise](https://github.com/revivission/flux-community/issues/6).
