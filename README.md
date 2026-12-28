@@ -20,6 +20,7 @@ Upgrading from [beta 1](https://github.com/revivission/flux-community/releases/t
 
 - [Community demos](demos/README.md) · Play One More Touch, edit the sculpture or [contribute a demo](demos/CONTRIBUTING.md)
 - [What we learned from a countdown](https://revivission.github.io/flux-community/countdown/) · [Try a reversible edit](testing/countdown.md)
+- [Community skills](skills/README.md) · Make a lamp and a kettle talk with [your own recordings](skills/flux-waveform-lip-sync/examples/kitchen.md)
 - [Help test Flux on a Mac](testing/README.md)
 - [Ask a question or share a composition](https://github.com/revivission/flux-community/discussions)
 - [Report a bug](https://github.com/revivission/flux-community/issues/new?template=bug.yml)
