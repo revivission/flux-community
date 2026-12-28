@@ -2,6 +2,8 @@
 
 Want to try one thing? Run the **ten-minute check** below. If this is your first time with Flux, ask someone to run the [first-use session](first-use.md) with you before reading the instructions here.
 
+**Have 1.8.0 (25) already?** Use the [build 25 field test](build-25.md) to pick a session for Editor, Player or both. Keep this build and its results in your private test group. The other sessions below remain usable with earlier versions.
+
 A test result belongs to a particular app, build and setup. Keep a [copy of the report](report.md) locally. A useful finding can be as simple as “I let go when I thought the number had stopped changing, but the picture kept changing.”
 
 | Time | Pick a session | What a person can tell us |
@@ -11,6 +13,14 @@ A test result belongs to a particular app, build and setup. Keep a [copy of the 
 | 15–25 min | [Pictures and moving a project](media.md) | Did the right picture change? Was permission clear? Could you recover without the originals? |
 | 10–20 min | [Hands, displays and access](controls.md) | Did the controls follow your fingers? Could you recover focus and read the result? |
 | 15 min or longer | [Rehearsal](rehearsal.md) | Did sound, cues and controls feel synchronized on real equipment? |
+
+### Additional sessions for build 25
+
+- [Discover the guide and hand off an editable revision](maestro.md) · 5 minutes for discovery or 15–25 minutes for the exercise.
+- [Predict cue settings and trace a shared control](build-25.md#predict-a-cue) · 10 minutes in Editor.
+- [Save, recover and keep working during export](saving.md) · 5–15 minutes per case.
+- [Recover a recording after sound stops](rehearsal.md#show-04--interrupted-stereo-recording) · 10 minutes in Editor.
+- [Repeat a long render](build-25.md#repeat-a-long-render) · Optional if you have a suitable scene.
 
 ## Before you start
 

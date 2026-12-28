@@ -37,6 +37,16 @@ Choose a familiar workload you would actually perform. Start with a 20-minute at
 
 Record rising delay, fan noise, stutter, audio drift, a stuck frame or a change in recovery time. Record any sleep or device change with the time. End with Stop Everything, save a copy if needed, quit and reopen. Report the actual observed duration and any unobserved gaps. A short run cannot establish overnight reliability.
 
+## SHOW-04 · Interrupted stereo recording
+
+**Build 25 · Editor · Optional, 10 minutes.** Use a disposable local show with a familiar, non-flashing piece and built-in sound. Keep output low and leave microphones, streaming and external connections off. Do this only in rehearsal with no other recording in progress.
+
+1. Enable audio in **Sound**. Choose **Record → Record H.264…**, confirm that the movie includes stereo and use a fresh name. Play several seconds with a visible event and a sound. Click the running timer to stop recording and check the saved clip.
+2. Repeat with another unused name. Once you have seen and heard several seconds, choose **Stop audio** in Sound during capture. Muting alone leaves audio running. Leave the hardware connected. Does the recording stop with a clear explanation? If offered **Show Partial Movie in Finder**, open that copy and check what survived. A partial should be distinguishable from a completed take.
+3. Check the first movie is intact. If comfortable, enable audio and make one more short recording under a new name. Can you tell when it is safe to record again? End with **Stop Everything**.
+
+Record where sound stopped, what happened to the last picture, whether a file appeared and the first action you took to recover. If capture or audio is unavailable, record the blocker. Do not interrupt a performance to reproduce this case.
+
 **What automation can check** · Timing in decoded files, isolated failures, released note IDs, unchanged exports, texture limits and repeated rendering. It cannot hear the room, assess perceived synchrony or judge whether a warning is actionable while operating a show.
 
 [Record results](report.md) with the cue, device, elapsed time, last good action and recovery.

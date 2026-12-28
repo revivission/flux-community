@@ -40,6 +40,8 @@ In Editor connect **Text Emitter → Particle Renderer → Render**. Use two sho
 
 Are both lines legible and aligned as expected from the audience position? Check for clipping or changed type on a second Mac. Note whether it was clear that Elasticity belongs to the extra patch. Record unavailable fonts separately.
 
+For build 25, repeat the [cue and cable cases](build-25.md#predict-a-cue) with your normal scale and keyboard setup. Check the labels, scrolling, focus return and whether the difference between saved and effective values is clear without relying on color.
+
 **What automation can check** · Simulated gestures, layout state, control identity, saved settings, wiring and representative images. It cannot judge physical effort, reachability, VoiceOver phrasing, locating a window in peripheral vision or the instant a drag feels wrong.
 
 [Record results](report.md) with device, view, focus and whether the problem persisted after release.

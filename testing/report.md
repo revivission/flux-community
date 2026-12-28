@@ -23,6 +23,17 @@
 
 For first use, include elapsed time, first hesitation and any hint for every case, even a pass. Distinguish independent success from completion after help.
 
+## Build 25 observations
+
+Use only the prompts relevant to your [session](build-25.md). Keep one row per attempt when the setup or result changes. Record the first prediction before showing the expected result.
+
+- **Discovery and handoff** · Human, agent or both? First useful action, time, hint and who chose the card. Record the baseline and revised value, frame time and which files each app reopened.
+- **Cue or wiring** · Cue, preset, seconds, control, predicted result, saved and effective readings, then what happened on reload. Could you identify everything the edit would change?
+- **Saving or recording** · Label the files A and B. Which did you expect to survive? Note the phase, shortcut, message, final files and what you verified by reopening. Distinguish a complete take from a partial or recovered one.
+- **Rendering** · App that supplied the tool, build, graph depth if known, duration, dimensions, frame rate, elapsed time and last good frame. Mark preview and full render separately. For a queue, note the stored card, any pause and the actual output.
+
+Keep private test reports local or in the agreed private channel. Do not paste raw inspection output, prompts, terminal history, crash logs or private download links into a public issue.
+
 ## For an issue
 
 1. What were you trying to do? What was the last step that worked?

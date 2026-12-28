@@ -6,6 +6,8 @@
 
 Read only the prompts aloud. Let the person choose the app and use built-in help. Give up to four minutes per task, less if they want to stop. Ask “What are you looking for?” once if they are stuck. Write down the first intervention before offering a hint. Step in immediately to prevent unsafe output or replacing a file.
 
+For build 25, [finding the agent workflow](maestro.md#first-attempt) is a separate first-use test. Use a fresh participant if possible. If you reuse this session, note any previous exposure to Help or the examples.
+
 ## Prompts
 
 1. **FIRST-01** · “Show me something moving. Change the way it looks, then pause it while you explain what changed. Start it again.”
