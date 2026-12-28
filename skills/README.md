@@ -12,6 +12,16 @@ A skill gives an agent a repeatable way to help you make something in Flux. You 
 
 Start with Flux Editor on an Apple silicon Mac. The example can generate its own test sounds with Python 3. For dialogue, bring a separate recording for each object.
 
+## Let the viewer into a story
+
+![A boat waits for two taps, an amber light flashes on shore and a green light answers at sea](flux-playable-story/examples/signal.png)
+
+> Let me signal a boat from a lighthouse. Have it answer in my rhythm, then carry on with the story. If I just watch, let the keeper take my place.
+
+**[Try Across the Sound](flux-playable-story/examples/signal.md)** · [Read the skill](flux-playable-story/SKILL.md) · [Check the result](flux-playable-story/tests/replays.md)
+
+Use Flux Editor on an Apple silicon Mac and Python 3 for the example builder. Try the viewer or Full Pad. Six recorded gestures let you compare different endings to the interaction.
+
 ## Use a skill with an agent
 
 1. Read the skill and example first. Keep the skill's folder together, including the supporting files. Give your agent the path or link to `SKILL.md` and your creative brief. If it supports installed skills, use its usual installation method for that folder.
