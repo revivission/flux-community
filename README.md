@@ -39,6 +39,8 @@ Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and b
 
 [View the board](https://revivission.github.io/flux-community/roadmap/) or [browse all issues](https://github.com/revivission/flux-community/issues). Search for an existing ticket before opening one. Add a reaction to show support or comment with another use case.
 
+Our [gap analysis](https://revivission.github.io/flux-community/roadmap/#gap-analysis) starts with [Quartz Composer](https://revivission.github.io/flux-community/quartz-composer/) and [ComfyUI](https://revivission.github.io/flux-community/comfyui/). A feature in another tool earns a look. Each proposed change needs its own case before it moves to Planned. [Tell us about a task that could be easier](https://github.com/revivission/flux-community/issues/32).
+
 | Stage | What it means |
 | --- | --- |
 | [Ideas](https://github.com/revivission/flux-community/labels/ideas) | Community proposals under discussion |
