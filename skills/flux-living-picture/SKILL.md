@@ -17,6 +17,12 @@ Choose the least complex treatment that carries the story.
 - **An object travels.** Start with an empty background and a separate transparent object. If the object is painted into the original, read [Separation and repair](references/layers.md) first. Test the empty view before animating anything.
 - **A change of attention.** Frame the details that tell the story. Give the viewer time to discover each one. Apply the final camera Transform to the assembled picture so the object, reflection and shoreline stay registered.
 
+## Keep fixed details together
+
+Even a small shape and its Blend can each draw a full frame. When the shoreline, roofs and windows stay fixed together, combine them in one background PNG with enough detail for the closest view. Reuse that Image Loader for the base and Ripple. Save the layered artwork and keep the moving cutter, water mask and steerable light editable.
+
+For a short edit, work on a copy. Omit scenery used only in other shots. Zero opacity can leave the whole branch running. Check the full camera move and manual controls before removing anything the viewer could reveal.
+
 ## Give the creator control
 
 Try [Home Light](examples/home.md) for an offline example. Its picture, sea, lamp and boat are separate. The example is a starting composition for a coastal scene. For another subject, replace the geometry, mask and anchors to match the new picture.
@@ -29,3 +35,5 @@ Try [Home Light](examples/home.md) for an offline example. Its picture, sea, lam
 **If the picture needs sound**, wire **Time.Seconds → Expression.tick**, **Expression.Value → Threshold.Value** (Threshold 0.5), then **Threshold.Pulse → Sample Player.Trigger** (Event, Repeat 0). Start waves with `tick > 0` so a paused rewind cannot use up the recording at zero. For a bell at six seconds use `tick >= 6`. A short window can fall between frames. A held value fires once. Leave a low interval long enough to register before reusing the Threshold.
 
 [Check the crossing](tests/crossing.md) at rest, in motion and at the end. Inspect the visible output for a second silhouette, exposed seams, a moving horizon or a light detached from its source. Report which tests ran in the renderer and which ran in the live app.
+
+For live use, compare the busiest stretch before and after the edit. Run Editor’s Play mode and the fresh pack in Player one at a time on the same Mac. Match output size and Adaptive resolution settings. Record the displayed width and fps once playback settles. Check steering, light timing and restart.
