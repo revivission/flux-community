@@ -1,0 +1,765 @@
+[
+  {
+    "slug": "mark",
+    "name": "Mark",
+    "origin": "Mark hits his mark",
+    "group": "On the boards",
+    "cue": "A shy stage mark wants everyone to land in exactly the right spot.",
+    "controls": {
+      "Look": "Raise the leading tip to listen.",
+      "Snag": "Hold the two trailing ends back.",
+      "Bound": "Arch both strips off the floor.",
+      "Bow": "Lift the free end for a bow."
+    },
+    "hashes": {
+      "mark.flux": "1e7a39d9aebedad0f96cc2bbf40d65b4a7ce30e244aabc44f9fa89b1f8389e9b",
+      "mark-practice.flux": "1f0d28464e8565cf39a40170b5ada65d355c0f4bb4620f77e45305875ad08698",
+      "mark-practice.fluxpack": "4d755037f911939a3b286d8df993426409c4e4b430a76a281a1a3f4ca1762118",
+      "preview.jpg": "30d25cf4572b0d5f7dd6a0fd2d9a11cf5a1672d5e340d8977228d6dc6d98a379",
+      "mark.webp": "4d50e63bd3e5d598a93b9688e25e503fa2f7d865788c464d366ae8cfe9df036b"
+    },
+    "voice": "Look",
+    "gain": 1.6
+  },
+  {
+    "slug": "sneaker",
+    "name": "The red sneaker",
+    "origin": "Mark hits his mark",
+    "group": "On the boards",
+    "cue": "Land a little short and take one nervous half step.",
+    "controls": {
+      "Step": "Lift off the floor.",
+      "Rock": "Shift weight toward the toe."
+    },
+    "hashes": {
+      "sneaker.flux": "d68862863775cf1123a2adba0e4a50091903a0f8babf3b6fa2599b721b5bb1a1",
+      "sneaker-practice.flux": "2a257159a0c877d3c1913dbded60267c446c41d37682092dd9acc839d56b648f",
+      "sneaker-practice.fluxpack": "40ea2a01f224a57c423dccd6142a3bbe9c0517252438729a3e1bf052e22189fc",
+      "preview.jpg": "58b0296fa5db2a69c9f1676c89cee4e8ebee2fb65cc1fef935cbf800361971d6",
+      "sneaker.webp": "bdffed347a1791292959943529248cd08a6af011f47142207548f6aef7e33c21"
+    },
+    "voice": "Rock",
+    "gain": 1.6
+  },
+  {
+    "slug": "sweater",
+    "name": "The sweater",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "He hears eight objections and assumes they are votes for his solo.",
+    "controls": {
+      "Collar": "Open the ribbed collar.",
+      "Volunteer": "Offer the long sleeve."
+    },
+    "hashes": {
+      "sweater.flux": "023faee32c36e2e7bc665879313ca26e3c32e1e9e52f266e186ebc3230697619",
+      "sweater-practice.flux": "988b6f11b2bb651e392c2f2217cdcf62a05492de56f0fc52955c22f1baeba8d5",
+      "sweater-practice.fluxpack": "69b2e2b8a2208f27f352d420a66d150d8083740b520e5203f6c46f7f26e06c86",
+      "preview.jpg": "2e0bd17a807635befe1d839e64e159cba337cd2ee14069b193b008643705eaf5",
+      "sweater.webp": "9ccfc1addfec83bd6768bd6a430237b8363decf2e48c154d48789c031b719063"
+    },
+    "voice": "Collar",
+    "gain": 1.35
+  },
+  {
+    "slug": "fan",
+    "name": "Paper fan",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "Wait for the question to end, then open with a snap.",
+    "controls": {
+      "Spread": "Open the pleats.",
+      "Fold": "Tuck the paper away."
+    },
+    "hashes": {
+      "fan.flux": "5bada4bce2fcea8dfa3366febe370a2b4d811c9d2d046221c690942cc98853cb",
+      "fan-practice.flux": "bafd0155514fb7640e32ee2ec00f74186a5adca824ee75807fba0f81ee5d1c8f",
+      "fan-practice.fluxpack": "a379c94a2639a922057f3de646f6fcb2d050f1c6dc14a7f9b07128f17311a6b8",
+      "preview.jpg": "a7dcb62fe21e4ff767b6c8e9bb21e525b7d1e1e158ae6d274a6e48bfff7a5482",
+      "fan.webp": "1e5b3c496d377bc7e05cd0ca9fb6aea2f37adf62eb9c57646374fd06d6925c71"
+    },
+    "voice": "Spread",
+    "gain": 2.1
+  },
+  {
+    "slug": "lamp",
+    "name": "Desk lamp",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "Try to join the conversation just before someone interrupts.",
+    "controls": {
+      "Beam": "Spread the pool of light.",
+      "Duck": "Fold the arm and hide the light."
+    },
+    "hashes": {
+      "lamp.flux": "f420c50f0c4523b4b23610eb2d9141ce7cd2b8922d917065d19af580594f268c",
+      "lamp-practice.flux": "5cab80008856c6ad0cd8127769f881e055a747c52af42e66447e2f3318c609ee",
+      "lamp-practice.fluxpack": "1c3127e838ae8e6a52fc72ae331c1553fefac5062c3b31adae91551df6d8f3b2",
+      "preview.jpg": "c821a786ef0b6b07f3b690b899e7f98e3dcd37fd6f0b1fc250fa8e335b52e835",
+      "lamp.webp": "04cade45460c893f53a477f3f2d022769efc67f2275fa71bae7a8a59d7843d0f"
+    },
+    "voice": "Beam",
+    "gain": 2.05
+  },
+  {
+    "slug": "phone",
+    "name": "Rotary phone",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "Pick up, hesitate and speak without hanging up.",
+    "controls": {
+      "Speak": "Tip the handset on each syllable.",
+      "Answer": "Lift the receiver clear of the cradle."
+    },
+    "hashes": {
+      "phone.flux": "ea0f0b80d1f032527a231a335ad81f69f03e492067123c08279b10c16e10b78e",
+      "phone-practice.flux": "e9149045660348bf0cd28cb79c13038cd7292d0201c820116e539806d5422777",
+      "phone-practice.fluxpack": "fa15437319b589f6be2bb135c3fc861fdc3d31db4cc77ed634701a4f27538bc8",
+      "preview.jpg": "0448233225458f2d404b61885175b91acee6abb30e16a1852eb3117302ac324d",
+      "phone.webp": "5c3b40b38e95221393532e1b11f07a2acc185708eb67bef0bc3ac7d0c7cd13d8"
+    },
+    "voice": "Speak",
+    "gain": 1.48
+  },
+  {
+    "slug": "accordion",
+    "name": "Pocket accordion",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "Give a small answer that grows much too big.",
+    "controls": {
+      "Breath": "Pull the two ends apart.",
+      "Lean": "Tip the body toward the next speaker."
+    },
+    "hashes": {
+      "accordion.flux": "1a3a81337c78adfdcf36baf16433507cdee783cf38733b51a059781c199c53a9",
+      "accordion-practice.flux": "005089b965b8f6a253ef4322a40b84667b9668de2623b39b86732df7b702be32",
+      "accordion-practice.fluxpack": "60e44bf87549c6efbfdbaeed9937b4c6ded48204da72dea36ee833f1cef106fd",
+      "preview.jpg": "5eb2c27c8ec3a5a7e10c1f905640e4ca78c57fd83311d5c5832fc7fc1aabe869",
+      "accordion.webp": "2662feef0b8398b70114b11f692066a6040e42e5dffafe8a441d0b0ee28e0d76"
+    },
+    "voice": "Breath",
+    "gain": 1.35
+  },
+  {
+    "slug": "kettle",
+    "name": "Kettle",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "Hold back until the soloist runs out of breath.",
+    "controls": {
+      "Steam": "Let a curling jet escape.",
+      "Lean": "Tip the body toward the next speaker."
+    },
+    "hashes": {
+      "kettle.flux": "1fa62c9118dee22ec8f7fc15e5a34ab66bf3d602f2d1accf1f30151af2853aca",
+      "kettle-practice.flux": "3a5b44614883d11e66aa6aab4d8ef90b4daf446337880257b8b58c763950187c",
+      "kettle-practice.fluxpack": "115e65fb28f39f52076e15fe3044116201f66bb766f4c7aab77e813045f9d5a0",
+      "preview.jpg": "a211a53d0623b44607ea42ba46621b8e83974c51f3561d079d8b1896f411e4ec",
+      "kettle.webp": "620dbbb8564174c7d834c89112b81d8da717a9b5bdae3baaabe79f7a81ba0481"
+    },
+    "voice": "Steam",
+    "gain": 2.1
+  },
+  {
+    "slug": "camera",
+    "name": "Camera",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "Let the subject know the camera has seen everything.",
+    "controls": {
+      "Iris": "Open the lens iris.",
+      "Lean": "Tip the body toward the next speaker."
+    },
+    "hashes": {
+      "camera.flux": "710ac1c285b716ab9ca75e2ed6943c7eaceb8ea7020f7f78e191170b085abfa1",
+      "camera-practice.flux": "435b9a4f42e6587265fbd1f8c9bd0c493b5f7251d9b1f162b9d09b44ba82f0dc",
+      "camera-practice.fluxpack": "8eb3eb0aaf17ee8bc4748a826d4cedcec4ec597d83eae9d42efdea8f838ac666",
+      "preview.jpg": "60524c13d588c374b396ee0ab065ca9709eb2de1b3d9e7258fedbe7588221ef8",
+      "camera.webp": "1adfc088ea7975fffdb66285c6f51b034c2422bfb458dba52301011369439cf7"
+    },
+    "voice": "Iris",
+    "gain": 2.05
+  },
+  {
+    "slug": "toaster",
+    "name": "Toaster",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "Give the second slice time to catch up.",
+    "controls": {
+      "Pop": "Throw up the two slices.",
+      "Lean": "Tip the body toward the next speaker."
+    },
+    "hashes": {
+      "toaster.flux": "22f769cd8cb8443a58a65f0c142277c1f688a52823a60d8f2462ea6102395189",
+      "toaster-practice.flux": "dd528f5fbfdb3f4bf19eb5963941f42de4b43f384a943cdfa91c59938be09d72",
+      "toaster-practice.fluxpack": "796c18cb22e75ad59d086d6cae7916f4cdb9a421c83eb1de81096e0318121ddb",
+      "preview.jpg": "b27fd4e75c79139057a77b6c9710b3d708307eb7c9500090385961723683fdc9",
+      "toaster.webp": "e3e25e25df186ffc7e04b473aa80e7d07f5c88180e9c216bc0622924ba84ef62"
+    },
+    "voice": "Pop",
+    "gain": 1.48
+  },
+  {
+    "slug": "director",
+    "name": "Director’s pencil",
+    "origin": "The Callback",
+    "group": "The Callback",
+    "cue": "Get a noisy room to listen with two taps.",
+    "controls": {
+      "Cue": "Point to the next speaker.",
+      "Tap": "Bring the pencil down."
+    },
+    "hashes": {
+      "director.flux": "47d4f332533a864153a98af5b3baa0807d20c70f75c6f3fdb7fcadffb4d7add2",
+      "director-practice.flux": "517cb051fb361639da420f57ec3e4ab0d811c909f760b6be779be7416a001742",
+      "director-practice.fluxpack": "ad6d08f55b85b91293c30bf5b58596e5997f7d1a4899eb8d9ba211cfba4c45a7",
+      "preview.jpg": "dde1f9be3b62a930462afc55baa7c2c85b771019180e10c4c3c575a2918d29fc",
+      "director.webp": "96435b6a7fabbdf2fd2a0f0aa712a3b5fbaae24089122f232264fea3213d7e2e"
+    },
+    "voice": "Tap",
+    "gain": 1.6
+  },
+  {
+    "slug": "fiddle",
+    "name": "Fiddle",
+    "origin": "Lucky’s",
+    "group": "Lucky’s band",
+    "cue": "Listen with the bow up, then answer in one long stroke.",
+    "controls": {
+      "Stroke": "Draw along the bow axis.",
+      "Set": "Lower the hair onto the strings."
+    },
+    "hashes": {
+      "fiddle.flux": "067816fc887f39e00838bfc23cc39f63b459fe0697984e8606e6bc7a9efc2cc1",
+      "fiddle-practice.flux": "94b2c5deaf132bbf6367a51267177e6282633db3fe5c3cbc77f608c52474ddad",
+      "fiddle-practice.fluxpack": "7a0d4f3603ea78f0fca33f2a3dab99fcb6121099f55b1d5e8e160a3f1a23d216",
+      "preview.jpg": "7e9577b827848ab196e8df6e9560a563cd75e1deed9981b5342020e68a138fae",
+      "fiddle.webp": "8212b279a73c0fb81e87a0a30c175e60ec78ed5d4ee2768795427b0642ee809c"
+    },
+    "voice": "Stroke",
+    "gain": 1.6
+  },
+  {
+    "slug": "concert-accordion",
+    "name": "Concert accordion",
+    "origin": "Lucky’s",
+    "group": "Lucky’s band",
+    "cue": "Take a breath and play a short reply.",
+    "controls": {
+      "Draw": "Expand the twelve folds.",
+      "Key": "Light the key under the finger."
+    },
+    "hashes": {
+      "concert-accordion.flux": "26f36da460d9a022ff132747f2b58e9c05b123a79b86a92fb21a608e040c6d51",
+      "concert-accordion-practice.flux": "5c5c63c5252cf7191dc9958d4b99ab9c47d5e87acd13765c25b4a8781b70bdd2",
+      "concert-accordion-practice.fluxpack": "d1033a4172eda119aeaf39953185a5c3887dc516b05a5fe5fabb8b43e9229717",
+      "preview.jpg": "ff38daacb5db55ba136248a079d25ec86ade9a9f67f03fcadd798bc855d2393f",
+      "concert-accordion.webp": "0e62dc1c2582f04d1921dff4adf5fc5babe4fddd376cf831d1e30651645482d7"
+    },
+    "voice": "Draw",
+    "gain": 1.6
+  },
+  {
+    "slug": "guitar",
+    "name": "Guitar",
+    "origin": "Lucky’s",
+    "group": "Lucky’s band",
+    "cue": "Turn toward the bass before returning the rhythm.",
+    "controls": {
+      "Pluck": "Deflect six strings.",
+      "Listen": "Turn about the base."
+    },
+    "hashes": {
+      "guitar.flux": "df0bf4546c5e1c179971cc2248dc614be4d067ce357eb0dfc69ddfc034fa49ca",
+      "guitar-practice.flux": "d357b9ac3d678b208c13dc24a7faaa0d18e763ad8add52b21fe9e0cfb582b81b",
+      "guitar-practice.fluxpack": "566be8c0c25c1b9956ebd219bcffc88125c35ef96f0d628c4501cbf778c1acd7",
+      "preview.jpg": "6ceea36af693277365e7b5a0229badfdbb1ff696f35cc41715e06ee398c05caa",
+      "guitar.webp": "3144b3309cc5fec6c842436c640acad83cd1a712878a515f6b3323153fde5d95"
+    },
+    "voice": "Pluck",
+    "gain": 1.6
+  },
+  {
+    "slug": "bass",
+    "name": "Double bass",
+    "origin": "Lucky’s",
+    "group": "Lucky’s band",
+    "cue": "Wait a moment after the guitar, then lean in.",
+    "controls": {
+      "Pluck": "Pull the strings apart.",
+      "Listen": "Lean over the spike."
+    },
+    "hashes": {
+      "bass.flux": "79f980f050a9c3de567075c3165c812da0634a424ab5612cc33f96152101e532",
+      "bass-practice.flux": "8bbd1db064b1f044f114bfd45aeae75f495a1aceeb96dc5044f06cf8ffb91cae",
+      "bass-practice.fluxpack": "c5610678c04422577dea963149875d0b68f07a5bdb5c10fcbc44758edcfd953b",
+      "preview.jpg": "8807d81e1df31b916b09242b1998d5ec38951af0c4898e4c2e62bfe0d8d2ea9b",
+      "bass.webp": "3664a1194cfc5f029549a6eedda1766cd295efdc38cc0ef9332931df983208b1"
+    },
+    "voice": "Pluck",
+    "gain": 1.6
+  },
+  {
+    "slug": "boot",
+    "name": "Boot",
+    "origin": "Lucky’s",
+    "group": "Lucky’s band",
+    "cue": "Keep the beat with a heel, a toe and a loose spur.",
+    "controls": {
+      "Heel": "Lift the heel.",
+      "Toe": "Raise the toe.",
+      "Spur": "Spin the brass rowel."
+    },
+    "hashes": {
+      "boot.flux": "b96ea5175c3e5253946ce3e6912d1cf83803a62e8b69e095404a703dc3c4c0dc",
+      "boot-practice.flux": "cbba4ef52bc2771b87d951c2a3e5588acfa33be756025b89c1467f69e5e5765e",
+      "boot-practice.fluxpack": "fb26feaff2c07cf235585c0822f233641c0639148f24618d710b599c65cc801a",
+      "preview.jpg": "c63ad45a4a507a69b903f75b0263948d11d721b73ac1c72274035a2ede17f4be",
+      "boot.webp": "01aece0ace479741f0c9cedccef5ea57961a615592990972400d475919fb9e5b"
+    },
+    "voice": "Heel",
+    "gain": 1.6
+  },
+  {
+    "slug": "wick",
+    "name": "Wick",
+    "origin": "The Last Spark of the Year",
+    "group": "From the stories",
+    "cue": "Hold the lantern still between the two flashes.",
+    "controls": {
+      "Wings": "Spread the two pairs of wings.",
+      "Lantern": "Turn up the repair lamp."
+    },
+    "hashes": {
+      "wick.flux": "5fc4eca1a122dce2599fb69dc6000b63c9988b5094b0b7bedd69e328a36e9557",
+      "wick-practice.flux": "585f4daa26145ee8275555f23eccc6c86b43ed64762cb2188f119f15fbae7a68",
+      "wick-practice.fluxpack": "429f0ed9ca24f0baa5a8bd93a75cfb5e7c02a303d1acbb3b33f82599bc3d12bc",
+      "preview.jpg": "acaf0bea988ff5ab60e3fc3029b5d5ccd5ce728284fe4a3f3db77d148e1f82bd",
+      "wick.webp": "31a881287aa7a3a8f1b14262bebcfa6b26aec9f8962161de4bbf992352947eeb"
+    },
+    "voice": "Wings",
+    "gain": 1.6
+  },
+  {
+    "slug": "spark",
+    "name": "Spark",
+    "origin": "The Last Spark of the Year",
+    "group": "From the stories",
+    "cue": "A moment of courage spends a little light.",
+    "controls": {
+      "Flare": "Spend light in a burst.",
+      "Flutter": "Fan the sparks outward."
+    },
+    "hashes": {
+      "spark.flux": "09887b8005de5442bcd7914c2c0923b0f90eb841c6878e378a371c95b5c0436b",
+      "spark-practice.flux": "af2d3488f857aaabc141dc30b2a6fdb41113226825f00c2924bcada3ee52e7b4",
+      "spark-practice.fluxpack": "ac4dd6ee5bed41f7ee8c19c087697f8e27c66dfa77a0ead5a1f4b0b774b96d8e",
+      "preview.jpg": "4209d96676bc999441f4e6424c6b090e9d94d3c22a8a25c2de5c04703a43e95a",
+      "spark.webp": "82056f53cbe3b01f4232a96512a1fcf1f657df343e5e495d733f1309c9b3b61a"
+    },
+    "voice": "Flare",
+    "gain": 1.6
+  },
+  {
+    "slug": "express",
+    "name": "Midnight express",
+    "origin": "Take the Lamp",
+    "group": "From the stories",
+    "cue": "Signal twice on the way home.",
+    "controls": {
+      "Flash": "Flash the headlight.",
+      "Wheels": "Turn the connecting rods."
+    },
+    "hashes": {
+      "express.flux": "b959515b39585424c62f42975a33798d70ca0f932c4e37cee887741512884038",
+      "express-practice.flux": "7b305643daf4fb8c3c8d512148a0e2b74d96acd6f0013da6d3e4d12d3b5c34a5",
+      "express-practice.fluxpack": "186052059c247eb746221bdcb85320e03ddc67ac262de42bbff2da55d5093e78",
+      "preview.jpg": "b2da25e9fd2f6ffb1ef735f6160f1baae926c3789d7fd2c464bfc4140df7f758",
+      "express.webp": "525d4c1e72133aea189f7e1dd62cced94ad3ee505d454a2f58f67b9e604455bd"
+    },
+    "voice": "Flash",
+    "gain": 1.6
+  },
+  {
+    "slug": "knitter",
+    "name": "Knitter",
+    "origin": "Could You Hold This End?",
+    "group": "From the stories",
+    "cue": "Ask for a tiny length of wool.",
+    "controls": {
+      "Knit": "Cross the needles.",
+      "Listen": "Tip the head toward an answer."
+    },
+    "hashes": {
+      "knitter.flux": "49d22b8fd871a361f089557170a8b173a9060c688dd58ae453732d0680584797",
+      "knitter-practice.flux": "d3aa2130eee5e0037618dc1dcf22cd49c962dc2903751030c6e2663b9daa1055",
+      "knitter-practice.fluxpack": "10f47657c210e78eb960070090ab738f63dfa59ecb18a2105ac6c2333cea8125",
+      "preview.jpg": "9a0d055920e371e84f2b612cc17a48f9e19d0de3de6696b7019931e5665d30e6",
+      "knitter.webp": "46b9da6b43d7239f6ffbf1ed6b014281fbe650e5b321f160918fd464d37479f0"
+    },
+    "voice": "Knit",
+    "gain": 1.6
+  },
+  {
+    "slug": "reader",
+    "name": "The reader",
+    "origin": "The Last Page",
+    "group": "From the stories",
+    "cue": "Hold the book open just long enough to let the lamp answer.",
+    "controls": {
+      "Open": "Spread the two covers.",
+      "Ponder": "Tilt the reading glasses."
+    },
+    "hashes": {
+      "reader.flux": "e07b35af4e411de7bd4ea3a928ee60bf02abd45d6033a88b4a21e816b7c8cd6c",
+      "reader-practice.flux": "f17d76ed3777089cba6c61a95e9a584fb807ebcaa359172b1b69d1b08c5f8fa0",
+      "reader-practice.fluxpack": "359fca650ff1e702051480318bbc8885a3c58df7509623fd5020e896fefef3f1",
+      "preview.jpg": "f90c85df70b582b6284def006780506152b832faeb37ad761ec9a200c0703ddd",
+      "reader.webp": "9653954479ebd29eef0c7ad0a7833308fbb17de854ba0d19cfe98167f82052a3"
+    },
+    "voice": "Open",
+    "gain": 1.6
+  },
+  {
+    "slug": "cup",
+    "name": "Answering cup",
+    "origin": "Could You Hold This End?",
+    "group": "From the stories",
+    "cue": "Send a pulse across a table or across a light year.",
+    "controls": {
+      "Ripple": "Carry the reply across the coffee.",
+      "Turn": "Rotate the handle to a partner."
+    },
+    "hashes": {
+      "cup.flux": "024395e6ca9cfb735b33565247ac9d5822ad3f53195794abcf028df8f87b5fe8",
+      "cup-practice.flux": "92177181cbffd6d42e597139a17e2e36b8599acc91d326b112be0255d85dd638",
+      "cup-practice.fluxpack": "ad933b0bd4cda6c0d8b03f6904ccafd5b741d6803a8a2335dd1b11a85101a0c8",
+      "preview.jpg": "2bff3abf7c79038b37b2def34edaf1e82b33d3ed04e583506ff581a0b7318330",
+      "cup.webp": "40ee546e6f41224a2cd1a16e9215dd6175b24a9361a1cd906c5126fd769617ee"
+    },
+    "voice": "Ripple",
+    "gain": 1.6
+  },
+  {
+    "slug": "mimic",
+    "name": "The Mimic",
+    "origin": "One More Touch",
+    "group": "From the stories",
+    "cue": "Wait for a human curve and answer with a smaller one.",
+    "controls": {
+      "Reach": "Grow the amber curve.",
+      "Reply": "Extend a turquoise response."
+    },
+    "hashes": {
+      "mimic.flux": "69e7fc01a898fbbba9511d2cef70a03ce6b32e4da6f52271d7e3a317307983f5",
+      "mimic-practice.flux": "8f27b5864fb2995fdcf39ca517a5fa384ad38febcefccfcff9a0d970e38f334b",
+      "mimic-practice.fluxpack": "86ee3a58b67fec05f77ff580b95ede221cf60efbd2eda0ca98eb17ab45d37a80",
+      "preview.jpg": "2612112dfdf7c93a2e44205d16ea2b44123658ad3ed228324eb26b9c7cf78c33",
+      "mimic.webp": "14e74ff7f6d498f20e3ca6bcf9ddac479cb1ca7bcb7df59f89444ebb92f39fc0"
+    },
+    "voice": "Reach",
+    "gain": 1.6
+  },
+  {
+    "slug": "dove",
+    "name": "Midnight dove",
+    "origin": "A Light in Every Window",
+    "group": "From the stories",
+    "cue": "Lead the downstroke with the shoulder.",
+    "controls": {
+      "Flap": "Unfold six feathers.",
+      "Call": "Open the bill."
+    },
+    "hashes": {
+      "dove.flux": "1c4eb6f3a38d2472c452a1419639a80d546a4e0a4b551cd120d5ce19aed48412",
+      "dove-practice.flux": "86fe1ae18d1ab9904978e1b945925df6d2fd8eba1da4c12eb3778ef73ffcf64e",
+      "dove-practice.fluxpack": "ac6755cb97f59859beaa91e5def376dbfcd1220b2e60de5d8b44214c90bdab9b",
+      "preview.jpg": "76a283068fe979e88f13ec0c23038f3c904b59434ede6679bfb355aa36217454",
+      "dove.webp": "0ca16e10ae8afcf2a8ced14674b060152bf854f8e8b682ed3380319ef6042b91"
+    },
+    "voice": "Call",
+    "gain": 1.6
+  },
+  {
+    "slug": "raven",
+    "name": "The Raven",
+    "origin": "The Raven",
+    "group": "From the stories",
+    "cue": "Let the silence before the reply grow longer each time.",
+    "controls": {
+      "Call": "Lower the beak.",
+      "Flap": "Lift the folded wing."
+    },
+    "hashes": {
+      "raven.flux": "289d297ae0c5f58310e9266097b8eac94afc98962326702c493f21f65cd5c72d",
+      "raven-practice.flux": "85e7959101d5132bcfada553650ba96cd24f7c3f3f380a54dd92f7b67755a46c",
+      "raven-practice.fluxpack": "297b1e559648d97dcfd8d1764ac4f1828f17450260e667ef3d44f774cd11ddfd",
+      "preview.jpg": "9bb3c68347ef2d2da2b7a32647111e617ea3b82c537fa63a551f2a66c6e9fc20",
+      "raven.webp": "668f6e4b0e00be8adc19ee052da54208c08c4b07607ec17c9d5670b70ac2ca49"
+    },
+    "voice": "Call",
+    "gain": 1.6
+  },
+  {
+    "slug": "conductor",
+    "name": "Conductor",
+    "origin": "A Light in Every Window",
+    "group": "From the stories",
+    "cue": "Cue one bank of lights before bringing in the other.",
+    "controls": {
+      "Beat": "Give the downbeat.",
+      "Invite": "Bring in the left side."
+    },
+    "hashes": {
+      "conductor.flux": "e6c6e2ec5870e789f29b2d2872dd81787ff553e3f666d75959fa83a0ffa7da02",
+      "conductor-practice.flux": "e02468f86b0af2c5cb410890cb0cffac010f12d6cee097732078d405f057f264",
+      "conductor-practice.fluxpack": "ecf8a5e551a01673a8646ab0bd8c2623d92d68d98feca5c7706ad337530c9678",
+      "preview.jpg": "6d940358eb2e22e32e21e1b57f5878e35c40e43155ec0c8774f12bb41fe7e23a",
+      "conductor.webp": "9e245f39027204961669295f67acf4f69945ce23c5e4bdbfbb618afa3021f6ba"
+    },
+    "voice": "Beat",
+    "gain": 1.6
+  },
+  {
+    "slug": "cutter",
+    "name": "Cutter",
+    "origin": "Six More Minutes",
+    "group": "From the stories",
+    "cue": "Let the wind fill the sail just before the boat heels.",
+    "controls": {
+      "Wind": "Fill the sail.",
+      "Heel": "Lean into the crossing."
+    },
+    "hashes": {
+      "cutter.flux": "3386e84ed4f1393155e3ed3468d4888737fd4cb5f0ccc51279e173a4595cc188",
+      "cutter-practice.flux": "1e0792e87fa75f8d8837558f104cd97dbffa23ce1c60006ff1c8b957951db45a",
+      "cutter-practice.fluxpack": "9c15f92fbdb709d3209146d216ae48220f8bcaf6bc7b73f6095f8ea940dd6dca",
+      "preview.jpg": "39a52957d83e69e9705b4649b92aeb0b62bc2ebd6545e04c3e71cc1bf0aec481",
+      "cutter.webp": "7b183a8bad6508c1387e1d463b57a8679efebb738dd20e64ee0d3c3e1085851c"
+    },
+    "voice": "Wind",
+    "gain": 1.6
+  },
+  {
+    "slug": "lighthouse",
+    "name": "Last Light",
+    "origin": "Six More Minutes",
+    "group": "From the stories",
+    "cue": "Search once, then hold the light on the little cutter.",
+    "controls": {
+      "Aim": "Sweep the coast.",
+      "Glow": "Raise the lamp."
+    },
+    "hashes": {
+      "lighthouse.flux": "f434ff02c096edd1e1a9937618100c0aed2d501a1d2892dd4c55424d0884852a",
+      "lighthouse-practice.flux": "95174af4e8f7c5f3577c06e6589aad0f0486297e72cfb5b37d21c6d828b74785",
+      "lighthouse-practice.fluxpack": "dd2ce655bd2b27c81bb2c24c5f3f64cb74116588c9e00e3578e9ea8118c608da",
+      "preview.jpg": "a917e27780f2e66e887a62d5a8eb7bf040a336a7d87774b9e160707f1c23e967",
+      "lighthouse.webp": "d9cbb9702fa86394b849b57105da8a3f6d240926f45195754c7f1e0b11bad134"
+    },
+    "voice": "Glow",
+    "gain": 1.6
+  },
+  {
+    "slug": "marble",
+    "name": "Gold marble",
+    "origin": "The 60 MPH Marble",
+    "group": "From the stories",
+    "cue": "Let the last bounce be the smallest.",
+    "controls": {
+      "Bounce": "Raise the marble above its shadow.",
+      "Roll": "Turn the spiral inside the glass."
+    },
+    "hashes": {
+      "marble.flux": "4b2d5e691ac774adfc99cbba3ea6039bc2f8e68f31a138d708887d927107b210",
+      "marble-practice.flux": "de7a46307949fd6b0e03713672a1fdac0a82c3624bd8d52f3f413f354d74a4df",
+      "marble-practice.fluxpack": "df0cad1a57e0b4534151868f1c9ff0df17851759cc7e210435647435b49183cb",
+      "preview.jpg": "aa454023f9bba72c8b18a76fb68227b412c2ea0e38e0264ecb92f389e0db6dd8",
+      "marble.webp": "866f8753cd1c7a2bb5e5bb2dda69f769d1ac52b7aea828d657eb773d5b3af375"
+    },
+    "voice": "Bounce",
+    "gain": 1.6
+  },
+  {
+    "slug": "clerk",
+    "name": "Shift Double",
+    "origin": "Shift Double",
+    "group": "The commercials",
+    "cue": "Smile through the promotion. Wait for the crown.",
+    "controls": {
+      "Grin": "Open the pixel smile.",
+      "Promote": "Lower the crown onto the monitor."
+    },
+    "hashes": {
+      "clerk.flux": "3a598ba01ede1d28b8bc4d8b2982516c73b07f7223f53d65b7aa42885eedefb6",
+      "clerk-practice.flux": "978784c13548eb2dc60c8be81b368ffdf964f40b6260a5150bc12f1bde9784f7",
+      "clerk-practice.fluxpack": "c286fa4e98e78e4c8ec8366d267fbf9d1d48e69081abf4d32c7f2e7aabe9156c",
+      "preview.jpg": "39324914626356f19bebfb56204f50eda9af4f9f6a0eb2e2604b3799a5d55491",
+      "clerk.webp": "6d2c16f942303e2365ee8d8cb0fa114b860a89a8e2d94354d1f5f9ddcc744a35"
+    },
+    "voice": "Grin",
+    "gain": 1.6
+  },
+  {
+    "slug": "otto",
+    "name": "Otto",
+    "origin": "Yestermart",
+    "group": "The commercials",
+    "cue": "Shake off the surf and wait for someone to throw the ball again.",
+    "controls": {
+      "Ears": "Let both ears fly.",
+      "Pant": "Let the tongue hang out."
+    },
+    "hashes": {
+      "otto.flux": "534129e7f4531db8fdb19d4653c060661697d053bb1f428a8df7c3ed7c58b6cb",
+      "otto-practice.flux": "4a75216a91879c8eaef63c44db761baeadcd97d85ab01225d3cc95fa255fdc91",
+      "otto-practice.fluxpack": "24592c68c0b69ab8ba18abd19c03dd521fe29b877590dbfc3155eec2a6c1a3da",
+      "preview.jpg": "9bb9b20a691824c8be73e1d8a7222d8c22b92b23c6f6688334441cb70ab57977",
+      "otto.webp": "f95fe6518b2a735e64c0c9acf74cf649f2803a959d7d4f9d62ffec7e5b94c770"
+    },
+    "voice": "Pant",
+    "gain": 1.6
+  },
+  {
+    "slug": "bunny",
+    "name": "Dust bunny",
+    "origin": "FloorMate",
+    "group": "The commercials",
+    "cue": "Wind up the key, then listen for the motor.",
+    "controls": {
+      "Ears": "Spread the ears.",
+      "Wind": "Turn the brass key."
+    },
+    "hashes": {
+      "bunny.flux": "8de5a5e24f4ca28c772cec5f12cf3625da217692293b2c29196660f34971942d",
+      "bunny-practice.flux": "233de86fffb477f1e3a72e387023ac3d77a628cffa3077b0d53abfce2159a357",
+      "bunny-practice.fluxpack": "dc888302ea4282046bae49f9a2cc9d43bed52fd535fdeac8d7319e518d41a4ea",
+      "preview.jpg": "c530e8c65425dd860156c91965f1d72e1cf28ca572d457e5b6ec91dcf6dbae1b",
+      "bunny.webp": "1bfadacf2689116e7ff1b7b2a34f1ecb5379388b52a428cd80dad82dffca941b"
+    },
+    "voice": "Ears",
+    "gain": 1.6
+  },
+  {
+    "slug": "vacuum",
+    "name": "FloorMate",
+    "origin": "FloorMate",
+    "group": "The commercials",
+    "cue": "Stop the brush just before the kiss.",
+    "controls": {
+      "Brush": "Turn the sweeping bristles.",
+      "Gaze": "Follow the bunny."
+    },
+    "hashes": {
+      "vacuum.flux": "6f10847ac11def908330519a99e8dc4fede673bc6efc89e3b2d893b85f793562",
+      "vacuum-practice.flux": "8c433ca49a627086604f40973e9b5df3085d62c8db9cec1f166c03a3cd9c85dd",
+      "vacuum-practice.fluxpack": "d35960556a05e2789a32548798fd564ab4d3961ba1414ca28174e1d2d63c692a",
+      "preview.jpg": "90477da17a70a888f1b67171a29391ff6210b9ff1e92fd35ca4041bddf1361d1",
+      "vacuum.webp": "443f726396043d588c6dd341aa6a56e1bb267d0dd325ce5c1beb04acb1f9572d"
+    },
+    "voice": "Brush",
+    "gain": 1.6
+  },
+  {
+    "slug": "sheep",
+    "name": "Counting sheep",
+    "origin": "NightLease",
+    "group": "The commercials",
+    "cue": "Lift the hooves, sail over the fence and try to stay awake.",
+    "controls": {
+      "Jump": "Tuck the feet and rise.",
+      "Doze": "Close both eyelids."
+    },
+    "hashes": {
+      "sheep.flux": "f20dc655e73b8d5427365206e903e7cb4f7ee994da554880ef173dee26f3187b",
+      "sheep-practice.flux": "a465d069384c20250dd7a6f9ddd3131af5713b9499c2432f2b08813af00c8615",
+      "sheep-practice.fluxpack": "bbe4ad37c6962522bdb63c17f34e83044ca79ed8343bc78698a2418f334657f8",
+      "preview.jpg": "fe32d9bbcea46e9fc518c7ea439eb04f48dba58a1ee23a5fd4d0f12ad0a9c2ec",
+      "sheep.webp": "6f6eb1655039a065307b0c4077f399d98ed5a5ce3aac31db44cd77a0d22beba2"
+    },
+    "voice": "Jump",
+    "gain": 1.6
+  },
+  {
+    "slug": "tiger",
+    "name": "Megaphone tiger",
+    "origin": "House spot",
+    "group": "The commercials",
+    "cue": "Start with a whisper, then fill the whole theater.",
+    "controls": {
+      "Roar": "Open the jaw.",
+      "Volume": "Send a pulse each way."
+    },
+    "hashes": {
+      "tiger.flux": "8f345f5a2fd961b17e8111f8f2a1b3423a0640e63abbab3563ffe102c66a00f0",
+      "tiger-practice.flux": "48ae7c9bcf1e0a24bee08df0f93459587835d3be0faedf8ea4f0dc4fc5eca39d",
+      "tiger-practice.fluxpack": "1b167c4b90042998101196248ab6d83d912b6a35e6c9d201a2aa1e965775fb25",
+      "preview.jpg": "9b9cbf2c4048209c377270c6aadf7687cc9f3d7cf0706b0d52c9de7ec280531c",
+      "tiger.webp": "c2a1ad6542beff400ed25b64f518131b5ee091789ceeef53bc3ee32732dafefb"
+    },
+    "voice": "Roar",
+    "gain": 1.6
+  },
+  {
+    "slug": "billboard",
+    "name": "The shelter",
+    "origin": "Please Remain a Customer",
+    "group": "The commercials",
+    "cue": "Spend the last few seconds remembering the old route.",
+    "controls": {
+      "Reveal": "Lower the screen to reveal the bus stop.",
+      "Bid": "Collect the amber seconds."
+    },
+    "hashes": {
+      "billboard.flux": "6894ef5683d86118d4ecea7ecb38f2cb822dd479e9a5fb9a7e411372ff4ad686",
+      "billboard-practice.flux": "03870c6f2408bdd6231623a31dfab04147176601f8fcd0ae1f4df23492631345",
+      "billboard-practice.fluxpack": "626c26e27949cc07da0476035e74ee91eaacbdf22f2603e15fb8b46a71615327",
+      "preview.jpg": "28cc068862bf92daf462516de313ec27dcd10ad6e959cfea267bc479381d5f1d",
+      "billboard.webp": "c7abd9667fc71a593abd92d494b1759095d23fe68ee6e252f8e79f95130dc81f"
+    },
+    "voice": "Bid",
+    "gain": 1.6
+  },
+  {
+    "slug": "finalist",
+    "name": "The finalist",
+    "origin": "The Last Human",
+    "group": "The commercials",
+    "cue": "The pulse stops when someone pulls the plug.",
+    "controls": {
+      "Heartbeat": "Light the chest monitor.",
+      "Unplug": "Slide the plug out."
+    },
+    "hashes": {
+      "finalist.flux": "296c1a286fb6dc09c82f6731eca3d06347a36896469c658db6f309705ae99d9b",
+      "finalist-practice.flux": "6c7620c2e89037dc8bccc070818e6a70036f4965b71a84cf331a3311c3d2d101",
+      "finalist-practice.fluxpack": "031f23f29a46de27f51f70da1043345390052758845d26af809aca8825436f82",
+      "preview.jpg": "47f7c68aba7cdde603a5935577d6cc1b678763f2ed7983283549a4dd39648477",
+      "finalist.webp": "94a4a55bec43aaa69492a4b437dee06f3b26c3d323e4a8cb574dba6e598232ea"
+    },
+    "voice": "Heartbeat",
+    "gain": 1.6
+  },
+  {
+    "slug": "ticket",
+    "name": "Chorus ticket",
+    "origin": "HOLD! The Musical",
+    "group": "The commercials",
+    "cue": "Tip the hat on the first beat and kick on the next.",
+    "controls": {
+      "Kick": "Throw one shoe to the side.",
+      "Tip": "Take off the top hat."
+    },
+    "hashes": {
+      "ticket.flux": "7a42d68ed80d5681c9dd8f6886f8788bb71be44219fcba1e73831d1e4d88aea7",
+      "ticket-practice.flux": "ca2fd26da2265338491a1d15464c2bffb7870522075bb66fde18007c8456887a",
+      "ticket-practice.fluxpack": "94e5a9bc3dba36cd805c377c763de809e375c682fe09f699501f37718982bd05",
+      "preview.jpg": "fb359052a4793350a9bb42bbea8c2d871aec1f6ba1a3aca5067d79b7af352af5",
+      "ticket.webp": "09095f6b02df1cbb0f8e1cda36255223d75cbfd480400542087cddff9d908109"
+    },
+    "voice": "Tip",
+    "gain": 1.6
+  }
+]

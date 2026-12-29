@@ -35,7 +35,7 @@ Listen to Mark answer the director with two little peels of tape. When the telep
 
 **Choose from 38 character patches**
 
-Pick a name, choose **Download raw file** on GitHub, then load the file into a Stage. For a scene with two actors, try giving the director’s pencil a question and letting the boot tap out the answer.
+[Try the gestures in the Character library](https://revivission.github.io/flux-community/characters/). Each library patch has an optional Voice input. For the original silent Stages used in this film, pick a name below and choose **Download raw file** on GitHub. For a scene with two actors, try giving the director’s pencil a question and letting the boot tap out the answer.
 
 **On the boards** · [Mark](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/mark/mark.flux) · [The red sneaker](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/sneaker/sneaker.flux)
 

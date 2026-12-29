@@ -5,6 +5,7 @@ import { parse } from 'parse5'
 import { parse as parseYaml } from 'yaml'
 import { stageReleaseAssets } from './release-assets.mjs'
 import { stageProjects } from './projects.mjs'
+import { stageCharacters } from './characters.mjs'
 
 const repo = 'https://github.com/revivission/flux-community'
 const git = (root, ...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' })
@@ -150,6 +151,7 @@ export function build(root, releaseAssets = []) {
   const { offset, featured } = grid
   writeFileSync(index, html.slice(0, offset) + cards.join('') + html.slice(offset))
   console.log(`Skills library: ${featured.size} featured, ${cards.length} generated`)
+  stageCharacters(root, output, revision)
   stageProjects(root, output, revision)
   if (releaseAssets.length) stageReleaseAssets(output, releaseAssets)
 }

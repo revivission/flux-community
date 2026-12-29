@@ -24,6 +24,7 @@ Use Editor build 30 or later for automatic show playback. [Check a transition](t
 
 - [Follow a note through Build 29](https://revivission.github.io/flux-community/build-29/) and [try an edit you can undo](testing/maestro.md#review-one-change).
 - [Play a demo or try an experiment](https://revivission.github.io/flux-community/library/). Start with a [Piano Rain timing experiment](https://revivission.github.io/flux-community/experiments/) or change the fine print in [Billboard Marketing](demos/billboard-marketing/).
+- [Meet the cast in the Character library](https://revivission.github.io/flux-community/characters/). Try a gesture, download a character patch and connect a voice in Flux.
 - [Download a skill](https://revivission.github.io/flux-community/skills/) to animate a picture, make objects speak or let the viewer take a turn.
 
 ## Community
