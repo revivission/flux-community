@@ -41,7 +41,13 @@ Use Editor build 30 or later for automatic show playback. [Check a transition](t
 
 [View the board](https://revivission.github.io/flux-community/roadmap/) or [browse all issues](https://github.com/revivission/flux-community/issues). Search for an existing ticket before opening one. Add a reaction to show support or comment with another use case.
 
-Our [gap analysis](https://revivission.github.io/flux-community/roadmap/#gap-analysis) compares Flux with [Quartz Composer](https://revivission.github.io/flux-community/quartz-composer/), [ComfyUI](https://revivission.github.io/flux-community/comfyui/), [TouchDesigner](https://revivission.github.io/flux-community/touchdesigner/), [Vuo](https://revivission.github.io/flux-community/vuo/), [Max/MSP and Jitter](https://revivission.github.io/flux-community/max-msp-jitter/) and [Pure Data and GEM](https://revivission.github.io/flux-community/pure-data-gem/). A feature in another tool earns a look. Each proposed change needs its own case before it moves to Planned. [Tell us about a task that could be easier](https://github.com/revivission/flux-community/issues/32).
+Our [gap analysis](https://revivission.github.io/flux-community/roadmap/#gap-analysis) looks at the major players in live visuals and sound, specialist tools and the origins of Flux.
+
+- [TouchDesigner](https://revivission.github.io/flux-community/touchdesigner/) for installations and live visuals, [Max/MSP and Jitter](https://revivission.github.io/flux-community/max-msp-jitter/) for instruments and audiovisual performance, and [Resolume Wire and Arena](https://revivission.github.io/flux-community/resolume-wire-arena/) for custom effects, live video mixing and venue output.
+- [Vuo](https://revivission.github.io/flux-community/vuo/) for visual tools on the Mac and [Pure Data and GEM](https://revivission.github.io/flux-community/pure-data-gem/) for open-source instruments and graphics.
+- [Quartz Composer](https://revivission.github.io/flux-community/quartz-composer/) was our original Mac reference. [ComfyUI](https://revivission.github.io/flux-community/comfyui/) offers lessons from generative AI workflows.
+
+A feature in another tool earns a look. Each proposed change needs its own case before it moves to Planned. [Tell us about a task that could be easier](https://github.com/revivission/flux-community/issues/32).
 
 | Stage | What it means |
 | --- | --- |
