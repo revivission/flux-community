@@ -1,0 +1,35 @@
+{
+  "title": "Carol of the Bells",
+  "edition": "The tower study",
+  "scene": "carol-of-the-bells.flux",
+  "pack": "carol-of-the-bells.fluxpack",
+  "sha256": {
+    "carol-of-the-bells.flux": "00d3224dd385c482a173e4c6da173f00f26f9b145331a20cf8527621a2df1822",
+    "carol-of-the-bells.fluxpack": "c625f4064a7720cb05c80201cf0af07fcbd4a96d0365ed4001e2562b2b227671"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 25,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 30,
+    "frames": 900,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 1440000,
+    "patches": 238,
+    "links": 558
+  },
+  "change": {
+    "control": "Strike light",
+    "from": 0.78,
+    "to": 0,
+    "observe_seconds": 0.73,
+    "expect": "The bright flare at first contact disappears. Look closely at the hammer and the thin trail behind it.",
+    "keep": "The hammer should still reach the rim at the same instant. The bell and orchestral accompaniment should sound unchanged.",
+    "unchanged_decoded_track": "audio",
+    "restore": 0.78
+  }
+}

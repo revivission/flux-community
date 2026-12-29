@@ -1,0 +1,35 @@
+{
+  "title": "A Light in Every Window",
+  "edition": "The midnight rehearsal",
+  "scene": "a-light-in-every-window.flux",
+  "pack": "a-light-in-every-window.fluxpack",
+  "sha256": {
+    "a-light-in-every-window.flux": "447d0910f5885fc3479f5ba3c35149cbb03e6828d34d3ed86d9b36da430b7817",
+    "a-light-in-every-window.fluxpack": "8e9c6ef3197ccfc8b35ad2129c65a8ff987bed17f877db6a67a9790fd023e73f"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 25,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 40,
+    "frames": 1200,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 1920000,
+    "patches": 253,
+    "links": 518
+  },
+  "change": {
+    "control": "Gold wingbeat",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 31.7,
+    "expect": "The gold wing on the left stays raised. The blue wing on the right still sweeps down.",
+    "keep": "Both wings should still rise with the bird’s breast. The orchestra should keep playing.",
+    "unchanged_decoded_track": "audio",
+    "restore": 1
+  }
+}
