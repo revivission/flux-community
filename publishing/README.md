@@ -72,6 +72,8 @@ The build replaces `_site/`. Serve that directory at `/flux-community/` to test 
 
 [Library 1](https://github.com/revivission/flux-community/releases/tag/library-1) hosts the Billboard Marketing show, both Mark’s audition downloads and the examples ZIP. The build still assembles and checks the original files. It matches the SHA-256 values in [release-assets.json](release-assets.json), updates the download links in the staged HTML and removes those four copies from `_site/`. Source files stay in place for future exports and regression checks. The size check runs after Pagefind and includes the search index.
 
+For existing bookmarks, the build creates a directory at each old download path with a small `index.html`. Its HTML refresh starts the download from the release and a visible link lets visitors retry. Scripts and download managers should use the direct GitHub release URL because the old path now returns HTML. After deployment, open each old URL without a trailing slash in a browser and verify the downloaded filename and SHA-256.
+
 1. To move another file, build it locally before adding it to the manifest. Upload the tested bytes with the same filename to a new Community library tag such as `library-2`. Keep app version tags separate. Publish the library as a prerelease with `--latest=false` and include checksums in its notes.
 2. Download the public asset without signing in and compare it with the original. The build checks local bytes offline. It cannot detect a deleted GitHub asset.
 3. Add the staged path relative to `_site/`, tag and SHA-256 to the manifest. Keep the original download links in the documentation source. Run the tests and build, then verify the link counts and the live downloads after deployment.
