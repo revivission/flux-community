@@ -39,7 +39,7 @@ Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and b
 
 [View the board](https://revivission.github.io/flux-community/roadmap/) or [browse all issues](https://github.com/revivission/flux-community/issues). Search for an existing ticket before opening one. Add a reaction to show support or comment with another use case.
 
-Our [gap analysis](https://revivission.github.io/flux-community/roadmap/#gap-analysis) compares Flux with [Quartz Composer](https://revivission.github.io/flux-community/quartz-composer/), [ComfyUI](https://revivission.github.io/flux-community/comfyui/), [TouchDesigner](https://revivission.github.io/flux-community/touchdesigner/) and [Vuo](https://revivission.github.io/flux-community/vuo/). A feature in another tool earns a look. Each proposed change needs its own case before it moves to Planned. [Tell us about a task that could be easier](https://github.com/revivission/flux-community/issues/32).
+Our [gap analysis](https://revivission.github.io/flux-community/roadmap/#gap-analysis) compares Flux with [Quartz Composer](https://revivission.github.io/flux-community/quartz-composer/), [ComfyUI](https://revivission.github.io/flux-community/comfyui/), [TouchDesigner](https://revivission.github.io/flux-community/touchdesigner/), [Vuo](https://revivission.github.io/flux-community/vuo/) and [Max/MSP and Jitter](https://revivission.github.io/flux-community/max-msp-jitter/). A feature in another tool earns a look. Each proposed change needs its own case before it moves to Planned. [Tell us about a task that could be easier](https://github.com/revivission/flux-community/issues/32).
 
 | Stage | What it means |
 | --- | --- |
