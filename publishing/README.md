@@ -20,6 +20,22 @@ For an offline stereo project with a scene and a Player pack, use [The Callback]
 
 The exported library and One More Touch page provide the HTML templates. Include both on a full documentation refresh. Check the staged site size as more projects are added.
 
+## Audio cue timing
+
+The **Audio cue timing** job runs alongside the site build on every pull request and push to `main`. Both jobs must pass for Pages to deploy. Review the check before merging. From the repository root, run the same checks with Python 3.9 or later and its standard library.
+
+```sh
+python3 -I publishing/test_audio_cues.py
+python3 -I publishing/check_audio_cues.py
+```
+
+The [checker](check_audio_cues.py) reads every `.flux`, `.fluxshow` and `.fluxpack` under `demos/` independently, including show cues and nested scenes. It follows **Threshold.Pulse → Sample Player.Trigger** within each graph. It reads saved numbers, Time.Seconds and scalar Expressions, including the built-in `time` and separate outputs. It finds crossings between frames by tracking values and slopes through linear arithmetic, comparisons, logic, ramps and conditions.
+
+- **Time zero** means a paused rewind can start the sample before playback. Wait for positive time.
+- **Short high** means an entire cue can fall between frames. **Short low** means the next cue can arrive before Threshold has rearmed. Both checks use one frame at 13 fps (about 77 ms), a rate where the original [room and scissors](https://github.com/revivission/flux-community/pull/22) both went missing. Leave extra time for slower playback.
+
+Errors identify the file and player. Fix the scene and regenerate its pack. Check warnings manually when inputs depend on other patches or unsupported formulas. Other trigger routes, user gestures, sound output and actual device timing still need [playback checks in both apps](https://revivission.github.io/flux-community/cookbook/#check-both-starts).
+
 ## Check a build locally
 
 Use Node 24, Git with `archive --mtime` support and `unzip`. Commit your changes on a local branch first. Run these commands from the repository root.

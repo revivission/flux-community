@@ -16,6 +16,24 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  audio-cues:
+    name: Audio cue timing
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            demos
+            publishing
+      - name: Test the timing checker
+        run: python3 -I publishing/test_audio_cues.py
+      - name: Check scene, show and Player pack triggers
+        run: python3 -I publishing/check_audio_cues.py
+
   build:
     runs-on: ubuntu-latest
     outputs:
@@ -54,7 +72,7 @@ jobs:
           path: _site/
 
   deploy:
-    needs: build
+    needs: [build, audio-cues]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.build.outputs.publish == 'true'
     runs-on: ubuntu-latest
     permissions:

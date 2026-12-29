@@ -25,7 +25,9 @@ Include the editable scene and a matching Player pack when available. For a show
 
 ## Check and submit
 
-For recordings started by the scene clock, [check audio cues](https://revivission.github.io/flux-community/cookbook/#schedule-audio-cues) across a slow frame and a paused rewind. Keep opening triggers low at zero. Verify each expected sound starts once in Editor and in the regenerated Player pack. Report any untested path.
+Run `python3 -I publishing/check_audio_cues.py` from the repository root to preview the **Audio cue timing** check on your pull request. It checks scenes, shows and packs under `demos/`, including projects without a regression file.
+
+For recordings started by the scene clock, [check audio cues](https://revivission.github.io/flux-community/cookbook/#schedule-audio-cues) across a slow frame and a paused rewind. Use `tick > 0` for the opening. Hold later cues high and leave a clear low interval before the next start. The [check](../publishing/README.md#audio-cue-timing) flags intervals of one frame or less at 13 fps. After a fix, regenerate the pack and refresh any regression hashes. Verify each sound in Editor and Player and report any warnings or untested paths.
 
 1. Copy just the proposed folder to a fresh location. Open the files in the apps you list. Try the first action, reset, make the edit on a copy and reopen it. Check what still works without your original media or setup.
 2. Review the files, preview and metadata for private paths, personal details and credentials. Keep private test builds and logs out of the submission. A pull request is public.
