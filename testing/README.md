@@ -6,6 +6,8 @@ Want to try one thing? Run the **ten-minute check** below. If this is your first
 
 **Already testing 1.8.0 (26)?** Start with the [build 26 field test](build-26.md). Allow about 15 minutes for the basics and Stop Everything in both apps. If you have **1.8.0 (25)**, use the [build 25 plan](build-25.md). The ZIP names can match. Keep each kit in its own folder and check **About** in each app. Keep private builds and results within your test group.
 
+**Testing a release candidate?** Run the [Community regression pass](community.md) across all projects, demos, experiments and skills in addition to the app tests.
+
 A test result belongs to a particular app, build and setup. Keep a [copy of the report](report.md) locally. A useful finding can be as simple as “I let go when I thought the number had stopped changing, but the picture kept changing.”
 
 | Time | Pick a session | What a person can tell us |
