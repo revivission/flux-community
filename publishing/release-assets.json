@@ -1,0 +1,22 @@
+[
+  {
+    "path": "projects/billboard-marketing/billboard-marketing.fluxshow",
+    "tag": "library-1",
+    "sha256": "f0b162991070fdd258ae70795051d94bed8a4aa59d31ca33e71f9ef7c9530318"
+  },
+  {
+    "path": "projects/marks-audition/marks-audition.flux",
+    "tag": "library-1",
+    "sha256": "f7e691b9a2865f3912c25765b1f339e9cac84dec73089e4062a9b888dd4b25a0"
+  },
+  {
+    "path": "projects/marks-audition/marks-audition.fluxpack",
+    "tag": "library-1",
+    "sha256": "a8a6a383a3fd60e3a61a93105df2907800df62010ab8f37a273679c2ad60bc42"
+  },
+  {
+    "path": "files/Flux-examples.zip",
+    "tag": "library-1",
+    "sha256": "d576f1af22fed5921a90dca3c92439cca624850f0517f109b938c9a3644b50f3"
+  }
+]

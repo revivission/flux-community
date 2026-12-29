@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test *.test.mjs",
-    "build": "node build.mjs && pagefind --site ../_site"
+    "build": "node build.mjs && pagefind --site ../_site && node check-size.mjs"
   },
   "dependencies": {
     "pagefind": "1.6.0",

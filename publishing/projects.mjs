@@ -88,8 +88,7 @@ export function stageProjects(root, output, revision) {
       const info = lstatSync(join(output, name))
       return sum + (info.isFile() ? info.size : 0)
     }, 0)
-    console.log(`Staged site before search indexing: ${bytes} bytes`)
-    if (bytes >= 1_000_000_000) throw new Error('Staged site exceeds the GitHub Pages size budget')
+    console.log(`Full site before moving release assets and indexing search: ${bytes} bytes`)
   }
   console.log(`Project library: ${projects.length} generated`)
 }

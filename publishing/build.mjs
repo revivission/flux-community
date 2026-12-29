@@ -3,6 +3,7 @@ import { cpSync, lstatSync, mkdirSync, readFileSync, rmSync, writeFileSync } fro
 import { join } from 'node:path'
 import { parse } from 'parse5'
 import { parse as parseYaml } from 'yaml'
+import { stageReleaseAssets } from './release-assets.mjs'
 import { stageProjects } from './projects.mjs'
 
 const repo = 'https://github.com/revivission/flux-community'
@@ -120,7 +121,7 @@ function downloads(root, revision, slug, files, output) {
   return { preview, scene }
 }
 
-export function build(root) {
+export function build(root, releaseAssets = []) {
   const revision = git(root, 'rev-parse', 'HEAD').trim()
   const output = join(root, '_site')
   const docs = join(root, 'docs')
@@ -150,6 +151,11 @@ export function build(root) {
   writeFileSync(index, html.slice(0, offset) + cards.join('') + html.slice(offset))
   console.log(`Skills library: ${featured.size} featured, ${cards.length} generated`)
   stageProjects(root, output, revision)
+  if (releaseAssets.length) stageReleaseAssets(output, releaseAssets)
 }
 
-if (import.meta.main) build(join(import.meta.dirname, '..'))
+if (import.meta.main) {
+  const assets = JSON.parse(readFileSync(join(import.meta.dirname, 'release-assets.json')))
+  if (!Array.isArray(assets)) throw new Error('Expected an array of library downloads')
+  build(join(import.meta.dirname, '..'), assets)
+}
