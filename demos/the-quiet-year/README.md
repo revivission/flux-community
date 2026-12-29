@@ -6,7 +6,7 @@ Two rings in this tree are barely a pencil tip apart. That was a whole year, too
 
 ![A point of light travels along a gold growth ring surrounding a smaller gold circle in blue-green wood.](preview.jpg)
 
-The light pulses at 6 Hz. Two optional views move through a tunnel and a staircase. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux 1.8 beta 3 (build 29). Beta 5 is unverified.
+Playback can start as soon as you open the file. The light pulses at 6 Hz. Presets change the rate from 2 to 8 Hz. Two optional views move through a tunnel and a staircase. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux 1.8 beta 3 (build 29). On beta 5 (build 31), both packs matched their editable scenes and the first 30 seconds of each passed the offline render check. A full real-time listening test is still pending.
 
 **30 seconds** · [Player pack · 8.6 MiB](the-quiet-year.fluxpack) · [Editable scene · 11.9 MiB](the-quiet-year.flux)
 
@@ -14,11 +14,13 @@ The light pulses at 6 Hz. Two optional views move through a tunnel and a stairca
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio**. Press **⌘P** to pause or resume. **⌘R** rewinds and restores the opening mix. To avoid the pulse, pause and set **Pulse depth** to **0** before pressing play.
+Open either file link on GitHub and choose **Download raw file**. To start paused, turn on **Privacy & Connections → Reduce motion and start pieces paused** in Flux before opening either file. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio**. Press **⌘P** to pause or resume. **⌘R** rewinds and restores the opening mix.
 
 Listen for “Let me show you something” at **0:12**. Follow the point of gold until the voice draws your attention to the little circle in the middle.
 
-**Stay for 30 minutes** · The library buttons download the 30-second audition. For all 28 lines, download the [full Player pack](https://github.com/revivission/flux-community/raw/refs/heads/main/demos/the-quiet-year/30-minutes/the-quiet-year.fluxpack) or [full Editor scene](https://github.com/revivission/flux-community/raw/refs/heads/main/demos/the-quiet-year/30-minutes/the-quiet-year.flux) from Revivission’s GitHub repository. Open one at a time. After the fourth line at **0:51**, the trees have a few minutes to themselves. The voice returns at **5:10**. The last line begins at **29:22**. Both editions fade out and repeat.
+**Reduce the pulse.** Set **Pulse depth** to **0**. The pulse can take several seconds of playback to fade. Rewinding or choosing any of the four presets brings it back.
+
+**Stay for 30 minutes** · The library buttons download the 30-second audition. For all 28 lines, download the [full Player pack](https://github.com/revivission/flux-community/raw/refs/heads/main/demos/the-quiet-year/30-minutes/the-quiet-year.fluxpack) or [full Editor scene](https://github.com/revivission/flux-community/raw/refs/heads/main/demos/the-quiet-year/30-minutes/the-quiet-year.flux) from Revivission’s GitHub repository. Both lengths use the same filenames. Save them in separate folders. After the fourth line at **0:51**, the trees have a few minutes to themselves. The voice returns at **5:10**. The last line begins at **29:22**. Both editions fade out and repeat.
 
 ## Change one thing
 

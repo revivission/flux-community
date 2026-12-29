@@ -144,6 +144,6 @@ Turn a forest into a rainy stairwell while the reading continues. Set the pulse 
 
 **Meditation Studio** · 30-second audition and 30-minute reading · Stereo · Offline
 
-Pulsing light at 6 Hz and optional moving views. Start at low volume. Tested with Flux 1.8 beta 3 (build 29). Beta 5 is unverified.
+Playback can start on opening. The light pulses at 6 Hz by default, with presets from 2 to 8 Hz. Start at low volume. Tested in beta 3 (build 29). Both packs and the opening renders passed offline checks in beta 5 (build 31). A full real-time listening test is still pending.
 
 [Play the audition or settle in for half an hour →](the-quiet-year/README.md)
