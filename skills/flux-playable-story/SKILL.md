@@ -23,6 +23,10 @@ Settle five questions in the creator's language.
 
 Prefer one editable graph when the camera, action and sound must stay continuous. Keep ambient movement running on playback time. Let interaction own only the chosen action.
 
+Reuse the same harbor and boat across outcomes. A stack of hidden endings can keep rendering at zero opacity. Replace repeated draws of fixed scenery with one background image when its parts need no individual control. Let the remembered interval change the signals in that same shot.
+
+For a short edit, keep a separate copy. Remove only branches outside the requested passage after tracing what supplies its initial state. Preserve live input, stored choices, audio cues and the watch-only ending. A recording of one successful turn loses the other paths.
+
 - Use the intended input surface. In the [two-tap example](examples/signal.md), viewer clicks and Full Pad contacts feed a common Down signal. Detect fresh presses before checking the invitation window.
 - Count distinct events. Latch their times or positions with Sample & Hold. A single hold must not produce a second score. Give each accepted action immediate feedback.
 - On completion or expiry, commit the result once. Let the scene supply only missing actions. Ease out of a drag from its last position. Keep completed choices safe from extra input.
@@ -36,3 +40,5 @@ For a scheduled recording, enter `tick >= 2.5` in an **Expression** for a cue at
 Preserve the source. Give the creator the editable scene, controls, cue map, replay instructions and a watch-only path. Include a Player pack when requested and supported. A preview illustrates one performance. Make the live controls easy to find.
 
 [Rehearse](tests/replays.md) a quick success, a slower one, an early hold, an incomplete attempt, a timeout and late input. Check restart for stale state. Report the build and which tests used recorded gestures, offline rendering, live input or a first-time viewer. Ask that viewer when they took over and what the story remembered.
+
+For a live handoff, compare the same recorded turn from zero before and after the edit. Run Editor’s Play mode and a fresh pack in Player one at a time on the same Mac. Match output size and Adaptive resolution settings. Record displayed width and fps during the busiest exchange. Try live taps again and check that the lights and sounds still follow the accepted interval.

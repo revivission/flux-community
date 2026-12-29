@@ -13,6 +13,10 @@ Inspect a copy of the scene and the available recordings. Establish each actor's
 
 Use a dry recording per independent speaker. If only a finished crowd mix is available, offer a shared gesture or ask for the individual tracks. Energy alone cannot separate speakers, identify words or guarantee a lip shape for a consonant. A transcript and a speech service are unnecessary.
 
+For a detailed set, combine fixed scenery into one background image and reuse it. Small shapes, Transforms and Blends can each draw a full frame. Keep the lamp’s light and kettle steam connected to their separate followers. Retain the layered source for revisions.
+
+For a short edit, omit unused shots and props in a copy. A hidden actor at zero opacity can still cost a full chain of draws. Check offscreen dialogue, reactions and shared sound paths before removing a branch. Preserve the lead-in that drives the first gesture.
+
 ## Connect one voice
 
 Use Flux Editor or adapt the [working example](examples/kitchen.md). Preserve the original. Give the patches unique actor names. In Editor use **⌘F** to add each patch and set the file and formula in the Inspector.
@@ -42,5 +46,7 @@ Connect **Time.Seconds → Expression.tick**, **Expression.Value → Threshold.V
 Start at zero with sound enabled. For a silent review, mute the exported movie. Watch the chosen feature during the first accent, a pause and a handoff. Listen again for clipped words and timing. If the speaker is uncertain, delay only its recording by 400 ms in a copy. Its gesture should follow by 12 frames at 30 fps. Leave everyone else on their original clock.
 
 Follow the [audition checks](tests/audition.md) for slow frames, paused rewind, overlap, unison or a new object. Check actual rendered frames as well as the graph. If rendering is unavailable, identify the untested steps.
+
+Compare the busiest overlap before and after the edit. Run Editor’s Play mode and a fresh pack in Player one at a time on the same Mac with matching output size and Adaptive resolution settings. Record displayed width and fps after warmup. Listen for both entrances and compare gesture timing. An offline 30 fps export alone cannot establish live speed.
 
 Return the editable scene, a synchronized preview when rendered, and a short map of actor → recording → cue → feature. Give the sensitivity and travel settings, replacement steps, tested build, render settings and results. Distinguish offline rendering, listening and live playback. Keep recordings and embedded media private unless cleared for sharing.
