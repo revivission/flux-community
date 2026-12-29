@@ -1,0 +1,35 @@
+{
+  "title": "The Last Spark of the Year",
+  "edition": "Two Flashes",
+  "scene": "the-last-spark-of-the-year.flux",
+  "pack": "the-last-spark-of-the-year.fluxpack",
+  "sha256": {
+    "the-last-spark-of-the-year.flux": "56dbb5610d9f58c797ad225d5f4468c3e8332fec5dd4ac728f7c848d992b302a",
+    "the-last-spark-of-the-year.fluxpack": "fbd9eaa74ec7b69458e4c2387365702680e124a121a66ed4d4d36ff5359ad23c"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 25,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 18,
+    "frames": 540,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 864000,
+    "patches": 123,
+    "links": 196
+  },
+  "change": {
+    "control": "Train signal",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 9.9,
+    "expect": "The train’s two flashes on the right disappear. The answering light still appears.",
+    "keep": "The reply should keep its timing. Wick’s voice and the sound of the train should be unchanged.",
+    "unchanged_decoded_track": "audio",
+    "restore": 1
+  }
+}

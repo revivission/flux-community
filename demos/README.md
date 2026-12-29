@@ -75,3 +75,15 @@ Watch the hammer meet bronze before the tower comes into view. Can you separate 
 Repeated bright flashes coincide with bell strikes. Start at low volume. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
 
 [Try the tower study →](carol-of-the-bells/README.md)
+
+## [The Last Spark of the Year](the-last-spark-of-the-year/README.md)
+
+[![A bright train signal appears to the right of a little house drawn in particles of light.](the-last-spark-of-the-year/preview.jpg)](the-last-spark-of-the-year/README.md)
+
+Wick repairs lights. Her sister drives the midnight train. They have a way of saying “I see you” across the dark.
+
+**Storytelling with light** · 18 seconds · Stereo · Offline
+
+Includes two brief, bright signals against a dark scene. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try two flashes →](the-last-spark-of-the-year/README.md)
