@@ -15,3 +15,15 @@ Pull an amber curl and let go. Flux answers in turquoise. Can you keep the sculp
 Tested on Flux 1.8 beta 3 (build 25). Compatibility with public beta 2 (build 22) is unverified.
 
 [Play, watch a take or change the lighting →](one-more-touch/README.md)
+
+## [The Last Spark of the Year](the-last-spark-of-the-year/README.md)
+
+[![A bright train signal appears to the right of a little house drawn in particles of light.](the-last-spark-of-the-year/preview.jpg)](the-last-spark-of-the-year/README.md)
+
+Wick repairs lights. Her sister drives the midnight train. They have a way of saying “I see you” across the dark.
+
+**Storytelling with light** · 18 seconds · Stereo · Offline
+
+Includes two brief, bright signals against a dark scene. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try two flashes →](the-last-spark-of-the-year/README.md)
