@@ -2,6 +2,16 @@
 
 A skill gives an agent a repeatable way to help you make something in Flux. You can also follow its instructions in Flux Editor. Each example leaves you with a composition you can change.
 
+## Bring a picture to life
+
+![A small cutter crosses a sunset harbor as a beam sweeps from the lighthouse](flux-living-picture/examples/home.png)
+
+> Make the water move and bring the boat home. Keep the lighthouse planted. Let me steer the boat or just watch.
+
+**[Try Home Light](flux-living-picture/examples/home.md)** · [Read the skill](flux-living-picture/SKILL.md) · [Check the result](flux-living-picture/tests/crossing.md)
+
+The example draws its own harbor and accepts a replacement PNG. Use Flux Editor on an Apple silicon Mac and Python 3 for the optional builder.
+
 ## Make objects talk
 
 ![Three frames of a lamp speaking through its light, a kettle interrupting with steam and the kettle finishing alone](flux-waveform-lip-sync/examples/kitchen.png)
@@ -11,6 +21,16 @@ A skill gives an agent a repeatable way to help you make something in Flux. You 
 **[Try the five-second example](flux-waveform-lip-sync/examples/kitchen.md)** · [Read the skill](flux-waveform-lip-sync/SKILL.md) · [Check the result](flux-waveform-lip-sync/tests/audition.md)
 
 Start with Flux Editor on an Apple silicon Mac. The example can generate its own test sounds with Python 3. For dialogue, bring a separate recording for each object.
+
+## Let the viewer into a story
+
+![A boat waits for two taps, an amber light flashes on shore and a green light answers at sea](flux-playable-story/examples/signal.png)
+
+> Let me signal a boat from a lighthouse. Have it answer in my rhythm, then carry on with the story. If I just watch, let the keeper take my place.
+
+**[Try Across the Sound](flux-playable-story/examples/signal.md)** · [Read the skill](flux-playable-story/SKILL.md) · [Check the result](flux-playable-story/tests/replays.md)
+
+Use Flux Editor on an Apple silicon Mac and Python 3 for the example builder. Try the viewer or Full Pad. Six recorded gestures let you compare different endings to the interaction.
 
 ## Use a skill with an agent
 
