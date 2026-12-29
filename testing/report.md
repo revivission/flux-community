@@ -23,6 +23,15 @@
 
 For first use, include elapsed time, first hesitation and any hint for every case, even a pass. Distinguish independent success from completion after help.
 
+## Build 31 observations
+
+For the [playback comparison](https://revivission.github.io/flux-community/release/#compare-playback-in-editor-and-player), record each project and app separately. Include your Mac model, macOS version, build, output width, sound setting and several frame counter readings during playback. Note whether the width changed. Keep the first seconds after starting or resuming separate from steady playback.
+
+- **The Callback** — With Lamp sensitivity at 0, did the beam stay narrow? Did the speech and phone still arrive on time?
+- **Could You Hold This End?** — With Dialogue at 0, did the ruler appear and the snip still play? Mark listening skipped if sound was off.
+
+Include the time of the first missing or delayed detail and whether Restart restored the control and performance. If you compare with an earlier build, use the same file and output width, one app at a time.
+
 ## Build 29 observations
 
 For the [Build 29 check](build-29.md), record the first impression before comparing values. Separate a missed timing window (**Skipped**) from a test stopped by an earlier failure (**Blocked**). An observation in one app does not cover the other.

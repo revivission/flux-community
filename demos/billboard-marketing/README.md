@@ -6,13 +6,13 @@ The billboard keeps one second from every sponsor. Follow the amber lamps throug
 
 ![The auctioneer calls “GOING ONCE.” against a wall of earlier ads for Rain+, Hush and Typo Deluxe.](preview.jpg)
 
-Bright flashes, sudden sounds and two QR codes for https://revivission.ai/. Start at low volume. Use Flux Editor 1.8 beta 4 (build 30) for automatic show playback. The scene plays offline on a Mac with Flux. All media are embedded. The short Rain+ pack also opened in Flux Player build 29. [Public beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) compatibility remains unverified.
+Bright flashes, sudden sounds and two QR codes for https://revivission.ai/. Start at low volume. Use Flux Editor build 30 or later for automatic show playback. The scene plays offline on a Mac with Flux. All media are embedded. The short Rain+ pack also opened in Flux Player build 29. [Public beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) compatibility remains unverified.
 
 [Open the project library for the full show](https://revivission.github.io/flux-community/library/billboard-marketing/) · [Individual scenes](#running-order) · [Quick edit](#quick-edit)
 
 ## First play
 
-Choose **Full show** in the Project library. Open **billboard-marketing.fluxshow** in [Flux Editor build 30](https://revivission.github.io/flux-community/start/) on Mac. Earlier builds could skip the start of a cue or its entire recording. Enable sound at low volume. Press **⌘R** to restart at the title, then click **Run show**. Leave **Loop** off for one pass. **Stop show** stops automatic cue changes. **⌘P** pauses playback.
+Choose **Full show** in the Project library. Open **billboard-marketing.fluxshow** in [Flux Editor build 30 or later](https://revivission.github.io/flux-community/start/) on Mac. Earlier builds could skip the start of a cue or its entire recording. Enable sound at low volume. Press **⌘R** to restart at the title, then click **Run show**. Leave **Loop** off for one pass. **Stop show** stops automatic cue changes. **⌘P** pauses playback.
 
 At 0:24, check the receipt. Rain+ paid for 21 seconds and got 20. At 3:43, look for the earlier Hush commercial on the sheep. Who gets the missing seconds at 5:14?
 

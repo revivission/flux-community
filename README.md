@@ -2,15 +2,17 @@
 
 Flux is a visual editor for real-time graphics, sound and interactive performances on macOS. Connect patches, play your compositions and learn from finished examples.
 
-## Flux 1.8 beta 4 · Build 30 for Mac
+## Flux 1.8 beta 5 · Build 31 for Mac
 
-[Download Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.4/Revivission-Flux-1.8.0-beta.4-arm64.zip) · [Download Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.4/Flux-Player-1.8.0-beta.4-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.4/SHA256SUMS) · [Release details](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.4)
+[Download Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.5/Revivission-Flux-1.8.0-beta.5-arm64.zip) · [Download Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.5/Flux-Player-1.8.0-beta.5-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.5/SHA256SUMS) · [Release details](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.5)
 
-Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and builds shows. **Flux Player** performs examples, packs and loops. Save previous copies of your apps and projects in a separate folder. Quit both apps. Verify the ZIPs against the matching checksums. Expand in Finder and check **About** for **1.8.0 (30)** in each app.
+Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and builds shows. **Flux Player** performs examples, packs and loops. Save previous copies of your apps and projects in a separate folder. Quit both apps. Verify the ZIPs against the matching checksums. Expand in Finder and check **About** for **1.8.0 (31)** in each app.
 
-**Use Editor build 30 for automatic show playback.** [Check a transition](testing/rehearsal.md#show-05--compare-automatic-and-manual-transitions) with **Run show**, then take the preview by hand. Try the [ten-minute check](testing/README.md#ten-minute-check) and record [results separately for each app](testing/report.md).
+**Try the playback improvements.** [Compare two layered projects](https://revivission.github.io/flux-community/release/#compare-playback-in-editor-and-player) at the same output width in Editor and Player. Your current scenes and packs work without conversion.
 
-**Use Save As…** for a fresh copy. New saves and packs that depend on meter recovery require Build 29. Check [other compatibility requirements](https://revivission.github.io/flux-community/build-29/#before-you-exchange-files). To return to [beta 3](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.3), reopen the original projects with the previous apps.
+Use Editor build 30 or later for automatic show playback. [Check a transition](testing/rehearsal.md#show-05--compare-automatic-and-manual-transitions) with **Run show**, then take the preview by hand. Try the [ten-minute check](testing/README.md#ten-minute-check) and record [results separately for each app](testing/report.md).
+
+**Use Save As…** for a fresh copy. New saves and packs that depend on meter recovery require Build 29. Check [other compatibility requirements](https://revivission.github.io/flux-community/build-29/#before-you-exchange-files). To return to [beta 4](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.4), reopen the original projects with the previous apps.
 
 [Create with a GenAI agent](https://revivission.github.io/flux-community/agent/) or open **Help → Create with an Agent** in either app. See **Help → Sample License** for remix and sharing rights and credits for AI-generated material.
 

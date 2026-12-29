@@ -51,7 +51,7 @@ Record where sound stopped, what happened to the last picture, whether a file ap
 
 ## SHOW-05 · Compare automatic and manual transitions
 
-Use **Flux Editor 1.8.0 (30)** for automatic show playback. Start silently. Try **File → Examples… → Shows → Living Matter** with Mercury on A and Chrysalis on B. Turn **Loop** off.
+Use **Flux Editor build 30 or later** for automatic show playback. Start silently. Try **File → Examples… → Shows → Living Matter** with Mercury on A and Chrysalis on B. Turn **Loop** off.
 
 1. Press **⌘R**, wait several seconds and click **Run show**. Leave the controls alone through the first transition. Repeat immediately after rewinding. Does Chrysalis start at the same point each time?
 2. Click **Stop show** to turn off automatic changes. Rewind and resume with **⌘P** if paused. Watch deck B for a few seconds. Click **Cut**. The picture should continue from the running preview.
