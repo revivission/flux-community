@@ -15,3 +15,15 @@ Pull an amber curl and let go. Flux answers in turquoise. Can you keep the sculp
 Tested on Flux 1.8 beta 3 (build 25). Compatibility with public beta 2 (build 22) is unverified.
 
 [Play, watch a take or change the lighting →](one-more-touch/README.md)
+
+## [A Light in Every Window](a-light-in-every-window/README.md)
+
+[![Thousands of points form a white dove with a gold wing on the left and a blue wing on the right above a river.](a-light-in-every-window/preview.jpg)](a-light-in-every-window/README.md)
+
+Two towns send lights across a river. At midnight, the lights become a dove. Can you make just one wing beat?
+
+**Virtual drone show** · 40 seconds · Stereo · Offline
+
+Includes a bright countdown, moving lights and a sudden reveal. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try the midnight rehearsal →](a-light-in-every-window/README.md)
