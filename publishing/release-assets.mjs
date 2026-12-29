@@ -56,6 +56,7 @@ function downloadPage(url) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
+  <link rel="icon" href="/flux-community/mark.svg" type="image/svg+xml">
   <meta http-equiv="refresh" content="0;url=${url}">
   <title>Download ${name} | Revivission Flux</title>
   <style>
