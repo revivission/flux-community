@@ -3,6 +3,7 @@ import { cpSync, lstatSync, mkdirSync, readFileSync, rmSync, writeFileSync } fro
 import { join } from 'node:path'
 import { parse } from 'parse5'
 import { parse as parseYaml } from 'yaml'
+import { stageProjects } from './projects.mjs'
 
 const repo = 'https://github.com/revivission/flux-community'
 const git = (root, ...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' })
@@ -148,6 +149,7 @@ export function build(root) {
   const { offset, featured } = grid
   writeFileSync(index, html.slice(0, offset) + cards.join('') + html.slice(offset))
   console.log(`Skills library: ${featured.size} featured, ${cards.length} generated`)
+  stageProjects(root, output, revision)
 }
 
 if (import.meta.main) build(join(import.meta.dirname, '..'))

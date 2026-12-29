@@ -1,0 +1,84 @@
+import { createHash } from 'node:crypto'
+import { existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { renderProjects } from './project-pages.mjs'
+
+// A regression case opts a demo into the library. Keep the contributor's
+// warnings, instructions and credits together with the exact tested files.
+function project(dir, slug, output, revision) {
+  function read(name) {
+    const path = join(dir, name)
+    if (!lstatSync(path).isFile()) throw new Error(`Expected a regular file: ${path}`)
+    return readFileSync(path)
+  }
+  const { title, scene, pack, sha256, reference, change } = JSON.parse(read('regression.json'))
+  if (scene !== slug + '.flux' || pack !== slug + '.fluxpack' || !change?.control || !change.expect ||
+      !reference?.version || !Number.isInteger(reference.build) ||
+      !Number.isFinite(reference.duration_seconds) || reference.duration_seconds <= 0)
+    throw new Error(`Invalid regression case for ${slug}`)
+
+  const guide = read('README.md').toString('utf8').replaceAll('\r\n', '\n').trim()
+  const [intro, ...sections] = guide.split(/^## /m)
+  const section = name => {
+    const part = sections.find(s => s.startsWith(name + '\n'))?.slice(name.length).trim()
+    if (!part) throw new Error(`Missing "${name}" in ${slug}/README.md`)
+    return part
+  }
+  const [heading, , description, image, notice] = intro.trim().split(/\n\s*\n/)
+  const alt = /^!\[(.+)\]\(preview\.jpg\)$/.exec(image)?.[1]
+  const credits = guide.match(/^\*\*Credits and reuse\*\*\s*·\s*([\s\S]+)$/m)?.[1]
+  if (!title || heading !== '# ' + title || !description || !alt || !notice || !credits)
+    throw new Error(`Check the title, description, preview, requirements and credits in ${slug}/README.md`)
+  const play = section('First play').replace(/^Open either file link on GitHub and choose \*\*Download raw file\*\*\.\s*/, '')
+  const experiment = section('Make it yours').split('\n\n')[0]
+  const changeText = section('Change one thing')
+  if (!changeText.includes(change.control)) throw new Error(`Missing control ${change.control} in ${slug}`)
+
+  const target = join(output, 'projects', slug)
+  mkdirSync(target, { recursive: true })
+  const jpg = read('preview.jpg')
+  if (jpg.subarray(0, 3).toString('hex') !== 'ffd8ff') throw new Error(`Expected JPEG preview for ${slug}`)
+  writeFileSync(join(target, 'preview.jpg'), jpg)
+  for (const name of [scene, pack]) {
+    const bytes = read(name)
+    if (createHash('sha256').update(bytes).digest('hex') !== sha256[name])
+      throw new Error(`Download does not match regression.json: ${name}`)
+    writeFileSync(join(target, name), bytes)
+  }
+
+  const [warning, versions] = notice.split(' The scene plays offline on a Mac with Flux. All media are embedded.')
+  return {
+    slug, title, description, alt, revision,
+    requirements: `${reference.duration_seconds} seconds · Stereo · Offline on Mac. ${warning} Tested with Flux ${reference.version} CLI (build ${reference.build}).`,
+    demo: play.split('\n\n')[1] ?? description,
+    experiment,
+    play,
+    change: changeText + '\n\n' + experiment,
+    credits: [versions?.trim().replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'), credits].filter(Boolean).join('\n\n'),
+  }
+}
+
+export function stageProjects(root, output, revision) {
+  const demos = join(root, 'demos')
+  if (!existsSync(demos)) return
+  if (!lstatSync(demos).isDirectory()) throw new Error('Expected a demos directory')
+  const projects = []
+  for (const dir of readdirSync(demos, { withFileTypes: true })) {
+    const slug = dir.name
+    const source = join(demos, slug)
+    if (dir.isSymbolicLink()) throw new Error(`Unexpected demo symlink: ${slug}`)
+    if (!dir.isDirectory() || !existsSync(join(source, 'regression.json'))) continue
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || existsSync(join(output, 'projects', slug)))
+      throw new Error(`Invalid or already published project: ${slug}`)
+    projects.push(project(source, slug, output, revision))
+  }
+  if (!projects.length) return
+  renderProjects(output, projects)
+  const sitemap = join(output, 'sitemap-0.xml')
+  const xml = readFileSync(sitemap, 'utf8')
+  if (!xml.includes('</urlset>')) throw new Error('Expected a sitemap URL set')
+  const links = projects.map(({ slug }) =>
+    `<url><loc>https://revivission.github.io/flux-community/library/${slug}/</loc></url>`)
+  writeFileSync(sitemap, xml.replace('</urlset>', links.join('') + '</urlset>'))
+  console.log(`Project library: ${projects.length} generated`)
+}

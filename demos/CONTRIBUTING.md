@@ -30,6 +30,8 @@ Include the editable scene and a matching Player pack when available. For a show
 3. Add an entry to the [catalog](README.md) with a linked title, still, invitation, input requirements and tested build. Follow the existing entry and check the links in your branch.
 4. Open one pull request against `revivission/flux-community` → `main`. Tell reviewers what to try, what you observed in Editor and Player, what you tested with scripts, and what still needs a person or another build.
 
+For an offline stereo demo with a reproducible edit, you can also publish a page in the [Project library](https://revivission.github.io/flux-community/library/). Follow [The Callback](the-callback/) and include a matching `regression.json`. The [publishing guide](../publishing/README.md#how-a-demo-reaches-the-project-library) explains which files and sections the site uses.
+
 Have an idea or a work in progress? [Start a discussion](https://github.com/revivission/flux-community/discussions) and tell us the moment you want someone to try.
 
 [Back to the catalog](README.md)
