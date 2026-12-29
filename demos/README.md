@@ -96,6 +96,6 @@ The billboard keeps one second from every sponsor. Count the amber lamps, catch 
 
 **Editable show** · 14 cues · 5:36 · Stereo · Offline · Flux Editor for Mac
 
-Bright flashes and sudden sounds. Start at low volume. Two QR codes lead to https://revivission.ai/. Tested with Flux Editor 1.8 beta 3 (build 29). Public beta 2 is unverified.
+Bright flashes and sudden sounds. Start at low volume. Two QR codes lead to https://revivission.ai/. Use Flux Editor 1.8 beta 4 (build 30) for automatic show playback. The short Rain+ pack also plays in Player build 29. Public beta 2 is unverified.
 
 [Follow the whole show →](billboard-marketing/README.md) · [Try Rain+ in 20 seconds](billboard-marketing/README.md#quick-edit)

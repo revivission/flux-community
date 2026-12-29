@@ -49,6 +49,16 @@ Record rising delay, fan noise, stutter, audio drift, a stuck frame or a change 
 
 Record where sound stopped, what happened to the last picture, whether a file appeared and the first action you took to recover. If capture or audio is unavailable, record the blocker. Do not interrupt a performance to reproduce this case.
 
+## SHOW-05 · Compare automatic and manual transitions
+
+Use **Flux Editor 1.8.0 (30)** for automatic show playback. Start silently. Try **File → Examples… → Shows → Living Matter** with Mercury on A and Chrysalis on B. Turn **Loop** off.
+
+1. Press **⌘R**, wait several seconds and click **Run show**. Leave the controls alone through the first transition. Repeat immediately after rewinding. Does Chrysalis start at the same point each time?
+2. Click **Stop show** to turn off automatic changes. Rewind and resume with **⌘P** if paused. Watch deck B for a few seconds. Click **Cut**. The picture should continue from the running preview.
+3. If you have a show with a recording at the start of the second cue, repeat step 1 at low volume. Listen for the first sound on both passes. Mark listening skipped if you kept sound off. Finish with **Stop Everything**.
+
+Record which transition you used, whether you waited, the first missing picture or sound, cue time and output device. Use a separate [pack check](README.md#ten-minute-check) for Player.
+
 **What automation can check** · Timing in decoded files, isolated failures, released note IDs, unchanged exports, texture limits and repeated rendering. It cannot hear the room, assess perceived synchrony or judge whether a warning is actionable while operating a show.
 
 [Record results](report.md) with the cue, device, elapsed time, last good action and recovery.
