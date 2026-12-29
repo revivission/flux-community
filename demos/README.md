@@ -50,7 +50,7 @@ The director wants two words. Mark has no mouth. Watch Lucky’s band back his a
 
 A telephone rings. Start at low volume. Tested with Flux Editor CLI and Player 1.8 beta 3 (build 29). Other builds are unverified.
 
-[Play the film and make a character →](marks-audition/README.md) · [Browse all 38 character patches](character-stages/README.md)
+[Play the film and make a character →](marks-audition/README.md) · [Browse the character library](character-stages/README.md)
 
 ## [A Light in Every Window](a-light-in-every-window/README.md)
 
@@ -124,7 +124,7 @@ Bright flashes and sudden sounds. Start at low volume. Two QR codes lead to http
 
 [Follow the whole show →](billboard-marketing/README.md) · [Try Rain+ in 20 seconds](billboard-marketing/README.md#quick-edit)
 
-## [Mark hits his mark · 38 reusable characters](character-stages/README.md)
+## [Mark hits his mark · Reusable characters](character-stages/README.md)
 
 [![A yellow tape X peels one corner off the boards toward a red sneaker.](character-stages/preview.jpg)](character-stages/README.md)
 
