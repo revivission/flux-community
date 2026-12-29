@@ -135,3 +135,15 @@ The mirrors can make it rain once. Can the planet do it again? Watch a fern unfu
 Lightning flashes and sudden thunder. Start at low volume. Tested in Flux Player and Editor 1.8 beta 3 (build 29). Beta 4 (build 30) is unverified.
 
 [Watch the voyage or try the mirrors →](the-second-rain/README.md)
+
+## [The Quiet Year](the-quiet-year/README.md)
+
+[![A small gold circle gleams inside rippling blue-green tree rings.](the-quiet-year/preview.jpg)](the-quiet-year/README.md)
+
+Turn a forest into a rainy stairwell while the reading continues. Set the pulse to zero, save your mix or record the first line in your own voice.
+
+**Meditation Studio** · 30-second audition and 30-minute reading · Stereo · Offline
+
+Pulsing light at 6 Hz and optional moving views. Start at low volume. Tested with Flux 1.8 beta 3 (build 29). Beta 5 is unverified.
+
+[Play the audition or settle in for half an hour →](the-quiet-year/README.md)

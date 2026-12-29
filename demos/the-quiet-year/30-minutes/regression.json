@@ -1,0 +1,35 @@
+{
+  "title": "The Quiet Year",
+  "edition": "30-minute reading",
+  "scene": "the-quiet-year.flux",
+  "pack": "the-quiet-year.fluxpack",
+  "sha256": {
+    "the-quiet-year.flux": "531b7e00e8e8104241e3399799e931ad5fda83748169142939626e6b4b923a6f",
+    "the-quiet-year.fluxpack": "070ae192ea90a279adfc278216f9e7f2a462a7fb7d33baf862e3a9c5c1931b44"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 29,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 30,
+    "frames": 900,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 1440000,
+    "patches": 2010,
+    "links": 4070
+  },
+  "change": {
+    "control": "Pulse depth",
+    "from": 0.65,
+    "to": 0,
+    "observe_seconds": 14,
+    "expect": "The rhythmic pulse settles. The point of light still travels.",
+    "keep": "The same voice, forest and stereo tones continue.",
+    "unchanged_decoded_track": "audio",
+    "restore": 0.65
+  }
+}
