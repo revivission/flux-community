@@ -1,0 +1,14 @@
+{
+  "name": "flux-community-pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test build.test.mjs",
+    "build": "node build.mjs && pagefind --site ../_site"
+  },
+  "dependencies": {
+    "pagefind": "1.6.0",
+    "parse5": "8.1.1",
+    "yaml": "2.9.1"
+  }
+}
