@@ -1,0 +1,35 @@
+{
+  "title": "Billboard Marketing",
+  "edition": "Rain+",
+  "scene": "billboard-marketing.flux",
+  "pack": "billboard-marketing.fluxpack",
+  "sha256": {
+    "billboard-marketing.flux": "f43abef0f7583d44bb75f43590309ef7fdbe716acbb8ba4a0aa762db132b3c3e",
+    "billboard-marketing.fluxpack": "971908d6f24bed671f735251b1f304f39a43fc3bbb2f87651d6c95c31bc9908a"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 29,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 20,
+    "frames": 600,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 960000,
+    "patches": 117,
+    "links": 162
+  },
+  "change": {
+    "control": "Thunder offer",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 16,
+    "expect": "The closing offer switches from “THUNDER SOLD SEPARATELY.” to “PUDDLES INCLUDED.”",
+    "keep": "The lightning, two-note chime and voice stay on cue. The entire stereo track should sound identical.",
+    "unchanged_decoded_track": "audio",
+    "restore": 1
+  }
+}

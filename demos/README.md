@@ -87,3 +87,15 @@ Wick repairs lights. Her sister drives the midnight train. They have a way of sa
 Includes two brief, bright signals against a dark scene. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
 
 [Try two flashes →](the-last-spark-of-the-year/README.md)
+
+## [Billboard Marketing](billboard-marketing/README.md)
+
+[![An upside-down neon city hangs in a raindrop above a perfume bottle. The Rain+ ad reads “THUNDER SOLD SEPARATELY.”](billboard-marketing/preview.jpg)](billboard-marketing/README.md)
+
+Your free trial of rain has ended. Listen for what follows the lightning, then decide whether Rain+ charges extra for thunder or throws in the puddles.
+
+**Animated commercial** · 20 seconds · Stereo · Offline
+
+Brief lightning flash and a sharp chime. Start at low volume. Checked with the Flux Editor CLI and Flux Player 1.8 beta 3 (build 29). Public beta 2 is unverified.
+
+[Change the offer →](billboard-marketing/README.md)
