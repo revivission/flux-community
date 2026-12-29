@@ -84,6 +84,7 @@ test('adds a searchable project with filters, instructions and exact downloads',
   const path = `/flux-community/library/${slug}/`
   assert.ok(card.includes(`href="${path}"`))
   const page = read(`library/${slug}/index.html`)
+  assert.doesNotMatch(page, /<video|screening\.js/)
   assert.doesNotMatch(page, /\.fluxshow|id="running-order"/)
   assert.match(page, /<main[^>]*data-pagefind-body/)
   assert.match(page, /<h1[^>]*>Paper Planes<\/h1>/)
@@ -123,6 +124,53 @@ for (const [problem, change, error] of [
     assert.throws(stage, error)
   })
 }
+
+function addScreening(dir) {
+  const path = join(dir, 'regression.json')
+  const manifest = JSON.parse(readFileSync(path))
+  manifest.screening = { duration_seconds: 12, moments: [{ seconds: 3.5, label: '<em>Plane</em>' }] }
+  for (const file of ['voice.mp4', 'comparison.mp4', 'english.vtt']) {
+    const bytes = Buffer.from(file.endsWith('.vtt') ? 'WEBVTT\n\n' : '0000ftyp' + file)
+    writeFileSync(join(dir, file), bytes)
+    manifest.sha256[file] = createHash('sha256').update(bytes).digest('hex')
+  }
+  writeFileSync(path, JSON.stringify(manifest))
+}
+
+test('screens two verified cuts with captions, plain text bookmarks and no autoplay', t => {
+  const { dir, stage, output } = fixture(t)
+  addScreening(dir)
+  stage()
+  const html = readFileSync(join(output, 'library', slug, 'index.html'), 'utf8')
+  assert.match(html, /<video controls.*playsinline.*preload="none"/)
+  assert.doesNotMatch(html, /autoplay/)
+  assert.match(html, /<track kind="captions"/)
+  assert.match(html, /data-time="3.5">0:04 · &lt;em&gt;Plane&lt;\/em&gt;/)
+  for (const file of ['voice.mp4', 'comparison.mp4', 'english.vtt', 'screening.js', 'screening.css']) {
+    assert.ok(html.includes(`/flux-community/projects/${slug}/${file}`))
+    const source = file.startsWith('screening.') ? import.meta.dirname : dir
+    assert.deepEqual(readFileSync(join(output, 'projects', slug, file)), readFileSync(join(source, file)))
+  }
+})
+
+for (const file of ['voice.mp4', 'comparison.mp4', 'english.vtt']) {
+  test('rejects modified ' + file, t => {
+    const { dir, stage } = fixture(t)
+    addScreening(dir)
+    writeFileSync(join(dir, file), file.endsWith('.vtt') ? 'WEBVTT\nchanged' : '0000ftypchanged')
+    assert.throws(stage, /does not match/)
+  })
+}
+
+test('rejects screening bookmarks outside the film', t => {
+  const { dir, stage } = fixture(t)
+  addScreening(dir)
+  const file = join(dir, 'regression.json')
+  const manifest = JSON.parse(readFileSync(file))
+  manifest.screening.moments[0].seconds = manifest.screening.duration_seconds
+  writeFileSync(file, JSON.stringify(manifest))
+  assert.throws(stage, /Invalid screening/)
+})
 
 function addShow(dir) {
   const folder = join(dir, 'cues')

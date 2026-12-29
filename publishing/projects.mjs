@@ -12,7 +12,7 @@ function project(dir, slug, output, revision) {
     if (!lstatSync(path).isFile()) throw new Error(`Expected a regular file: ${path}`)
     return readFileSync(path)
   }
-  const { title, scene, pack, sha256, reference, change } = JSON.parse(read('regression.json'))
+  const { title, scene, pack, sha256, reference, change, screening } = JSON.parse(read('regression.json'))
   if (scene !== slug + '.flux' || pack !== slug + '.fluxpack' || !change?.control || !change.expect ||
       !reference?.version || !Number.isInteger(reference.build) ||
       !Number.isFinite(reference.duration_seconds) || reference.duration_seconds <= 0)
@@ -40,8 +40,22 @@ function project(dir, slug, output, revision) {
   const jpg = read('preview.jpg')
   if (jpg.subarray(0, 3).toString('hex') !== 'ffd8ff') throw new Error(`Expected JPEG preview for ${slug}`)
   writeFileSync(join(target, 'preview.jpg'), jpg)
-  for (const name of [scene, pack]) {
+  const downloads = [scene, pack]
+  if (screening !== undefined) {
+    const { duration_seconds: seconds, moments } = screening ?? {}
+    if (!Number.isFinite(seconds) || seconds <= 0 || !Array.isArray(moments) ||
+        moments.some(m => !Number.isFinite(m?.seconds) || m.seconds < 0 || m.seconds >= seconds ||
+          typeof m.label !== 'string' || !m.label.trim()))
+      throw new Error(`Invalid screening for ${slug}`)
+    // File names are fixed. Neither paths nor scripts come from the manifest.
+    downloads.push('voice.mp4', 'comparison.mp4', 'english.vtt')
+  }
+  for (const name of downloads) {
     const bytes = read(name)
+    if (name.endsWith('.mp4') && bytes.toString('ascii', 4, 8) !== 'ftyp')
+      throw new Error(`Expected MP4 for ${slug}/${name}`)
+    if (name.endsWith('.vtt') && !/^WEBVTT\r?\n/.test(bytes.toString('utf8')))
+      throw new Error(`Expected WebVTT for ${slug}/${name}`)
     if (createHash('sha256').update(bytes).digest('hex') !== sha256[name])
       throw new Error(`Download does not match regression.json: ${name}`)
     writeFileSync(join(target, name), bytes)
@@ -50,7 +64,7 @@ function project(dir, slug, output, revision) {
   const show = stageShow(dir, slug, target)
   const [warning, versions] = notice.split(' The scene plays offline on a Mac with Flux. All media are embedded.')
   return {
-    slug, title, description, alt, revision, show,
+    slug, title, description, alt, revision, show, screening,
     short: show ? section('Quick edit').split('\n\n')[0] : undefined,
     requirements: `${show ? show.cues.length + ' cues · Flux Editor' : reference.duration_seconds + ' seconds'} · Stereo · Offline on Mac. ${warning} ${show ? 'Short scene tested' : 'Tested'} with Flux ${reference.version} CLI (build ${reference.build}).`,
     demo: play.split('\n\n')[1] ?? description,
@@ -83,7 +97,7 @@ export function stageProjects(root, output, revision) {
   const links = projects.map(({ slug }) =>
     `<url><loc>https://revivission.github.io/flux-community/library/${slug}/</loc></url>`)
   writeFileSync(sitemap, xml.replace('</urlset>', links.join('') + '</urlset>'))
-  if (projects.some(p => p.show)) {
+  if (projects.some(p => p.show || p.screening)) {
     const bytes = readdirSync(output, { recursive: true }).reduce((sum, name) => {
       const info = lstatSync(join(output, name))
       return sum + (info.isFile() ? info.size : 0)

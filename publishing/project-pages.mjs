@@ -125,6 +125,34 @@ function showGuide(p) {
   return nodes.childNodes
 }
 
+function screening(feature, p) {
+  const src = files(p)
+  const image = one(feature, 'img')
+  const wrapper = image.parentNode
+  const container = parseFragment(`<section class="screening not-content" aria-label="Watch the film">
+    <div class="cuts">
+      <a href="${src}voice.mp4" aria-current="true">Remake</a>
+      <a href="${src}comparison.mp4">Side by side</a>
+      <span>${clock(Math.round(p.screening.duration_seconds))} · English CC</span>
+    </div>
+    <video controls playsinline preload="none" poster="${src}preview.jpg" src="${src}voice.mp4" aria-label="Remake">
+      <track kind="captions" label="English" srclang="en" src="${src}english.vtt">
+    </video>
+    <div class="moments" hidden></div>
+    <script type="module" src="${src}screening.js"></script>
+  </section>`).childNodes[0]
+  const moments = one(container, 'div', 'class', 'moments')
+  for (const { seconds, label } of p.screening.moments) {
+    const button = parseFragment('<button type="button"></button>').childNodes[0]
+    button.attrs.push({ name: 'data-time', value: String(seconds) })
+    text(button, clock(Math.round(seconds)) + ' · ' + label)
+    dom.appendChild(moments, button)
+  }
+  dom.insertBefore(wrapper, container, image)
+  dom.detachNode(image)
+  wrapper.attrs.find(a => a.name === 'class').value += ' with-screening'
+}
+
 function detail(template, p) {
   const page = parse(template)
   const url = 'https://revivission.github.io' + path(p)
@@ -148,6 +176,11 @@ function detail(template, p) {
     set(link, 'href', files(p) + p.slug + ext)
   }
   if (p.show) addShowDownload(copy, p)
+  if (p.screening) {
+    screening(feature, p)
+    const style = parseFragment(`<link rel="stylesheet" href="${files(p)}screening.css">`).childNodes[0]
+    dom.appendChild(one(page, 'head'), style)
+  }
   set(one(feature, 'a', 'class', 'source'), 'href', `${repo}/tree/${p.revision}/demos/${p.slug}`)
 
   const heading = id => one(body, 'h2', 'id', id).parentNode
@@ -182,6 +215,10 @@ export function renderProjects(output, projects) {
       throw new Error('Invalid project slug or revision')
     const dir = join(library, p.slug)
     mkdirSync(dir)
+    if (p.screening) {
+      for (const name of ['screening.js', 'screening.css'])
+        writeFileSync(join(output, 'projects', p.slug, name), readFileSync(join(import.meta.dirname, name)))
+    }
     writeFileSync(join(dir, 'index.html'), detail(page, p))
     cards.push({ title: p.title, html: card(source(template), p) })
   }

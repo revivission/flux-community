@@ -1,0 +1,55 @@
+{
+  "title": "The Callback · Voice remake",
+  "edition": "Four readings",
+  "scene": "the-callback-voice.flux",
+  "pack": "the-callback-voice.fluxpack",
+  "sha256": {
+    "the-callback-voice.flux": "dd1d3de4fe10a00977c40eb3817c689c0f58dbb69e8a131cd92d18c6a01a4915",
+    "the-callback-voice.fluxpack": "89c45272e1eb911389376a0556376ad8a7b77d57158731805badb2237666fba5",
+    "voice.mp4": "342dbbae8e51dba6332575adc3a5a9e470cd0fec6967126c18ddfae7f1b5b02e",
+    "comparison.mp4": "30dfd12ed72ecf133f3c66ca95e7cca7cc0d49101bb6d783ee53e7edc49f5418",
+    "english.vtt": "f741e5559e9577d406090576a3b740ef89ff9770bb5571d9fb4c0c126a2c97c0"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 29,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 10,
+    "frames": 300,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 480000,
+    "patches": 527,
+    "links": 553
+  },
+  "change": {
+    "control": "Lamp sensitivity",
+    "from": 2.05,
+    "to": 0,
+    "observe_seconds": 6.7,
+    "expect": "The pool of light stays narrow during the lamp’s line.",
+    "keep": "All four voices sound the same and the phone still answers.",
+    "unchanged_decoded_track": "audio",
+    "restore": 2.05
+  },
+  "screening": {
+    "duration_seconds": 204.8,
+    "moments": [
+      {
+        "seconds": 20,
+        "label": "The handoff"
+      },
+      {
+        "seconds": 172.8,
+        "label": "The Solo"
+      },
+      {
+        "seconds": 192,
+        "label": "All eight"
+      }
+    ]
+  }
+}

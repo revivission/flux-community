@@ -28,6 +28,18 @@ The desk lamp brightens in short bursts. Tested in Flux Editor and Player 1.8 be
 
 [Try the audition →](the-callback/README.md)
 
+## [The Callback · Voice remake](the-callback-voice/README.md)
+
+[![Eight objects talk over one another on a two-level stage.](the-callback-voice/preview.jpg)](the-callback-voice/README.md)
+
+Can you follow the lamp when all eight actors talk at once? Watch the remake, compare it with the original, then give four character patches their own lines.
+
+**Character patches** · 3:25 film and comparison with captions · 10-second offline stereo exercise for Mac
+
+Tested with the Flux Editor 1.8 beta 3 CLI (build 29). Start at low volume.
+
+[Watch and try the Voice inputs →](the-callback-voice/README.md)
+
 ## [Mark’s audition](marks-audition/README.md)
 
 [![A sweater stretches one sleeve across a stage toward a red phone. A yellow tape X lifts a corner.](marks-audition/preview.jpg)](marks-audition/README.md)
