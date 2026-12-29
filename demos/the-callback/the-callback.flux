@@ -425,6 +425,16 @@
   },
   {
    "source": {
+    "id": "55970425-86E0-5B3F-B944-F4FBC88A89D2",
+    "name": "Y"
+   },
+   "target": {
+    "id": "2E9F149E-EE35-5253-BC9B-F3D40A5ED08F",
+    "name": "Start"
+   }
+  },
+  {
+   "source": {
     "id": "FF1E94EA-129B-5048-9F42-306843E436FD",
     "name": "Audio"
    },
@@ -22982,7 +22992,7 @@
    ],
    "colors": {},
    "numbers": {},
-   "text": "min(1,max(0,tick*30-(-1)))"
+   "text": "tick > 0, min(tick,0.1)/23"
   },
   {
    "kind": "Threshold",

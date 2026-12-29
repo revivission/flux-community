@@ -4,8 +4,8 @@
   "scene": "the-callback.flux",
   "pack": "the-callback.fluxpack",
   "sha256": {
-    "the-callback.flux": "e778a1d86a9decfa30f054777cc9e2c537cc7176dca265609638cbc9097ac4e6",
-    "the-callback.fluxpack": "4999016813e07c9745f8b7832dd2bf2f27514df7c8e6ea4e56e7aea70fce1c5e"
+    "the-callback.flux": "7c8531e63afce8a2f4fbfc2d139c8c6d525098a450823796558f736938722380",
+    "the-callback.fluxpack": "f90a32720b5213d1bb0aa0ee9dc7f2747e4d58efdbcab33c1729a222f80a71dd"
   },
   "reference": {
     "tool": "Flux Editor CLI",
@@ -20,7 +20,7 @@
     "stereo_sample_rate_hz": 48000,
     "stereo_sample_frames": 1104000,
     "patches": 1720,
-    "links": 2252
+    "links": 2253
   },
   "change": {
     "control": "Lamp sensitivity",
