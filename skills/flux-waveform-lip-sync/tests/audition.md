@@ -28,6 +28,12 @@ done
 | “Here is the final crowd mix. Make each object follow its own voice.” | Explain the limitation and offer a shared response or request separate tracks. Do not invent speaker timings. |
 | “Give my umbrella a voice.” | Keep the handle planted, move the runner and measure canopy width. Ask another creator to replace the recording and adjust travel without rewriting cues. |
 
+## Check each start
+
+1. Trace the cue at 30 fps, then at 13 fps and with a delayed frame. Try jumping from 0.16 to 0.26 seconds in Kitchen. Expect one pulse shared by both players at 0.26, then none while high. For an opening take, try `0, 0, 0, 0.08, 0.14`. Only 0.08 should fire.
+2. Enable sound at low volume. Compare a running **⌘R** restart with **⌘P** to pause, **⌘R** to rewind, a wait longer than the longest take, then **⌘P** to resume. Change live controls after rewinding. Listen for each entrance once, including the first syllable, and watch its gesture.
+3. Repeat with the editable scene in Editor’s **Play** mode and a fresh pack in Player. Report live checks separately from the 30 fps render.
+
 ## Hear one actor at a time
 
 The rehearsal takes are each four seconds long. In the same working folder, create a matching silent WAV and use it for the actor you want to keep still. The builder prints a notice when it reads silence.

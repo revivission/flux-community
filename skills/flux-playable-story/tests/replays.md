@@ -40,6 +40,12 @@ Each turn opens with one green greeting around 0.90 s. The times below are targe
 3. Listen for five separate pips. Compare the audible onsets to the visible lights. In farther.mov the answer should begin 0.40 seconds later than Quick while retaining the same interval. Silent.mov should keep all five lights.
 4. Return to Live and restart. Wait without touching. Confirm no previous tap, prompt or rhythm survives. Then try both the viewer and Full Pad. Give a new viewer one uncoached turn and ask what the boat remembered.
 
+## If you add recordings
+
+Trace each scheduled Trigger with slow and uneven frames. For speech due 0.4 seconds after completion, jump from 0.35 to 0.49 seconds after the finish. Expect one start at 0.49, none before completion and no duplicate on a late tap. Try both success and fallback.
+
+In Editor’s **Play** mode and a freshly packed copy in Player, enable sound at low volume. Compare a running restart with **⌘P** to pause, **⌘R** to rewind, a wait longer than the opening recording and **⌘P** to resume. Set live controls after rewinding. Expect the whole opening and each later cue once. Record live results separately from offline renders.
+
 ## Example report
 
 Flux Editor 1.8.0 beta 3 build 29, offline CLI. The 295-patch scene inspected without warnings and packed successfully. The nine comparison runs each decoded to 390 frames and 624,000 mono sample frames after downmixing the 48 kHz stereo track. The seven input paths all completed with the expected five visible signals and matching audio. The volume-zero comparison had silent samples.

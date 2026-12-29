@@ -26,4 +26,6 @@ Try [Home Light](examples/home.md) for an offline example. Its picture, sea, lam
 3. Publish useful controls in the creator's vocabulary. Expose the motion amount and a way to turn it off. For a manual position, let the creator disable automatic travel. Label controls that interact.
 4. Preserve the original. Return an editable scene and a short before, middle and after comparison. Include source credits, any repairs, the control map, replacement steps, build and render settings.
 
+**If the picture needs sound**, wire **Time.Seconds → Expression.tick**, **Expression.Value → Threshold.Value** (Threshold 0.5), then **Threshold.Pulse → Sample Player.Trigger** (Event, Repeat 0). Start waves with `tick > 0` so a paused rewind cannot use up the recording at zero. For a bell at six seconds use `tick >= 6`. A short window can fall between frames. A held value fires once. Leave a low interval long enough to register before reusing the Threshold.
+
 [Check the crossing](tests/crossing.md) at rest, in motion and at the end. Inspect the visible output for a second silhouette, exposed seams, a moving horizon or a light detached from its source. Report which tests ran in the renderer and which ran in the live app.

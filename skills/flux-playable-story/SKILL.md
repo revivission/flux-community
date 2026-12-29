@@ -29,6 +29,8 @@ Prefer one editable graph when the camera, action and sound must stay continuous
 - Start the next cue relative to the actual finish. Drive the picture and sound from that same event. Leave enough time for the slowest permitted response and the closing action.
 - Use [the timing guide](references/handoff.md) to adapt the pattern to steering, an answer in kind or an interrupted scene.
 
+For a scheduled recording, enter `tick >= 2.5` in an **Expression** for a cue at 2.5 seconds. A short window can fall between frames. For opening ambience use `tick > 0` so a paused rewind cannot start the recording at zero. Wire **Time.Seconds → Expression.tick**, **Expression.Value → Threshold.Value** (Threshold 0.5), then **Threshold.Pulse → Sample Player.Trigger** (Event, Repeat 0). The held value fires once. Allow a frame below threshold to rearm before another start. For a line after the viewer finishes, [use the completion clock](references/handoff.md#adapt-the-interaction).
+
 ## Return something playable
 
 Preserve the source. Give the creator the editable scene, controls, cue map, replay instructions and a watch-only path. Include a Player pack when requested and supported. A preview illustrates one performance. Make the live controls easy to find.
