@@ -1,4 +1,4 @@
-# Publishing the Skills library
+# Publishing the documentation site
 
 [Community documentation](../.github/workflows/pages.yml) builds the public site on pull requests and every push to `main`. Only a successful build on `main` can deploy, and only when the Pages source is **GitHub Actions**. Pull requests validate without publishing.
 
@@ -10,9 +10,19 @@
 
 Interactive cards already in the exported library keep their reviewed previews, downloads and links. Their heading IDs match the skill names without `flux-`. To change or retire one of these featured cards, update the documentation export too. Keep the scoped `.skills-library .entries` grid and each featured article's `aria-labelledby` in that export.
 
+## How a demo reaches the Project library
+
+For an offline stereo project with a scene and a Player pack, use [The Callback](../demos/the-callback/) as a template. A `regression.json` in the demo folder opts it into the [Project library](https://revivission.github.io/flux-community/library/) build. Projects without one can still appear in the GitHub catalog. One More Touch keeps its hand-authored page.
+
+- Match the scene and pack names to the folder. Keep the tested SHA-256 values in the regression case. Document the tested version, build, duration, control, expected change and what stays the same. Review and render both settings before merging.
+- Keep the guide's title, edition, short description, preview with alt text, playback warnings and tested versions in separate paragraphs. Keep the **First play**, **Change one thing**, **Make it yours** and **Credits and reuse** sections. The site uses the first remix prompt in the Experiments filter.
+- The workflow checks the hashes and copies only the JPEG and the two verified downloads. It builds filterable cards, pages and sitemap entries before indexing search. The workflow does not run Flux or execute code in demo folders.
+
+The exported library and One More Touch page provide the HTML templates. Include both on a full documentation refresh. Check the staged site size as more projects are added.
+
 ## Check a build locally
 
-Use Node 24, Git with `archive --mtime` support and `unzip`. Commit your skill on a local branch first. Run these commands from the repository root.
+Use Node 24, Git with `archive --mtime` support and `unzip`. Commit your changes on a local branch first. Run these commands from the repository root.
 
 ```sh
 npm ci --ignore-scripts --prefix publishing
