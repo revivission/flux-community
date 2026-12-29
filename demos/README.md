@@ -15,3 +15,15 @@ Pull an amber curl and let go. Flux answers in turquoise. Can you keep the sculp
 Tested on Flux 1.8 beta 3 (build 25). Compatibility with public beta 2 (build 22) is unverified.
 
 [Play, watch a take or change the lighting →](one-more-touch/README.md)
+
+## [Could You Hold This End?](could-you-hold-this-end/README.md)
+
+[![Scissors meet a strand of red yarn stretched from a coffee cup to a ball of wool under the words “A nanosecond.”](could-you-hold-this-end/preview.jpg)](could-you-hold-this-end/README.md)
+
+Two knitters are making baby mittens. One asks for a nanosecond of yarn. Where should the scissors go?
+
+**Animated explainer** · 31 seconds · Stereo · Offline
+
+Includes a brief flash of light and a sharp snip. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try a nanosecond of wool →](could-you-hold-this-end/README.md)

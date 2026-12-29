@@ -1,0 +1,35 @@
+{
+  "title": "Could You Hold This End?",
+  "edition": "A nanosecond of wool",
+  "scene": "could-you-hold-this-end.flux",
+  "pack": "could-you-hold-this-end.fluxpack",
+  "sha256": {
+    "could-you-hold-this-end.flux": "c91a0c3f9fb1bf498fa8d97f525653a2f4452dbe5f1be5cf819ffe16ffe4ccaa",
+    "could-you-hold-this-end.fluxpack": "530f2263003351a31514e567d8d399658c0bab0993d9fdc11394830a2550ba9b"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 25,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 31,
+    "frames": 930,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 1488000,
+    "patches": 1943,
+    "links": 2507
+  },
+  "change": {
+    "control": "Dialogue",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 12.4,
+    "expect": "The voices disappear. Listen for the snip just as the scissors close.",
+    "keep": "The room sound, the scissors and the picture should remain. The ruler should still appear at the same time.",
+    "unchanged_decoded_track": "picture",
+    "restore": 1
+  }
+}
