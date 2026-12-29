@@ -57121,7 +57121,7 @@
    ],
    "colors": {},
    "numbers": {},
-   "text": "if(abs(tick-0.10000)<.021,1,0)+if(abs(tick-12.10000)<.021,1,0)+if(abs(tick-24.10000)<.021,1,0)"
+   "text": "(tick > .079 && tick < 6) || (tick > 12.079 && tick < 18) || tick > 24.079"
   },
   {
    "kind": "Threshold",
@@ -57176,7 +57176,7 @@
    ],
    "colors": {},
    "numbers": {},
-   "text": "if(abs(tick-12.20000)<.021,1,0)"
+   "text": "tick > 12.179"
   },
   {
    "kind": "Threshold",

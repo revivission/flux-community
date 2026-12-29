@@ -48,7 +48,7 @@ Two knitters are making baby mittens. One asks for a nanosecond of yarn. Where s
 
 **Animated explainer** · 31 seconds · Stereo · Offline
 
-Includes a brief flash of light and a sharp snip. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+Includes a brief flash of light and a sharp snip. Tested in Flux Editor and Player 1.8 beta 2 (build 22) and with the Flux Editor 1.8 beta 3 CLI (build 25).
 
 [Try a nanosecond of wool →](could-you-hold-this-end/README.md)
 
