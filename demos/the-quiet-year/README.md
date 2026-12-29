@@ -20,6 +20,8 @@ Listen for “Let me show you something” at **0:12**. Follow the point of gold
 
 **Reduce the pulse.** Set **Pulse depth** to **0**. The pulse can take several seconds of playback to fade. Rewinding or choosing any of the four presets brings it back.
 
+[Watch the 30-minute meditation on YouTube](https://youtu.be/X7BDgQ8lhwY) without opening Flux. The recording uses Forest Stillness with the 6 Hz pulse throughout. Use the Flux files to adjust the pulse or mix.
+
 **Stay for 30 minutes** · The library buttons download the 30-second audition. For all 28 lines, download the [full Player pack](https://github.com/revivission/flux-community/raw/refs/heads/main/demos/the-quiet-year/30-minutes/the-quiet-year.fluxpack) or [full Editor scene](https://github.com/revivission/flux-community/raw/refs/heads/main/demos/the-quiet-year/30-minutes/the-quiet-year.flux) from Revivission’s GitHub repository. Both lengths use the same filenames. Save them in separate folders. After the fourth line at **0:51**, the trees have a few minutes to themselves. The voice returns at **5:10**. The last line begins at **29:22**. Both editions fade out and repeat.
 
 ## Change one thing
