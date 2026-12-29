@@ -12,15 +12,17 @@ Includes a sudden low voice and a small flash of red light. The scene plays offl
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor. Start at low volume, enable sound and press **⌘R** to start from zero. **⌘P** pauses or resumes playback.
+Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Watch the pale light around the marble bust as the man finishes speaking. The bird gives its one-word reply near the end.
 
 ## Change one thing
 
 1. Play once with **Halation** at **0.172**.
-2. Set it to **0** and restart. Compare the two runs around **13.2 seconds**. The haze around the bust and window recedes. The edges look sharper.
-3. The bird should still answer on cue and its eye should still light up. The reading and room sounds should be unchanged. Restore **0.172** and restart to check that the original returns.
+2. Press **⌘P** to pause, then **⌘R** to rewind. This clears any live changes.
+3. While paused, set **Halation** to **0**. Press **⌘P** to resume.
+4. Compare the two runs around **13.2 seconds**. The haze around the bust and window recedes. The edges look sharper. The bird should still answer on cue and its eye should still light up. The reading and room sounds should be unchanged.
+5. Press **⌘R** to restore **Halation** to **0.172** and replay the original.
 
 Halation changes the glow of the finished picture. The camera, the light in the raven’s eye and the recording follow their own cues. This excerpt starts at 5:18 in the full reading and gives the picture clock that same offset.
 

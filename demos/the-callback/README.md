@@ -12,15 +12,17 @@ The desk lamp brightens in short bursts. The scene plays offline on a Mac with F
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor. Start at low volume, enable sound and press **⌘R** to start from zero. **⌘P** pauses or resumes playback.
+Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Watch the pool of light under the lamp as the third actor speaks. The housing stays still. A moment later the phone lifts its receiver.
 
 ## Change one thing
 
 1. Play once with **Lamp sensitivity** at **2.05**.
-2. Set it to **0** and restart. Compare the two runs around **9.7 seconds**. The lamp’s beam stays narrow even as its voice gets louder.
-3. The voice and the phone’s entrance should sound exactly the same. Restore **2.05** and restart to check that the original returns.
+2. Press **⌘P** to pause, then **⌘R** to rewind. This clears any live changes.
+3. While paused, set **Lamp sensitivity** to **0**. Press **⌘P** to resume.
+4. Compare the two runs around **9.7 seconds**. The lamp’s beam stays narrow even as its voice gets louder. The voice and the phone’s entrance should sound exactly the same.
+5. Press **⌘R** to restore **Lamp sensitivity** to **2.05** and replay the original.
 
 Each actor has a separate recording. Four Audio Followers turn the changing volume into movement. The lamp’s sensitivity sets how much of that movement reaches its light. The voice itself takes a separate path to the mix.
 

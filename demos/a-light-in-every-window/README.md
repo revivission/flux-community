@@ -12,15 +12,17 @@ Includes a bright countdown, moving lights and a sudden reveal. The scene plays 
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor. Start at low volume, enable sound and press **⌘R** to start from zero. **⌘P** pauses or resumes playback.
+Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Let the countdown run from the start. At 30 seconds the dove appears. Follow the tips of the two wings through their first downstroke.
 
 ## Change one thing
 
 1. Play once with **Gold wingbeat** at **1**.
-2. Set it to **0** and restart. Compare the two runs around **31.7 seconds**. The gold wing on the left stays raised. The blue wing on the right still sweeps down.
-3. Both wings should still rise with the bird’s breast. The orchestra should keep playing. Restore **1** and restart to check that the original returns.
+2. Press **⌘P** to pause, then **⌘R** to rewind. This clears any live changes.
+3. While paused, set **Gold wingbeat** to **0**. Press **⌘P** to resume.
+4. Compare the two runs around **31.7 seconds**. The gold wing on the left stays raised. The blue wing on the right still sweeps down. Both wings should still rise with the bird’s breast. The orchestra should keep playing.
+5. Press **⌘R** to restore **Gold wingbeat** to **1** and replay the original.
 
 Flux draws the dove with 5,071 points. A shared movement lifts the whole bird. Each wing has a separate control for the motion that travels from shoulder to tip. The MIDI score cues the light and an embedded stereo performance supplies the sound.
 

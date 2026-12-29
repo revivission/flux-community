@@ -12,15 +12,17 @@ Includes two brief, bright signals against a dark scene. The scene plays offline
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor. Start at low volume, enable sound and press **⌘R** to start from zero. **⌘P** pauses or resumes playback.
+Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Watch the dark space to the right of the porch around nine seconds. Then watch the light closer to home around twelve seconds.
 
 ## Change one thing
 
 1. Play once with **Train signal** at **1**.
-2. Set it to **0** and restart. Compare the two runs around **9.9 seconds**. The train’s two flashes on the right disappear. The answering light still appears.
-3. The reply should keep its timing. Wick’s voice and the sound of the train should be unchanged. Restore **1** and restart to check that the original returns.
+2. Press **⌘P** to pause, then **⌘R** to rewind. This clears any live changes.
+3. While paused, set **Train signal** to **0**. Press **⌘P** to resume.
+4. Compare the two runs around **9.9 seconds**. The train’s two flashes on the right disappear. The answering light still appears. The reply should keep its timing. Wick’s voice and the sound of the train should be unchanged.
+5. Press **⌘R** to restore **Train signal** to **1** and replay the original.
 
 One multiplier controls both incoming flashes. The answering light has its own cue. Lowering the signal lets you decide what the audience sees without changing what the characters do.
 
