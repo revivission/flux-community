@@ -12,15 +12,17 @@ Repeated bright flashes coincide with bell strikes. Start at low volume. The sce
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor. Start at low volume, enable sound and press **⌘R** to start from zero. **⌘P** pauses or resumes playback.
+Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Watch the very first impact. Then follow the light to the right as the view opens to reveal four bells. The fourth pitch arrives around ten seconds.
 
 ## Change one thing
 
 1. Play once with **Strike light** at **0.78**.
-2. Set it to **0** and restart. Compare the two runs around **0.73 seconds**. The bright flare at first contact disappears. Look closely at the hammer and the thin trail behind it.
-3. The hammer should still reach the rim at the same instant. The bell and orchestral accompaniment should sound unchanged. Restore **0.78** and restart to check that the original returns.
+2. Press **⌘P** to pause, then **⌘R** to rewind. This clears any live changes.
+3. While paused, set **Strike light** to **0**. Press **⌘P** to resume.
+4. Compare the two runs around **0.73 seconds**. The bright flare at first contact disappears. Look closely at the hammer and the thin trail behind it. The hammer should still reach the rim at the same instant. The bell and orchestral accompaniment should sound unchanged.
+5. Press **⌘R** to restore **Strike light** to **0.78** and replay the original.
 
 A MIDI score drives the strike cues. The hammer starts moving before the note. A separate control sets the flash where metal meets metal. The embedded studio performance plays alongside the MIDI cues.
 

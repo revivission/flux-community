@@ -12,15 +12,17 @@ Includes a brief flash of light and a sharp snip. The scene plays offline on a M
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor. Start at low volume, enable sound and press **⌘R** to start from zero. **⌘P** pauses or resumes playback.
+Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Listen to the question about the mittens, then watch the scissors. When the second cup arrives, look at the ruler between the cups.
 
 ## Change one thing
 
 1. Play once with **Dialogue** at **1**.
-2. Set it to **0** and restart. Compare the two runs around **12.4 seconds**. The voices disappear. Listen for the snip just as the scissors close.
-3. The room sound, the scissors and the picture should remain. The ruler should still appear at the same time. Restore **1** and restart to check that the original returns.
+2. Press **⌘P** to pause, then **⌘R** to rewind. This clears any live changes.
+3. While paused, set **Dialogue** to **0**. Press **⌘P** to resume.
+4. Compare the two runs around **12.4 seconds**. The voices disappear. Listen for the snip just as the scissors close. The room sound, the scissors and the picture should remain. The ruler should still appear at the same time.
+5. Press **⌘R** to restore **Dialogue** to **1** and replay the original.
 
 The speech and the sounds of the room enter separate mixers. Dialogue controls just the speech path. Flux draws the wool, cups, lettering and ruler on the same clock in both versions.
 
