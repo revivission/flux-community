@@ -15,3 +15,15 @@ Pull an amber curl and let go. Flux answers in turquoise. Can you keep the sculp
 Tested on Flux 1.8 beta 3 (build 25). Compatibility with public beta 2 (build 22) is unverified.
 
 [Play, watch a take or change the lighting →](one-more-touch/README.md)
+
+## [Carol of the Bells](carol-of-the-bells/README.md)
+
+[![Four bronze bells hang above snowy rooftops. A bright strike catches the rim of the bell on the right.](carol-of-the-bells/preview.jpg)](carol-of-the-bells/README.md)
+
+Watch the hammer meet bronze before the tower comes into view. Can you separate the flash of a strike from the motion of the hammer?
+
+**Music visualization** · 30 seconds · Stereo · Offline
+
+Repeated bright flashes coincide with bell strikes. Start at low volume. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try the tower study →](carol-of-the-bells/README.md)
