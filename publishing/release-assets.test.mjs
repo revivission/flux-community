@@ -60,6 +60,7 @@ test('old download paths serve a browser redirect and a direct fallback to the p
     assert.ok(html.includes(`<meta http-equiv="refresh" content="0;url=${url}">`))
     assert.ok(html.includes(`<a href="${url}">Download ${name}</a>`))
     assert.ok(html.includes('<meta name="robots" content="noindex">'))
+    assert.ok(html.includes('<link rel="icon" href="/flux-community/mark.svg"'))
     assert.ok(html.includes('data-pagefind-ignore'))
     assert.doesNotMatch(html, /<script/i)
   }
