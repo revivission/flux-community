@@ -1,0 +1,87 @@
+import { createHash } from 'node:crypto'
+import { closeSync, lstatSync, openSync, readFileSync, readSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs'
+import { basename, join } from 'node:path'
+import { parse } from 'parse5'
+
+const pages = 'https://revivission.github.io'
+const releases = 'https://github.com/revivission/flux-community/releases/download/'
+
+// The full show can be hundreds of megabytes. Hash the staged version in chunks.
+function digest(file) {
+  const fd = openSync(file, 'r')
+  const block = Buffer.allocUnsafe(1024 * 1024)
+  const hash = createHash('sha256')
+  try {
+    let count
+    while ((count = readSync(fd, block)) > 0) hash.update(block.subarray(0, count))
+    return hash.digest('hex')
+  } finally {
+    closeSync(fd)
+  }
+}
+
+// Edit only the href of actual links. Preserve the exported markup, scoped styles
+// and inline scripts byte for byte, including pages with more than one link.
+function rewrite(html, page, links) {
+  const edits = []
+  function visit(node) {
+    if (node.tagName === 'a') {
+      const href = node.attrs.find(a => a.name === 'href')?.value
+      if (href) {
+        const url = new URL(href, page)
+        const asset = url.origin === pages && links.get(url.pathname)
+        if (asset) {
+          const { startOffset, endOffset } = node.sourceCodeLocation.attrs.href
+          edits.push({ startOffset, endOffset, url: asset.url + url.search + url.hash })
+          asset.count++
+        }
+      }
+    }
+    for (const child of node.childNodes ?? []) visit(child)
+  }
+  visit(parse(html, { sourceCodeLocationInfo: true }))
+  for (const { startOffset, endOffset, url } of edits.sort((a, b) => b.startOffset - a.startOffset)) {
+    html = html.slice(0, startOffset) + 'href="' + url.replaceAll('&', '&amp;').replaceAll('"', '&quot;') + '"' + html.slice(endOffset)
+  }
+  return html
+}
+
+export function stageReleaseAssets(output, assets) {
+  const links = new Map()
+  const destinations = new Set()
+  for (const { path, tag, sha256 } of assets) {
+    if (!/^(?:files|projects\/[a-z0-9-]+)\/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.(?:zip|flux|fluxpack|fluxshow)$/.test(path) ||
+        !/^library-[1-9][0-9]*$/.test(tag)) throw new Error('Invalid library download: ' + path)
+    const key = '/flux-community/' + path
+    const url = releases + tag + '/' + basename(path)
+    if (links.has(key) || destinations.has(url)) throw new Error('Duplicate library download: ' + path)
+    destinations.add(url)
+    let file = output
+    for (const part of path.split('/')) {
+      file = join(file, part)
+      if (lstatSync(file).isSymbolicLink()) throw new Error('Unexpected symlink: ' + path)
+    }
+    if (!lstatSync(file).isFile() || digest(file) !== sha256) throw new Error('Release asset mismatch: ' + path)
+    links.set(key, { file, url, count: 0 })
+  }
+
+  const changes = new Map()
+  for (const name of readdirSync(output, { recursive: true })) {
+    if (!name.endsWith('.html')) continue
+    const file = join(output, name)
+    if (!lstatSync(file).isFile()) throw new Error('Expected HTML file: ' + name)
+    const html = readFileSync(file, 'utf8')
+    const updated = rewrite(html, pages + '/flux-community/' + name, links)
+    if (updated !== html) changes.set(file, updated)
+  }
+
+  // Fail before removing any local copy if the templates no longer link to it.
+  for (const [key, asset] of links) {
+    if (!asset.count) throw new Error('Missing download link: ' + key)
+  }
+  for (const [file, html] of changes) writeFileSync(file, html)
+  for (const { file, count, url } of links.values()) {
+    unlinkSync(file)
+    console.log('Release download:', url, '·', count, 'links')
+  }
+}
