@@ -99,3 +99,15 @@ Your free trial of rain has ended. Listen for what follows the lightning, then d
 Brief lightning flash and a sharp chime. Start at low volume. Checked with the Flux Editor CLI and Flux Player 1.8 beta 3 (build 29). Public beta 2 is unverified.
 
 [Change the offer →](billboard-marketing/README.md)
+
+## [Mark hits his mark · 38 reusable characters](character-stages/README.md)
+
+[![A yellow tape X peels one corner off the boards toward a red sneaker.](character-stages/preview.jpg)](character-stages/README.md)
+
+A sneaker misses its mark. The mark does something about it. Give two copies of Mark different cues, borrow an actor from the cast or [build a character from base patches](character-stages/guide.md).
+
+**Silent film and character templates** · 10 seconds · Offline · No devices needed
+
+The stage light rises quickly. Tested with Flux Editor and Player 1.8 beta 3 (build 29). Individual rehearsals were verified with the Editor CLI.
+
+[Meet the cast →](character-stages/README.md)
