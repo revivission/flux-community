@@ -17,7 +17,7 @@ Use a dry recording per independent speaker. If only a finished crowd mix is ava
 
 Use Flux Editor or adapt the [working example](examples/kitchen.md). Preserve the original. Give the patches unique actor names. In Editor use **⌘F** to add each patch and set the file and formula in the Inspector.
 
-1. Load the dry track into **Sample Player**. Choose Event, Level 1, Rate 1, Repeat 0 and the full slice. Send one event to Trigger at its cue. Account for leading silence once. Apply the same cuts and pacing to the animation and listening tracks.
+1. Load the dry track into **Sample Player**. Choose Event, Level 1, Rate 1, Repeat 0 and the full slice. [Schedule one start](#schedule-one-start) per take. Account for leading silence once. Apply the same cuts and pacing to the animation and listening tracks.
 2. Send player **Audio** to **Audio Follower → Audio**. Start with Gain 1.35, Threshold 0.025 and Release 0.040 s. Publish Gain as that actor's sensitivity.
 3. Enter the formula below in an **Expression** to create the two inputs. Split follower **Value**. Connect it directly to `voice` and through a **Smooth** set to 0.078 s to `lag`.
 
@@ -30,10 +30,17 @@ Use Flux Editor or adapt the [working example](examples/kitchen.md). Preserve th
 
 The direct signal leads its recent average as speech rises. The difference helps close the gesture between peaks. The final smoothing adds weight. The follower's **Pulse** only marks a threshold crossing. Read [Tuning and eight mechanisms](references/tuning.md) for a faint word, a stuck pose or an interruption.
 
+## Schedule one start
+
+Connect **Time.Seconds → Expression.tick**, **Expression.Value → Threshold.Value** (Threshold 0.5) and **Threshold.Pulse → Sample Player.Trigger**. Enter the formula to create the `tick` input.
+
+- For a take due at 2.4 seconds, use `tick >= 2.4`. A slow frame can skip an exact time or a narrow window. The held value produces one pulse on the first frame at or past the cue. To reuse a Threshold, leave enough time for a frame below 0.5 between starts.
+- For an opening take, use `tick > 0`. A paused rewind can evaluate zero and silently use up a take triggered by `tick >= 0`. Keep **Start** at 0 to preserve the first consonant.
+
 ## Prove the connection
 
 Start at zero with sound enabled. For a silent review, mute the exported movie. Watch the chosen feature during the first accent, a pause and a handoff. Listen again for clipped words and timing. If the speaker is uncertain, delay only its recording by 400 ms in a copy. Its gesture should follow by 12 frames at 30 fps. Leave everyone else on their original clock.
 
-Follow the [audition checks](tests/audition.md) for overlap, unison or a new object. Check actual rendered frames as well as the graph. If rendering is unavailable, identify the untested steps.
+Follow the [audition checks](tests/audition.md) for slow frames, paused rewind, overlap, unison or a new object. Check actual rendered frames as well as the graph. If rendering is unavailable, identify the untested steps.
 
 Return the editable scene, a synchronized preview when rendered, and a short map of actor → recording → cue → feature. Give the sensitivity and travel settings, replacement steps, tested build, render settings and results. Distinguish offline rendering, listening and live playback. Keep recordings and embedded media private unless cleared for sharing.

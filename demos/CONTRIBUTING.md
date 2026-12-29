@@ -25,6 +25,8 @@ Include the editable scene and a matching Player pack when available. For a show
 
 ## Check and submit
 
+For recordings started by the scene clock, [check audio cues](https://revivission.github.io/flux-community/cookbook/#schedule-audio-cues) across a slow frame and a paused rewind. Keep opening triggers low at zero. Verify each expected sound starts once in Editor and in the regenerated Player pack. Report any untested path.
+
 1. Copy just the proposed folder to a fresh location. Open the files in the apps you list. Try the first action, reset, make the edit on a copy and reopen it. Check what still works without your original media or setup.
 2. Review the files, preview and metadata for private paths, personal details and credentials. Keep private test builds and logs out of the submission. A pull request is public.
 3. Add an entry to the [catalog](README.md) with a linked title, still, invitation, input requirements and tested build. Follow the existing entry and check the links in your branch.

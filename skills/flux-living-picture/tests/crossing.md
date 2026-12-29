@@ -24,6 +24,12 @@ done
 | “Keep the same crossing, turn off the light.” | At matched times compare the sail and hull position. The beam should disappear without changing the route. |
 | “Use my harbor instead.” | Use a different clean 16:9 PNG. Inspect the embedded image and move the mask and pivot. Watch for double subjects. On a non-coastal picture, choose an appropriate movement and disable the nautical props. |
 
+## If you add sound
+
+Home Light is silent. For a version with waves and a bell, trace the starts at `0, 0, 0.08, 5.94, 6.09, 6.14` seconds. Expect waves only at 0.08 and the six-second bell only at 6.09.
+
+Enable sound at low volume in Editor’s **Play** mode and repeat with a fresh pack in Player. Compare a running restart with **⌘P** to pause, **⌘R** to rewind, a wait longer than the wave recording and **⌘P** to resume. Set live controls after rewinding. The opening should be intact and the bell should sound once.
+
 ## Example report
 
 Flux Editor 1.8.0 beta 3 build 29, offline CLI. The 27-patch graph inspected without warnings. The ten-second reference decoded to 300 frames at 960 × 540 and 30 fps. The cutter crossed from left to right and shrank as it approached the shore.

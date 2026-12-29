@@ -23,6 +23,8 @@ The visible signal and its short oscillator sound use the same envelope. The two
 
 **Let another performer answer.** Save one property that carries meaning, such as duration, rhythm, direction or a sampled path. A two-point line loses the difference between an upward and a downward arc with identical endpoints. Capture intermediate points when the shape matters. Freeze the history when the viewer lifts.
 
-**Resume speech.** Start the next dry line with a single event from the completion clock. Keep continuous ambience on the main clock. Check that a late release cannot cut the line short or retrigger it. In a separate train-and-lamp study the slow interaction shifted the return and the following spoken line by the same 101 frames at 30 fps.
+**Resume speech.** For a line due 0.4 seconds after the turn, latch the actual finish time and a completion flag. Feed `done && (tick - finish >= 0.4)` through Threshold at 0.5 to the line’s Sample Player Trigger. Keep `done` low until success or fallback commits, then hold it high. This guards against an unset timestamp and survives a late frame. Keep ambience on the main clock. Leave the short oscillator envelopes in Across the Sound free to close after each pip.
+
+Check that a late release cannot cut the line short or retrigger it. In a separate train-and-lamp study the slow interaction shifted the return and the following spoken line by the same 101 frames at 30 fps.
 
 **Limit the scope.** A single scene suits a brief handoff. For a new deck or clip, explicitly decide which clock, media, gesture and state must cross the boundary. Test the transfer before promising a seamless passage.
