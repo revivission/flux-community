@@ -16,6 +16,30 @@ Tested on Flux 1.8 beta 3 (build 25). Compatibility with public beta 2 (build 22
 
 [Play, watch a take or change the lighting →](one-more-touch/README.md)
 
+## [The Callback](the-callback/README.md)
+
+[![A blue desk lamp casts a broad pool of gold onstage beside a sweater, a paper fan and a red rotary phone.](the-callback/preview.jpg)](the-callback/README.md)
+
+A sweater, a fan, a desk lamp and a rotary phone audition for the same part. Can you tell which one is speaking with the sound turned low?
+
+**Voice animation** · 23 seconds · Stereo · Offline
+
+The desk lamp brightens in short bursts. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try the audition →](the-callback/README.md)
+
+## [A Light in Every Window](a-light-in-every-window/README.md)
+
+[![Thousands of points form a white dove with a gold wing on the left and a blue wing on the right above a river.](a-light-in-every-window/preview.jpg)](a-light-in-every-window/README.md)
+
+Two towns send lights across a river. At midnight, the lights become a dove. Can you make just one wing beat?
+
+**Virtual drone show** · 40 seconds · Stereo · Offline
+
+Includes a bright countdown, moving lights and a sudden reveal. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try the midnight rehearsal →](a-light-in-every-window/README.md)
+
 ## [Could You Hold This End?](could-you-hold-this-end/README.md)
 
 [![Scissors meet a strand of red yarn stretched from a coffee cup to a ball of wool under the words “A nanosecond.”](could-you-hold-this-end/preview.jpg)](could-you-hold-this-end/README.md)

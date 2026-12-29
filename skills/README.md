@@ -42,4 +42,15 @@ Use Flux Editor on an Apple silicon Mac and Python 3 for the example builder. Tr
 
 Start a folder named `skills/flux-<action>/`. Match the `name` in `SKILL.md` to the folder. Write a short description that tells an agent when to use it. Include one real creator request, the steps that matter, an editable example or a recipe in `examples/` and a repeatable check in `tests/`. Put longer notes in `references/` as needed. Use relative links so a single folder travels well.
 
-Add your entry here and open a pull request. Say which build you used, what you tried, what still needs a person and where any media came from. State what others may reuse. Leave out private projects, account details and machine-specific paths. Check embedded files too. [Discuss an idea](https://github.com/revivission/flux-community/discussions) or [share a result from the first exercise](https://github.com/revivission/flux-community/issues/6).
+The [Skills library](https://revivission.github.io/flux-community/skills/) build reads the YAML at the top of `SKILL.md`. For example, a folder called `flux-paper-lanterns` could start with this header.
+
+```yaml
+---
+name: flux-paper-lanterns
+description: Float paper lanterns across a night sky and let the viewer steer the wind.
+---
+```
+
+Use lowercase letters, numbers and single hyphens. The card title defaults to **Paper Lanterns**. Add an optional `title` field to preserve special spelling or capitalization. A recipe is enough to publish a card. To add a still or an editable download, include a 16:9 `examples/preview.png` or a self-contained `examples/scene.flux`. The build packages the committed skill folder as a ZIP and never runs its scripts. Use regular files and keep hidden files and symbolic links out of the folder.
+
+Open a pull request with your skill. The [publishing workflow](../publishing/README.md) checks the folder and builds the library. You can add a featured example here separately. Say which build you used, what you tried, what still needs a person and where any media came from. State what others may reuse. Leave out private projects, account details and machine-specific paths. Check embedded files too. [Discuss an idea](https://github.com/revivission/flux-community/discussions) or [share a result from the first exercise](https://github.com/revivission/flux-community/issues/6).
