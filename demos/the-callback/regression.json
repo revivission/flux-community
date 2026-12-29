@@ -1,0 +1,35 @@
+{
+  "title": "The Callback",
+  "edition": "The audition",
+  "scene": "the-callback.flux",
+  "pack": "the-callback.fluxpack",
+  "sha256": {
+    "the-callback.flux": "e778a1d86a9decfa30f054777cc9e2c537cc7176dca265609638cbc9097ac4e6",
+    "the-callback.fluxpack": "4999016813e07c9745f8b7832dd2bf2f27514df7c8e6ea4e56e7aea70fce1c5e"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 25,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 23,
+    "frames": 690,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 1104000,
+    "patches": 1720,
+    "links": 2252
+  },
+  "change": {
+    "control": "Lamp sensitivity",
+    "from": 2.05,
+    "to": 0,
+    "observe_seconds": 9.7,
+    "expect": "The lamp’s beam stays narrow even as its voice gets louder.",
+    "keep": "The voice and the phone’s entrance should sound exactly the same.",
+    "unchanged_decoded_track": "audio",
+    "restore": 2.05
+  }
+}
