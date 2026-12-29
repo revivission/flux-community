@@ -29,6 +29,12 @@ The exported library and One More Touch page provide the HTML templates. Include
 3. The assembler preserves each graph verbatim in a 1920 × 1080 show with timed holds, straight cuts and looping off. Use a provisional empty show hash on the first local build. The expected mismatch reports the computed SHA-256. Record it, rebuild, then inspect the actual download in Flux Editor before submitting. Confirm cue order, transitions and audio in **Run show**. The CLI renders fixed decks, so render the individual scenes for frame comparisons.
 4. The generated show must fit within 512 MiB. Check the staged size in the build log and allow room for the search index under the [Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Keep the assembled download out of Git. To restore an earlier show, rebuild the corresponding revision with its manifest and scenes together.
 
+## Screen a remake alongside its original
+
+[The Callback · Voice remake](../demos/the-callback-voice/) pairs a short editable exercise with two compact web copies. A project can opt in with a `screening` object in [regression.json](../demos/the-callback-voice/regression.json). Give the shared duration in `duration_seconds` and an array of `moments`, each with a `label` and a start time in `seconds`. Keep the normal reference duration and controls specific to the exercise.
+
+Use `voice.mp4` for the remake, `comparison.mp4` for both performances in one frame and `english.vtt` for shared captions. Place all three in the project folder and include their SHA-256 values alongside the existing downloads. Use the same audio, clock and chapter cuts in both films. Verify decoding, labels, synchronization and reuse permissions before submitting. The build checks file headers and hashes. The player uses one media element, with direct links available without scripting. Keep large masters elsewhere and check the Pages size budget before adding web copies.
+
 ## Audio cue timing
 
 The **Audio cue timing** job runs alongside the site build on every pull request and push to `main`. Both jobs must pass for Pages to deploy. Review the check before merging. From the repository root, run the same checks with Python 3.9 or later and its standard library.
