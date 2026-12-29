@@ -123,3 +123,15 @@ A sneaker misses its mark. The mark does something about it. Give two copies of 
 The stage light rises quickly. Tested with Flux Editor and Player 1.8 beta 3 (build 29). Individual rehearsals were verified with the Editor CLI.
 
 [Meet the cast →](character-stages/README.md)
+
+## [The Second Rain](the-second-rain/README.md)
+
+[![A bolt of lightning touches the ocean behind two spires and a green river delta.](the-second-rain/preview.jpg)](the-second-rain/README.md)
+
+The mirrors can make it rain once. Can the planet do it again? Watch a fern unfurl, then look for the same spiral from orbit. On your second visit, take control of the mirrors.
+
+**Playable film** · 7 minutes · Stereo · Offline · Optional mouse or trackpad
+
+Lightning flashes and sudden thunder. Start at low volume. Tested in Flux Player and Editor 1.8 beta 3 (build 29). Beta 4 (build 30) is unverified.
+
+[Watch the voyage or try the mirrors →](the-second-rain/README.md)
