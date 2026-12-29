@@ -2,7 +2,7 @@
 
 [Build 29 sessions](build-29.md) · [Build 26 sessions](build-26.md) · [Build 25 sessions](build-25.md) · [Setup and stop conditions](README.md#before-you-start) · [Report](report.md)
 
-**Using Build 29?** If you are observing a first attempt, start there. For a guided test, [prepare a folder](#prepare-a-folder), [inspect the opening chord](#inspect-a-chord) and [try one proposed edit](#review-one-change). These exercises use the tools already in both apps. No Skill, external agent or additional download is needed.
+**Using Build 29 or 30?** If you are observing a first attempt, start there. For a guided test, [prepare a folder](#prepare-a-folder), [inspect the opening chord](#inspect-a-chord) and [try one proposed edit](#review-one-change). These exercises use the tools already in both apps. No Skill, external agent or additional download is needed.
 
 ## First attempt
 
@@ -18,7 +18,7 @@ Try Editor and Player separately. A second try by the same person measures learn
 
 **MAE-02 · Editor and Player.** In each app open **Help → Create with an Agent → Prepare Maestro Folder…**. Choose an empty test location. Use a separate folder for each role. Can you locate both in Finder and explain which files came from Flux? Expect two editable examples, a guide, a handoff and a sample license in each. No open personal document should be included. Stop if you see personal material.
 
-Use **Copy Command**, review it and run it in Terminal. Match the release in the output to About. For example, expect **Build 29** for 1.8.0 (29), **Build 26** for 1.8.0 (26) or **Build 25** for 1.8.0 (25). Stop if they differ. Did the path point to the copy you launched? Can you find the exercise with the Mac offline?
+Use **Copy Command**, review it and run it in Terminal. Match the release in the output to About. For example, expect **Build 30** for 1.8.0 (30), **Build 29** for 1.8.0 (29), **Build 26** for 1.8.0 (26) or **Build 25** for 1.8.0 (25). Stop if they differ. Did the path point to the copy you launched? Can you find the exercise with the Mac offline?
 
 For the next cases, open Terminal **in one prepared folder**. Follow the opening of `FluxMaestro.md`. Set `flux_cli` to the quoted executable path from **Copy Command**, omitting the trailing `maestro --json`. Define the helper from the guide in the same window. Check `"$flux_cli" --help` for the build. Use fresh output names. Skip the example-copy commands when the two files already exist.
 
@@ -60,7 +60,7 @@ If available, repeat with a copy of a familiar non-flashing piece that has a del
 
 ## Inspect a chord
 
-**MAE-06 · Build 29 · 5 minutes.** Follow [Prepare a folder](#prepare-a-folder) with either app. In the same Terminal window, check that `"$flux_cli" --help` shows Build 29. Use a new working folder or make sure the names below are unused. This creates one editable copy. The three inspections leave it alone.
+**MAE-06 · Build 29 or 30 · 5 minutes.** Follow [Prepare a folder](#prepare-a-folder) with either app. In the same Terminal window, check that `"$flux_cli" --help` matches the build in About. Use a new working folder or make sure the names below are unused. This creates one editable copy. The three inspections leave it alone.
 
 ```sh
 "$flux_cli" example piano-rain --output rain.flux
@@ -81,7 +81,7 @@ The first sound in Piano Rain comes later, when the drops land. To follow a whol
 
 ## Review one change
 
-**MAE-07 · Build 29 · 10 minutes.** Use `rain.flux` from MAE-06 and either app’s command. In Editor you will decide whether to accept a shorter fall. Only the bundled Piano Rain copy is used here.
+**MAE-07 · Build 29 or 30 · 10 minutes.** Use `rain.flux` from MAE-06 and either app’s command. In Editor you will decide whether to accept a shorter fall. Only the bundled Piano Rain copy is used here.
 
 1. Run `"$flux_cli" inspect rain.flux --graph`. Under `graph.nodes`, find **Note Rain** and check that its `id` matches the patch ID below. If it differs, check the example and build before continuing.
 2. Save this single request as a new plain-text file named `changes.json` in the same folder. Keep the straight quotation marks.

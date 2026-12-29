@@ -52,7 +52,7 @@ function project(dir, slug, output, revision) {
   return {
     slug, title, description, alt, revision, show,
     short: show ? section('Quick edit').split('\n\n')[0] : undefined,
-    requirements: `${show ? show.cues.length + ' cues · Flux Editor' : reference.duration_seconds + ' seconds'} · Stereo · Offline on Mac. ${warning} Tested with Flux ${reference.version} CLI (build ${reference.build}).`,
+    requirements: `${show ? show.cues.length + ' cues · Flux Editor' : reference.duration_seconds + ' seconds'} · Stereo · Offline on Mac. ${warning} ${show ? 'Short scene tested' : 'Tested'} with Flux ${reference.version} CLI (build ${reference.build}).`,
     demo: play.split('\n\n')[1] ?? description,
     experiment,
     play,

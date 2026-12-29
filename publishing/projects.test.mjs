@@ -161,6 +161,7 @@ test('offers the checked full show first and links each timed source at this rev
   assert.equal(readFileSync(join(target, slug + '.fluxshow'), 'utf8'), bytes)
   assert.match(page, /Full show · 0:11/)
   assert.match(page, /Try the short flight/)
+  assert.match(page, /Short scene tested with Flux 1\.8 beta 3 CLI \(build 25\)/)
   assert.ok(page.indexOf('download="paper-planes.fluxshow"') < page.indexOf('download="paper-planes.fluxpack"'))
   assert.match(page, /0:03 · Landing/)
   assert.match(page, /Look &lt;up&gt; &amp; down/)
