@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto'
-import { closeSync, lstatSync, openSync, readFileSync, readSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs'
+import { closeSync, lstatSync, mkdirSync, openSync, readFileSync, readSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 import { parse } from 'parse5'
 
@@ -46,6 +46,36 @@ function rewrite(html, page, links) {
   return html
 }
 
+// Keep the old filename as a directory so Pages serves the redirect as HTML.
+// Both the filename and release tag come from the validated manifest.
+function downloadPage(url) {
+  const name = basename(url)
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0;url=${url}">
+  <title>Download ${name} | Revivission Flux</title>
+  <style>
+    body { margin: 0; background: #101316; color: #eef4f4; font: 1rem/1.5 system-ui, sans-serif; }
+    main { max-width: 34rem; margin: 12vh auto; padding: 1.5rem; }
+    a { color: #65efd0; overflow-wrap: anywhere; text-underline-offset: .2em; }
+  </style>
+</head>
+<body data-pagefind-ignore="all">
+  <main>
+    <img src="/flux-community/mark.svg" width="44" height="36" alt="Flux">
+    <h1>Your download</h1>
+    <p>If the download doesn’t start automatically, use this link.</p>
+    <a href="${url}">Download ${name}</a>
+  </main>
+</body>
+</html>
+`
+}
+
 export function stageReleaseAssets(output, assets) {
   const links = new Map()
   const destinations = new Set()
@@ -82,6 +112,8 @@ export function stageReleaseAssets(output, assets) {
   for (const [file, html] of changes) writeFileSync(file, html)
   for (const { file, count, url } of links.values()) {
     unlinkSync(file)
+    mkdirSync(file)
+    writeFileSync(join(file, 'index.html'), downloadPage(url))
     console.log('Release download:', url, '·', count, 'links')
   }
 }

@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
-import { dirname, join } from 'node:path'
+import { basename, dirname, join } from 'node:path'
 import test from 'node:test'
 import { checkSize } from './check-size.mjs'
 import { stageReleaseAssets } from './release-assets.mjs'
@@ -45,7 +45,24 @@ test('rewrites repeated and absolute download links and keeps other files on Pag
   assert.ok(html.includes(`href="${release}library-2/marks-audition.flux"`))
   assert.ok(html.includes(`href="/flux-community/${other}"`))
   assert.equal(readFileSync(file(other), 'utf8'), 'local pack')
-  for (const { path } of assets) assert.equal(existsSync(file(path)), false)
+})
+
+test('old download paths serve a browser redirect and a direct fallback to the pinned asset', t => {
+  const { assets, file, write, add, stage } = fixture(t)
+  assets.push(add(scene, 'library-2'), add(scene + 'pack'), add('projects/show/show.fluxshow'))
+  write('index.html', assets.map(({ path }) => `<a href="/flux-community/${path}">Get</a>`).join(''))
+  stage()
+  for (const { path, tag } of assets) {
+    const name = basename(path)
+    const url = release + tag + '/' + name
+    assert.deepEqual(readdirSync(file(path)), ['index.html'])
+    const html = readFileSync(file(path + '/index.html'), 'utf8')
+    assert.ok(html.includes(`<meta http-equiv="refresh" content="0;url=${url}">`))
+    assert.ok(html.includes(`<a href="${url}">Download ${name}</a>`))
+    assert.ok(html.includes('<meta name="robots" content="noindex">'))
+    assert.ok(html.includes('data-pagefind-ignore'))
+    assert.doesNotMatch(html, /<script/i)
+  }
 })
 
 for (const [problem, change] of [
@@ -76,10 +93,10 @@ for (const [problem, change] of [
   })
 }
 
-test('the Pages budget counts the final HTML and the search index, excluding moved files', t => {
+test('the Pages budget counts the final HTML, bookmark pages and search index', t => {
   const { file, stage, write } = fixture(t)
   stage()
-  const size = readFileSync(file('index.html')).length
+  const size = readFileSync(file('index.html')).length + readFileSync(file(zip + '/index.html')).length
   assert.equal(checkSize(file('.'), size + 1), size)
   write('pagefind/index/part.pf_index', '1')
   assert.throws(() => checkSize(file('.'), size + 1), /size budget/)
@@ -92,7 +109,7 @@ test('preserves neighboring markup and rejects an incomplete migration before ch
   assets.push(add(scene))
   assert.throws(stage, /Missing download link/)
   assert.equal(readFileSync(file('gallery/index.html'), 'utf8'), source)
-  assert.ok(existsSync(file(zip)))
+  assert.equal(readFileSync(file(zip), 'utf8'), 'bytes of ' + zip)
   write('scene.html', `<a href="/flux-community/${scene}">Edit</a>`)
   stage()
   assert.equal(readFileSync(file('gallery/index.html'), 'utf8'),
