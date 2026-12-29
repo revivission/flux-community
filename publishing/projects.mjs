@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { stageShow } from './shows.mjs'
 import { renderProjects } from './project-pages.mjs'
 
 // A regression case opts a demo into the library. Keep the contributor's
@@ -46,10 +47,12 @@ function project(dir, slug, output, revision) {
     writeFileSync(join(target, name), bytes)
   }
 
+  const show = stageShow(dir, slug, target)
   const [warning, versions] = notice.split(' The scene plays offline on a Mac with Flux. All media are embedded.')
   return {
-    slug, title, description, alt, revision,
-    requirements: `${reference.duration_seconds} seconds · Stereo · Offline on Mac. ${warning} Tested with Flux ${reference.version} CLI (build ${reference.build}).`,
+    slug, title, description, alt, revision, show,
+    short: show ? section('Quick edit').split('\n\n')[0] : undefined,
+    requirements: `${show ? show.cues.length + ' cues · Flux Editor' : reference.duration_seconds + ' seconds'} · Stereo · Offline on Mac. ${warning} Tested with Flux ${reference.version} CLI (build ${reference.build}).`,
     demo: play.split('\n\n')[1] ?? description,
     experiment,
     play,
@@ -80,5 +83,13 @@ export function stageProjects(root, output, revision) {
   const links = projects.map(({ slug }) =>
     `<url><loc>https://revivission.github.io/flux-community/library/${slug}/</loc></url>`)
   writeFileSync(sitemap, xml.replace('</urlset>', links.join('') + '</urlset>'))
+  if (projects.some(p => p.show)) {
+    const bytes = readdirSync(output, { recursive: true }).reduce((sum, name) => {
+      const info = lstatSync(join(output, name))
+      return sum + (info.isFile() ? info.size : 0)
+    }, 0)
+    console.log(`Staged site before search indexing: ${bytes} bytes`)
+    if (bytes >= 1_000_000_000) throw new Error('Staged site exceeds the GitHub Pages size budget')
+  }
   console.log(`Project library: ${projects.length} generated`)
 }

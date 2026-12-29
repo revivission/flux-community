@@ -66,6 +66,65 @@ function notes(source) {
   return parseFragment(html).childNodes
 }
 
+function clock(seconds) {
+  return Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0')
+}
+
+// Reuse the template button so regenerated Astro styles and icons stay in sync.
+function addShowDownload(copy, p) {
+  const buttons = one(copy, 'div', 'class', 'downloads')
+  const pack = one(buttons, 'a', 'download', p.slug + '.fluxpack')
+  const link = one(parseFragment(serializeOuter(pack)), 'a')
+  const file = p.slug + '.fluxshow'
+  set(link, 'href', files(p) + file)
+  set(link, 'download', file)
+  const icon = one(link, 'svg')
+  const size = one(link, 'small')
+  text(size, (p.show.size / 1048576).toFixed(1) + ' MiB')
+  link.childNodes = [icon]
+  dom.insertText(link, ' Full show · ' + clock(p.show.seconds) + ' ')
+  dom.appendChild(link, size)
+  dom.insertBefore(buttons, link, pack)
+  // Keep the short experiment's two buttons together at every width.
+  const label = one(parseFragment(serializeOuter(one(copy, 'span'))), 'span')
+  text(label, p.short)
+  const group = one(parseFragment(serializeOuter(buttons)), 'div', 'class', 'downloads')
+  group.childNodes = []
+  const editable = one(buttons, 'a', 'download', p.slug + '.flux')
+  dom.detachNode(pack)
+  dom.detachNode(editable)
+  dom.appendChild(group, pack)
+  dom.appendChild(group, editable)
+  const jump = one(parseFragment('<a href="#running-order"></a>'), 'a')
+  jump.attrs.push({ name: 'class', value: attr(pack, 'class') })
+  text(jump, 'Explore the ' + p.show.cues.length + ' scenes ↓')
+  dom.insertBefore(copy, jump, buttons)
+  dom.appendChild(copy, label)
+  dom.appendChild(copy, group)
+}
+
+function showGuide(p) {
+  const nodes = parseFragment(`<h2 id="running-order">Running order</h2>
+    <p>Choose a scene to see its editable source on GitHub. Times are measured from the start of the show.</p>
+    <ol class="not-content" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.5rem 1.1rem;padding:0;list-style:none"></ol>`)
+  const list = one(nodes, 'ol')
+  for (const cue of p.show.cues) {
+    const item = one(parseFragment(`<li style="margin:0">
+      <a href=""><img width="480" height="270" loading="lazy" src="" alt="" style="display:block;width:100%;height:auto;border-radius:.65rem">
+      <strong style="display:block;margin:.5rem 0 .2rem"></strong></a>
+      <p style="line-height:1.5;margin:0"></p></li>`), 'li')
+    const image = one(item, 'img')
+    set(image, 'src', files(p) + 'cue-' + cue.key + '.jpg')
+    set(image, 'alt', cue.alt)
+    const link = one(item, 'a')
+    set(link, 'href', `${repo}/blob/${p.revision}/demos/${p.slug}/cues/${cue.key}.flux`)
+    text(one(item, 'strong'), `${clock(cue.start)} · ${cue.name}`)
+    text(one(item, 'p'), cue.caption)
+    dom.appendChild(list, item)
+  }
+  return nodes.childNodes
+}
+
 function detail(template, p) {
   const page = parse(template)
   const url = 'https://revivission.github.io' + path(p)
@@ -88,6 +147,7 @@ function detail(template, p) {
     set(link, 'download', p.slug + ext)
     set(link, 'href', files(p) + p.slug + ext)
   }
+  if (p.show) addShowDownload(copy, p)
   set(one(feature, 'a', 'class', 'source'), 'href', `${repo}/tree/${p.revision}/demos/${p.slug}`)
 
   const heading = id => one(body, 'h2', 'id', id).parentNode
@@ -97,6 +157,7 @@ function detail(template, p) {
   body.childNodes = [
     feature,
     heading('play-the-demo'), ...notes(p.play),
+    ...(p.show ? showGuide(p) : []),
     heading('experiment'), ...notes(p.change),
     credit, ...notes(p.credits), ...extras.childNodes,
     links,

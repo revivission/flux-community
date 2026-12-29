@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "seconds": 336,
+  "sha256": "f0b162991070fdd258ae70795051d94bed8a4aa59d31ca33e71f9ef7c9530318",
+  "cues": [
+    {
+      "key": "opening",
+      "id": "49218632-e994-5768-be6e-edb36d2dd75d",
+      "name": "Billboard Marketing",
+      "seconds": 6,
+      "sha256": "77e08ecf5b7dd41a88c167ead8d790ec16d479212d1a66b68d316c4d812366df",
+      "alt": "A blue line of light curves above the Billboard Marketing title.",
+      "caption": "The title gets six seconds of its own. Follow the line of light into the raindrop in the next shot."
+    },
+    {
+      "key": "rain",
+      "id": "5a645d2a-86c1-5b1c-a7af-a88a19fbdb7d",
+      "name": "Rain+",
+      "seconds": 20,
+      "sha256": "ca20d489c96230ce9f81ea07b7ce8f7cb45eeb833dc2b4fa8fd6c9d6b920208b",
+      "alt": "A neon city hangs upside down in a drop above a perfume bottle.",
+      "caption": "Look in the lower right at 0:24. Rain+ paid for 21 seconds and got 20. One amber lamp lights up."
+    },
+    {
+      "key": "shift",
+      "id": "2016d811-bd25-5689-a339-07ae04689215",
+      "name": "Shift Double",
+      "seconds": 20,
+      "sha256": "926e07f466f177efd806648fb73a0da6ce32a87670820f7e7dba5af30f6bc973",
+      "alt": "A smiling computer wearing a crown leads a row of office workers.",
+      "caption": "A punch clock takes over the beat. The office keeps the first lamp and lights a second one."
+    },
+    {
+      "key": "hush",
+      "id": "99a0c158-38ad-52bc-bc3a-8c45c89b06d4",
+      "name": "Hush",
+      "seconds": 10,
+      "sha256": "5f79d014055d67fb07046e7ba53c7f70363404c3e7147df7f26070d530c1783e",
+      "alt": "A pink mouth pokes through green headphones beside the words “Ad-supported silence.”",
+      "caption": "Remember the voice that interrupts the silence. In a few minutes it will have a much smaller speaker."
+    },
+    {
+      "key": "yester",
+      "id": "63c03f31-f2c2-599a-85b9-b476e09b8481",
+      "name": "Yestermart",
+      "seconds": 36,
+      "sha256": "a97bf8baf2d85a60491b016b59d5f6872f70afc77346dcea3e91cb2b6b97315a",
+      "alt": "Otto, a black dog, runs through orange surf.",
+      "caption": "The film rewinds. Listen to the collar tag as Otto runs backward. Which way does the sound go?"
+    },
+    {
+      "key": "typo",
+      "id": "341614af-1472-50b9-8621-5ded46759ecd",
+      "name": "Typo Deluxe",
+      "seconds": 26,
+      "sha256": "bbcf551f3563f93a1bc5e2851872db837ba415607e6c50ca9b08c999d999b39f",
+      "alt": "A loose pink R sits below a sign promising “Real human eror.”",
+      "caption": "Watch the missing R try to get back into the headline. The receipt still arrives on time."
+    },
+    {
+      "key": "hold",
+      "id": "ada74445-d458-535f-973e-12d2a1843a29",
+      "name": "HOLD! The Musical",
+      "seconds": 35,
+      "sha256": "d97f2879ac14093493f584a204de3ba18b71b4025ad7a34fcd5415c5d1355960",
+      "alt": "Numbered tickets dance under a chandelier on a theater stage.",
+      "caption": "The telephone queue gets a chorus line. Watch the sixth lamp light before the curtain falls."
+    },
+    {
+      "key": "roar",
+      "id": "793f9574-f83c-5ddc-b309-ba9cf3b04696",
+      "name": "Turn It Up",
+      "seconds": 18,
+      "sha256": "73e0265ead671f8b73ba98d28ad50dddbd1751dedb3b8b5d5fb87a2d5646628c",
+      "alt": "A tiger shouts beside the first QR code and a wall of speakers.",
+      "caption": "The first invitation to advertise takes 18 seconds. Try the QR code at 2:40. House ads leave the meter alone."
+    },
+    {
+      "key": "floor",
+      "id": "4edd0789-2c1a-55f5-a0fe-69d058a006bc",
+      "name": "FloorMate",
+      "seconds": 32,
+      "sha256": "a753f33e830acdae262abe8647de8d8797c7916247d42101e30329ae74f2001f",
+      "alt": "A robot vacuum dances with a wind-up dust bunny.",
+      "caption": "The vacuum picks up where the musical left off. Count the amber lamps at the end of the dance."
+    },
+    {
+      "key": "night",
+      "id": "1897dc00-f24e-5737-aae1-f3ee3960ffe2",
+      "name": "NightLease",
+      "seconds": 41,
+      "sha256": "65405637b4478d71eaf11488f48a2d1a6e1a7aeeedabd6ab0a6dcf4f4ad322ca",
+      "alt": "The Hush headphones play on the side of a sheep jumping through the clouds.",
+      "caption": "At 3:43, pause on the sheep. Twelve frames from Hush play on its wool. The voice comes back through a filter."
+    },
+    {
+      "key": "human",
+      "id": "e18bc6a8-9e56-5e4d-842f-f5aa234ff25e",
+      "name": "The Last Human",
+      "seconds": 33,
+      "sha256": "74ce8262f2206d835384aadfd846cb15a3de519e532b4d6beb0eee501fcb5f76",
+      "alt": "Twelve people stand under pulse traces, all wired to one power strip.",
+      "caption": "Follow the wires, then check the receipt. Only one of the ten lamps is still dark."
+    },
+    {
+      "key": "exchange",
+      "id": "231b0d31-2863-56ef-a227-49977a20bd4a",
+      "name": "The Second Exchange",
+      "seconds": 37,
+      "sha256": "2488a685fcbe2d74a0c945135dc98a9c8611f714f88e8f1f52dd449832a0a152",
+      "alt": "Earlier commercials form a tiled wall behind the auctioneer’s words “Going once.”",
+      "caption": "Earlier ads fill the auction wall. The auction itself contributes the tenth second. Who gets to spend it?"
+    },
+    {
+      "key": "shelter",
+      "id": "5a9bbdb5-b655-55d2-ab2e-55385f6ee720",
+      "name": "This billboard",
+      "seconds": 10,
+      "sha256": "b810735b794c0eb4448140575c39f17fa64145bac9754262f2c5594f15465835",
+      "alt": "Amber letters spell “I used to be a bus shelter” over wet pavement.",
+      "caption": "The sign spends all ten seconds on a memory. Listen to the rain on the roof. This time the thunder is free."
+    },
+    {
+      "key": "monitor",
+      "id": "2aab3ef9-ee25-53de-b3aa-25b8dadc440d",
+      "name": "We Sold You Rain",
+      "seconds": 12,
+      "sha256": "5340e36f51117340b14dbaf36704362a29d4b3ab850d3819676e1253ce62d5e9",
+      "alt": "A bright monitor inside a dark bus shelter displays the second QR code.",
+      "caption": "Scan the monitor at 5:26. The shelter rain carries into the pitch, then the picture leads back to the first drop."
+    }
+  ]
+}

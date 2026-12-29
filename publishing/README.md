@@ -16,9 +16,18 @@ For an offline stereo project with a scene and a Player pack, use [The Callback]
 
 - Match the scene and pack names to the folder. Keep the tested SHA-256 values in the regression case. Document the tested version, build, duration, control, expected change and what stays the same. Review and render both settings before merging.
 - Keep the guide's title, edition, short description, preview with alt text, playback warnings and tested versions in separate paragraphs. Keep the **First play**, **Change one thing**, **Make it yours** and **Credits and reuse** sections. The site uses the first remix prompt in the Experiments filter.
-- The workflow checks the hashes and copies only the JPEG and the two verified downloads. It builds filterable cards, pages and sitemap entries before indexing search. The workflow does not run Flux or execute code in demo folders.
+- The workflow checks the hashes and copies the JPEG and the two verified downloads, plus the optional show and its cue stills. It builds filterable cards, pages and sitemap entries before indexing search. The workflow does not run Flux or execute code in demo folders.
 
 The exported library and One More Touch page provide the HTML templates. Include both on a full documentation refresh. Check the staged site size as more projects are added.
+
+## Add an editable show to a project
+
+[Billboard Marketing](../demos/billboard-marketing/) includes a short scene and matching pack, plus an optional timed show. The build assembles one `.fluxshow` from the reviewed scenes. It never executes contributor code. Projects without a `show.json` keep their existing downloads and layout.
+
+1. Add a **Quick edit** level-two heading to the guide. Its first paragraph is the short label above the existing downloads. In **First play**, describe starting the full show, stopping advancement and editing a cue. Keep **Change one thing** focused on the short experiment.
+2. Follow the [manifest](../demos/billboard-marketing/show.json). Version 1 uses an ordered list of up to 128 cues. Give each cue a unique lowercase hyphenated key, a unique lowercase UUID, name, duration in whole seconds, SHA-256 of the exact scene bytes, caption and descriptive alt text. Include `cues/<key>.flux` and a small 16:9 `cues/<key>.jpg` frame from that scene. Include the total duration in seconds. Keep each scene self-contained with a Render patch and a matching surface duration.
+3. The assembler preserves each graph verbatim in a 1920 × 1080 show with timed holds, straight cuts and looping off. Use a provisional empty show hash on the first local build. The expected mismatch reports the computed SHA-256. Record it, rebuild, then inspect the actual download in Flux Editor before submitting. Confirm cue order, transitions and audio in **Run show**. The CLI renders fixed decks, so render the individual scenes for frame comparisons.
+4. The generated show must fit within 512 MiB. Check the staged size in the build log and allow room for the search index under the [Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Keep the assembled download out of Git. To restore an earlier show, rebuild the corresponding revision with its manifest and scenes together.
 
 ## Audio cue timing
 
