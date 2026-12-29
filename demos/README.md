@@ -90,12 +90,12 @@ Includes two brief, bright signals against a dark scene. Checked with the Flux 1
 
 ## [Billboard Marketing](billboard-marketing/README.md)
 
-[![An upside-down neon city hangs in a raindrop above a perfume bottle. The Rain+ ad reads “THUNDER SOLD SEPARATELY.”](billboard-marketing/preview.jpg)](billboard-marketing/README.md)
+[![The auctioneer calls “GOING ONCE.” against a wall of earlier ads for Rain+, Hush and Typo Deluxe.](billboard-marketing/preview.jpg)](billboard-marketing/README.md)
 
-Your free trial of rain has ended. Listen for what follows the lightning, then decide whether Rain+ charges extra for thunder or throws in the puddles.
+The billboard keeps one second from every sponsor. Count the amber lamps, catch an ad hiding on a sheep and see how the sign spends its ten seconds.
 
-**Animated commercial** · 20 seconds · Stereo · Offline
+**Editable show** · 14 cues · 5:36 · Stereo · Offline · Flux Editor for Mac
 
-Brief lightning flash and a sharp chime. Start at low volume. Checked with the Flux Editor CLI and Flux Player 1.8 beta 3 (build 29). Public beta 2 is unverified.
+Bright flashes and sudden sounds. Start at low volume. Two QR codes lead to https://revivission.ai/. Tested with Flux Editor 1.8 beta 3 (build 29). Public beta 2 is unverified.
 
-[Change the offer →](billboard-marketing/README.md)
+[Follow the whole show →](billboard-marketing/README.md) · [Try Rain+ in 20 seconds](billboard-marketing/README.md#quick-edit)
