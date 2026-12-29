@@ -39,3 +39,15 @@ Two towns send lights across a river. At midnight, the lights become a dove. Can
 Includes a bright countdown, moving lights and a sudden reveal. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
 
 [Try the midnight rehearsal →](a-light-in-every-window/README.md)
+
+## [Could You Hold This End?](could-you-hold-this-end/README.md)
+
+[![Scissors meet a strand of red yarn stretched from a coffee cup to a ball of wool under the words “A nanosecond.”](could-you-hold-this-end/preview.jpg)](could-you-hold-this-end/README.md)
+
+Two knitters are making baby mittens. One asks for a nanosecond of yarn. Where should the scissors go?
+
+**Animated explainer** · 31 seconds · Stereo · Offline
+
+Includes a brief flash of light and a sharp snip. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try a nanosecond of wool →](could-you-hold-this-end/README.md)

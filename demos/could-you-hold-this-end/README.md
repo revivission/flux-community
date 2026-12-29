@@ -1,0 +1,37 @@
+# Could You Hold This End?
+
+**A nanosecond of wool · 31 seconds · Stereo** · [All demos](../README.md)
+
+Two knitters are making baby mittens. One asks for a nanosecond of yarn. Where should the scissors go?
+
+![Scissors meet a strand of red yarn stretched from a coffee cup to a ball of wool under the words “A nanosecond.”](preview.jpg)
+
+Includes a brief flash of light and a sharp snip. The scene plays offline on a Mac with Flux. All media are embedded. We tested the Editor command-line renderer in Flux 1.8 beta 3 (build 25). Live Editor and Player behavior and [public beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) compatibility are still open for testing.
+
+[Player pack · 16.0 MiB](could-you-hold-this-end.fluxpack) · [Editable scene · 21.8 MiB](could-you-hold-this-end.flux)
+
+## First play
+
+Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor. Start at low volume, enable sound and press **⌘R** to start from zero. **⌘P** pauses or resumes playback.
+
+Listen to the question about the mittens, then watch the scissors. When the second cup arrives, look at the ruler between the cups.
+
+## Change one thing
+
+1. Play once with **Dialogue** at **1**.
+2. Set it to **0** and restart. Compare the two runs around **12.4 seconds**. The voices disappear. Listen for the snip just as the scissors close.
+3. The room sound, the scissors and the picture should remain. The ruler should still appear at the same time. Restore **1** and restart to check that the original returns.
+
+The speech and the sounds of the room enter separate mixers. Dialogue controls just the speech path. Flux draws the wool, cups, lettering and ruler on the same clock in both versions.
+
+## Make it yours
+
+Try directing the scene with just the snip and the lettering. How quietly can the voices return before the joke changes?
+
+[Share a remix](https://github.com/revivission/flux-community/discussions) · [Contribute your own demo](../CONTRIBUTING.md)
+
+## Repeat the check
+
+We rendered both settings from zero at 640 × 360 and 30 fps. The snip was audible without the voices. Every one of the 930 decoded frames matched. The [test case](regression.json) records both file hashes, the control, timing and expected result. When comparing builds, use the same files and report the app, build, setting and first difference you noticed. [Report a problem](https://github.com/revivission/flux-community/issues/new?template=bug.yml)
+
+**Credits and reuse** · Revivission Studio made this scene with AI assistance. The opening 31 seconds of the all-Flux edition of *Could You Hold This End?* The lesson draws on Grace Hopper’s demonstration with wire. Imogen and Savannah are synthetic Zonos stock voices. See **Help → Sample License** in Flux for remix and sharing terms.
