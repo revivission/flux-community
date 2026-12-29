@@ -51,3 +51,15 @@ Two knitters are making baby mittens. One asks for a nanosecond of yarn. Where s
 Includes a brief flash of light and a sharp snip. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
 
 [Try a nanosecond of wool →](could-you-hold-this-end/README.md)
+
+## [The Raven](the-raven/README.md)
+
+[![A dark figure faces the raven. Its eye glows red above the white bust of Pallas.](the-raven/preview.jpg)](the-raven/README.md)
+
+The man expects his visitor to leave in the morning. Listen to the raven’s reply. Does it sound like a threat or a promise?
+
+**Poetry and light** · 16 seconds · Stereo · Offline
+
+Includes a sudden low voice and a small flash of red light. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try the visitor’s answer →](the-raven/README.md)
