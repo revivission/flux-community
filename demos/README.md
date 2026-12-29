@@ -147,3 +147,15 @@ Turn a forest into a rainy stairwell while the reading continues. Set the pulse 
 Playback can start on opening. The light pulses at 6 Hz by default, with presets from 2 to 8 Hz. Start at low volume. Tested in beta 3 (build 29). Both packs and the opening renders passed offline checks in beta 5 (build 31). A full real-time listening test is still pending.
 
 [Play the audition or settle in for half an hour →](the-quiet-year/README.md)
+
+## [One More · The Turing Machine](turing-machine/README.md)
+
+[![A gold head reads the first digit of 0111 beside six rules on a green card.](turing-machine/preview.jpg)](turing-machine/README.md)
+
+Can you turn seven into eight one square at a time? Run the program, then change a single rule to send the head the wrong way.
+
+**Interactive lesson** · Two minutes, then an open lab · One pointer · Stereo · Offline
+
+Rendered with Flux Editor 1.8 beta 3 tools (build 29). Public beta 5 (build 31) is untested.
+
+[Follow the tape or change the program →](turing-machine/README.md)
