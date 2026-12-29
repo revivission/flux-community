@@ -2,19 +2,27 @@
 
 Flux is a visual editor for real-time graphics, sound and interactive performances on macOS. Connect patches, play your compositions and learn from finished examples.
 
-## Flux 1.8 beta 2 for Mac
+## Flux 1.8 beta 3 · Build 29 for Mac
 
-[Download Flux Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.2/Revivission-Flux-1.8.0-beta.2-arm64.zip) · [Download Flux Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.2/Flux-Player-1.8.0-beta.2-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.2/SHA256SUMS) · [Beta 2 release and installation notes](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2)
+[Download Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.3/Revivission-Flux-1.8.0-beta.3-arm64.zip) · [Download Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.3/Flux-Player-1.8.0-beta.3-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.3/SHA256SUMS) · [Release details](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.3)
 
-Apple silicon with macOS 14 or later and Metal. **Flux Editor** opens editable projects, connects patches and makes shows. **Flux Player** performs examples, shared packs and loops. Both start silently. Choose **File → Examples…**, find Mercury and draw a circle on Full Pad.
+Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and builds shows. **Flux Player** performs examples, packs and loops. Save previous copies of your apps and projects in a separate folder. Quit both apps. Verify the ZIPs against the matching checksums. Expand in Finder and check **About** for **1.8.0 (29)** in each app.
 
-Upgrading from [beta 1](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.1)? Quit the earlier copies and keep them in a separate folder. The Editor ZIP still begins with `Revivission-Flux-`. Look for **Flux Editor** in Finder after unzipping. Use Open With to choose the new copy.
+**Start with the [ten-minute Piano Rain check](testing/build-29.md#quick-check).** Watch a chord arrive, change one control and open an exported pack in Player. Record [results separately for each app](testing/report.md#build-29-observations).
+
+**Use Save As…** for a fresh copy. New saves and packs that depend on meter recovery require Build 29. Check [other compatibility requirements](https://revivission.github.io/flux-community/build-29/#before-you-exchange-files). To return to [beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2), reopen the original projects with the previous apps.
 
 [Create with a GenAI agent](https://revivission.github.io/flux-community/agent/) or open **Help → Create with an Agent** in either app. See **Help → Sample License** for remix and sharing rights and credits for AI-generated material.
 
 **[Flux releases](https://github.com/revivission/flux-community/releases)** · [Get started](https://revivission.github.io/flux-community/start/) · [Patch reference](https://revivission.github.io/flux-community/generated/reference/) · [Example gallery](https://revivission.github.io/flux-community/gallery/)
 
 [Read the case study — We built a Mac app to practice shipping one](case-study/README.md)
+
+## In the studio
+
+- [Follow a note through Build 29](https://revivission.github.io/flux-community/build-29/) and [try an edit you can undo](testing/maestro.md#review-one-change).
+- [Play a demo or try an experiment](https://revivission.github.io/flux-community/library/). Start with a [Piano Rain timing experiment](https://revivission.github.io/flux-community/experiments/) or change the fine print in [Billboard Marketing](demos/billboard-marketing/).
+- [Download a skill](https://revivission.github.io/flux-community/skills/) to animate a picture, make objects speak or let the viewer take a turn.
 
 ## Community
 

@@ -316,7 +316,7 @@
     {
       "direction" : "input",
       "id" : "7799D9E2-8E50-488B-BB98-CECF9E446967",
-      "label" : "Home",
+      "label" : "Elasticity",
       "signal" : "number",
       "socket" : {
         "id" : "AA78C7CF-88CD-408F-820D-53BAB32F71AC",
@@ -527,7 +527,7 @@
       {
         "id" : "BA3A3882-0BC2-4343-9B5B-B5DD5F86A4B5",
         "kind" : "Knob",
-        "name" : "Home",
+        "name" : "Elasticity",
         "port" : "7799D9E2-8E50-488B-BB98-CECF9E446967"
       },
       {

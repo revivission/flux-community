@@ -334,7 +334,7 @@
     {
       "direction" : "input",
       "id" : "C6568F85-F161-44D0-B56C-0CC3E9BC56E1",
-      "label" : "Home",
+      "label" : "Elasticity",
       "signal" : "number",
       "socket" : {
         "id" : "8AFEAB45-CDE2-4AE0-9B7C-94FE87C116B9",
@@ -506,7 +506,7 @@
     },
     "duration" : 16,
     "installation" : false,
-    "instructions" : "Drag through the rotating knot to repel its particles. Try Burst, then raise Home to draw the cloud back to the sculpture.",
+    "instructions" : "Drag through the rotating knot to repel its particles. Try Burst, then raise Elasticity to draw the cloud back to the sculpture.",
     "loop" : true,
     "saveState" : false,
     "title" : "Metamorph",
@@ -556,7 +556,7 @@
       {
         "id" : "F82449D4-C7EF-4071-A170-B986D781FAB8",
         "kind" : "Slider",
-        "name" : "Home",
+        "name" : "Elasticity",
         "port" : "C6568F85-F161-44D0-B56C-0CC3E9BC56E1"
       },
       {

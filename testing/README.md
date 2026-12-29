@@ -1,8 +1,10 @@
 # Help test Flux on a Mac
 
-Want to try one thing? Run the **ten-minute check** below. If this is your first time with Flux, ask someone to run the [first-use session](first-use.md) with you before reading the instructions here.
+**Using Flux 1.8.0 (29)?** Start with the [Build 29 quick check](build-29.md#quick-check). Watch the first notes in Piano Rain, try Stop Everything and record what happened in each app. No concert files, MIDI device or agent needed. [Read the Build 29 guide](https://revivission.github.io/flux-community/build-29/).
 
-**Interested in creative editing?** Try [one reversible change](countdown.md) on the public beta. The same guide includes separate candidate checks for lighting and sound, proposed changes, title effects and Player handoff. [Read the findings and direction](https://revivission.github.io/flux-community/countdown/).
+For any other version, run the [ten-minute check](#ten-minute-check) below. If this is your first time with Flux, ask someone to run the [first-use session](first-use.md) with you before reading the instructions here.
+
+**Interested in creative editing?** Try [one reversible change](countdown.md) in your own composition. The same guide includes checks for lighting and sound, proposed changes, title effects and Player handoff. [Read the findings and direction](https://revivission.github.io/flux-community/countdown/).
 
 **Already testing 1.8.0 (26)?** Start with the [build 26 field test](build-26.md). Allow about 15 minutes for the basics and Stop Everything in both apps. If you have **1.8.0 (25)**, use the [build 25 plan](build-25.md). The ZIP names can match. Keep each kit in its own folder and check **About** in each app. Keep private builds and results within your test group.
 
@@ -17,6 +19,14 @@ A test result belongs to a particular app, build and setup. Keep a [copy of the 
 | 15–25 min | [Pictures and moving a project](media.md) | Did the right picture change? Was permission clear? Could you recover without the originals? |
 | 10–20 min | [Hands, displays and access](controls.md) | Did the controls follow your fingers? Could you recover focus and read the result? |
 | 15 min or longer | [Rehearsal](rehearsal.md) | Did sound, cues and controls feel synchronized on real equipment? |
+
+### Additional sessions for build 29
+
+- [Trace a filtered note](build-29.md#trace-the-notes) · 3 minutes in Editor. See why a note can arrive without passing through.
+- [Change a landing and hand it off](build-29.md#save-and-reopen) · 5 minutes from Editor to Player.
+- [Check a MIDI replacement](build-29.md#midi-imports) · 5 minutes with an optional test score. Include a recovery warning only if you see one.
+- [Inspect a chord](maestro.md#inspect-a-chord) or [review a proposed change](maestro.md#review-one-change) · 5–15 minutes with the local command. Try both without an agent.
+- [Record results for Build 29](report.md#build-29-observations) · Keep private test details within your group.
 
 ### Additional sessions for build 26
 

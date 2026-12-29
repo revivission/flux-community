@@ -2342,7 +2342,7 @@
           {
             "direction" : "input",
             "id" : "108EDD28-56E1-4559-8CE2-EB56A19A178A",
-            "label" : "Return",
+            "label" : "Elasticity",
             "signal" : "number",
             "socket" : {
               "id" : "4FF8D60D-2ECD-496D-8D21-50C87A756BEB",
