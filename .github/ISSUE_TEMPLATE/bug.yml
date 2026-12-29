@@ -9,14 +9,15 @@
     {
       "type": "markdown",
       "attributes": {
-        "value": "Please remove sensitive details and private media. This report will be public."
+        "value": "This issue will be public. Keep private test results in your test group. Leave out credentials, personal paths, private media and project files. A short example with a bundled piece is ideal."
       }
     },
     {
       "type": "textarea",
       "id": "field0",
       "attributes": {
-        "label": "Flux version, macOS version and Mac model"
+        "label": "App, About version and build, Mac model and macOS",
+        "description": "Record Editor and Player separately. Include the display or audio output if it matters."
       },
       "validations": {
         "required": true
@@ -26,7 +27,8 @@
       "type": "textarea",
       "id": "field1",
       "attributes": {
-        "label": "Steps to reproduce"
+        "label": "Steps to reproduce",
+        "description": "If you used a test plan, include the case ID. Name the example, starting settings and first step that went wrong."
       },
       "validations": {
         "required": true
@@ -46,7 +48,8 @@
       "type": "textarea",
       "id": "field3",
       "attributes": {
-        "label": "Actual behavior"
+        "label": "Actual behavior",
+        "description": "How often did it happen? What helped you recover? For timing or MIDI, include the time, warning and meter readings if available."
       },
       "validations": {
         "required": true

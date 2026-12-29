@@ -1,6 +1,8 @@
 # Can someone else continue the piece?
 
-[Build 26 sessions](build-26.md) · [Build 25 sessions](build-25.md) · [Setup and stop conditions](README.md#before-you-start) · [Report](report.md)
+[Build 29 sessions](build-29.md) · [Build 26 sessions](build-26.md) · [Build 25 sessions](build-25.md) · [Setup and stop conditions](README.md#before-you-start) · [Report](report.md)
+
+**Using Build 29?** If you are observing a first attempt, start there. For a guided test, [prepare a folder](#prepare-a-folder), [inspect the opening chord](#inspect-a-chord) and [try one proposed edit](#review-one-change). These exercises use the tools already in both apps. No Skill, external agent or additional download is needed.
 
 ## First attempt
 
@@ -16,7 +18,7 @@ Try Editor and Player separately. A second try by the same person measures learn
 
 **MAE-02 · Editor and Player.** In each app open **Help → Create with an Agent → Prepare Maestro Folder…**. Choose an empty test location. Use a separate folder for each role. Can you locate both in Finder and explain which files came from Flux? Expect two editable examples, a guide, a handoff and a sample license in each. No open personal document should be included. Stop if you see personal material.
 
-Use **Copy Command**, review it and run it in Terminal. Match the release in the output to About. Expect **Build 26** for 1.8.0 (26) or **Build 25** for 1.8.0 (25). Stop if they differ. Did the path point to the copy you launched? Can you find the exercise with the Mac offline?
+Use **Copy Command**, review it and run it in Terminal. Match the release in the output to About. For example, expect **Build 29** for 1.8.0 (29), **Build 26** for 1.8.0 (26) or **Build 25** for 1.8.0 (25). Stop if they differ. Did the path point to the copy you launched? Can you find the exercise with the Mac offline?
 
 For the next cases, open Terminal **in one prepared folder**. Follow the opening of `FluxMaestro.md`. Set `flux_cli` to the quoted executable path from **Copy Command**, omitting the trailing `maestro --json`. Define the helper from the guide in the same window. Check `"$flux_cli" --help` for the build. Use fresh output names. Skip the example-copy commands when the two files already exist.
 
@@ -38,7 +40,7 @@ In Editor choose **File → Open…** for the revised `.flux`. Confirm the alter
 
 ## MAE-05 · Compare an excerpt by ear and eye
 
-**Build 26 · Either installed app · 10–15 minutes.** Work offline in a [fresh prepared folder](#prepare-a-folder). No agent is needed. Confirm the tool matches About and lists `--review` in its help. Read **Compare a stereo excerpt** in the bundled guide. The road scene can be silent. For a visible event with sound, try Piano Rain below.
+**Build 26 or 29 · Either installed app · 10–15 minutes.** Work offline in a [fresh prepared folder](#prepare-a-folder). No agent is needed. Confirm the tool matches About and lists `--review` in its help. Read **Compare a stereo excerpt** in the bundled guide. The road scene can be silent. For a visible event with sound, try Piano Rain below.
 
 Check that none of the five filenames already exist. Terminal’s `>` can overwrite a report. Use a new empty subfolder if needed, keeping the same Terminal window and absolute `flux_cli` path. These commands create a local example copy, two movies and two reports.
 
@@ -52,6 +54,50 @@ Check that none of the five filenames already exist. Terminal’s `>` can overwr
 2. Review omits the usual 10 ms end fades. A hard cut can click. Record an edge click separately from a changed entrance inside the excerpt. Keep the same master for both renders. If deliberately comparing `--master` settings later, lower the listening level first and use new names.
 3. Now check the reports. Can you tell how the cut relates to the full take? The excerpt’s 180 entries in `stereo.frameHashes` correspond to absolute frames 240–419. Leave the entry-by-entry comparison to automation. Even matching entries cannot tell us if the encoded movies look and sound alike in your player.
 
-If available, repeat with a copy of a familiar non-flashing piece that has a delayed response or a trail. Record the first difference by time and the intended effect in your own words. Keep all media and reports private. [Return to build 26](build-26.md).
+If available, repeat with a copy of a familiar non-flashing piece that has a delayed response or a trail. Record the first difference by time and the intended effect in your own words. Keep all media and reports private. [Build 26 sessions](build-26.md) · [Build 29 sessions](build-29.md).
 
 **What automation can check** · Folder contents, card identity, changed values, output frames and preserved inputs. A person decides whether the agent waited, the visual change met the brief and the next person could take over confidently.
+
+## Inspect a chord
+
+**MAE-06 · Build 29 · 5 minutes.** Follow [Prepare a folder](#prepare-a-folder) with either app. In the same Terminal window, check that `"$flux_cli" --help` shows Build 29. Use a new working folder or make sure the names below are unused. This creates one editable copy. The three inspections leave it alone.
+
+```sh
+"$flux_cli" example piano-rain --output rain.flux
+"$flux_cli" inspect rain.flux --time 0 --fps 30
+"$flux_cli" inspect rain.flux --time 0.1 --fps 30
+"$flux_cli" inspect rain.flux --time 0 --fps 30 --set "Channel=16"
+```
+
+Find the **MIDI File** entry under `midiActivity`. A chord can contain several new notes at the same instant. Compare `output.onsets` with `output.held`.
+
+| Sample | New notes | Held | What that means |
+| --- | ---: | ---: | --- |
+| 0 seconds | 5 | 5 | Five notes arrive together. |
+| 0.1 seconds | 0 | 5 | They are still held. The flash in Play may still be visible. |
+| 0 seconds with Channel 16 | 0 | 0 | The input has five notes but the channel passes none. Look for `filtered`. |
+
+The first sound in Piano Rain comes later, when the drops land. To follow a whole passage use [stereo review](#mae-05--compare-an-excerpt-by-ear-and-eye) and read `stereo.midiActivity`. Keep reports local. Did the readings help explain what happened in [MIDI-02](build-29.md#trace-the-notes)?
+
+## Review one change
+
+**MAE-07 · Build 29 · 10 minutes.** Use `rain.flux` from MAE-06 and either app’s command. In Editor you will decide whether to accept a shorter fall. Only the bundled Piano Rain copy is used here.
+
+1. Run `"$flux_cli" inspect rain.flux --graph`. Under `graph.nodes`, find **Note Rain** and check that its `id` matches the patch ID below. If it differs, check the example and build before continuing.
+2. Save this single request as a new plain-text file named `changes.json` in the same folder. Keep the straight quotation marks.
+
+```json
+{"operations":[{"op":"setNumber","patch":"8DF93B72-15B8-4C55-8257-2F6238D4EB4B","input":"Fall","value":1.5}]}
+```
+
+3. Run the following with a new output name. Read the summary. Expect only **Fall** to change from 3.15 to 1.5.
+
+```sh
+"$flux_cli" propose rain.flux --changes changes.json --output earlier.json
+```
+
+4. Open `rain.flux` in Editor. In Edit mode change **Trail** under **Controls → Inputs** and note your value. Choose **Edit → Review Proposed Changes…** and open **earlier.json**. The request in `changes.json` alone cannot be reviewed.
+5. Choose **Compare** at 2 seconds. The two stills use your current Trail. In the proposed view, the opening drops should already have landed. **Reject** and check that your Trail remains. Reopen the proposal, choose **Accept Changes**, restart and watch the landing. Listen separately at low volume if desired. One **Undo** should restore Fall while keeping your Trail.
+6. Optional conflict check. After Undo, change **Fall** yourself to another value and review the same proposal. Expect a conflict. Your edit should survive. Close the disposable copy without replacing the original.
+
+[Record your observations](report.md#build-29-observations). If an agent helped, could you see what it changed, keep an unrelated edit and continue independently?

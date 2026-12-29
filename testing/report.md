@@ -23,6 +23,20 @@
 
 For first use, include elapsed time, first hesitation and any hint for every case, even a pass. Distinguish independent success from completion after help.
 
+## Build 29 observations
+
+For the [Build 29 check](build-29.md), record the first impression before comparing values. Separate a missed timing window (**Skipped**) from a test stopped by an earlier failure (**Blocked**). An observation in one app does not cover the other.
+
+| Cases | Include in your notes |
+| --- | --- |
+| BAS-01, STOP-01 | Which app opened, About build, any prompts, what was playing, what went black or silent and what came back on Resume. Note whether audio and external outputs were enabled. |
+| MIDI-01, MIDI-02 | Piece, playback time, channel, File or In reading, Out reading, what you saw or heard on landing, whether the flash cleared on pause and how it looked at normal zoom. |
+| HAND-01 | Fall value before and after, what Undo restored, which file each app reopened and which changes lasted. |
+| MIDI-03, MIDI-04 | Cancel, failed replacement, document switch or recovery. Did the original score and wiring survive? Record warning location, affected notes or markers, the required build and what you tried next. Leave score data out. |
+| MAE-06, MAE-07 | Which app supplied the command, sample time, attacks versus held notes, choice to reject or accept, which separate edits survived and what a single Undo did. If an agent helped, note which steps you approved. |
+
+**A short reply is useful.** “MIDI-02 · Editor 1.8.0 (29) · Issue · 2/2. Channel 16 showed Filtered, but at my usual zoom I could only read the label in the Inspector. Switching to All brought the drops back.” This is a fictional observation. Add your Mac and macOS version and any setup details that affected the result.
+
 ## Build 26 observations
 
 Use the rows above for your [build 26 session](build-26.md). Write down the first impression before consulting a meter, file list or comparison report. Give each app, device change and retry its own row. A normal stop does not establish recovery during a renderer error.

@@ -456,7 +456,7 @@
     {
       "direction" : "input",
       "id" : "693ED3D6-A529-461B-A1A9-F7C3612F69AB",
-      "label" : "Return",
+      "label" : "Elasticity",
       "signal" : "number",
       "socket" : {
         "id" : "6D084E88-A5A5-4777-83F4-18250B471DAF",
