@@ -27,3 +27,15 @@ A sweater, a fan, a desk lamp and a rotary phone audition for the same part. Can
 The desk lamp brightens in short bursts. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
 
 [Try the audition →](the-callback/README.md)
+
+## [A Light in Every Window](a-light-in-every-window/README.md)
+
+[![Thousands of points form a white dove with a gold wing on the left and a blue wing on the right above a river.](a-light-in-every-window/preview.jpg)](a-light-in-every-window/README.md)
+
+Two towns send lights across a river. At midnight, the lights become a dove. Can you make just one wing beat?
+
+**Virtual drone show** · 40 seconds · Stereo · Offline
+
+Includes a bright countdown, moving lights and a sudden reveal. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try the midnight rehearsal →](a-light-in-every-window/README.md)
