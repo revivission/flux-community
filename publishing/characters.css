@@ -1,0 +1,55 @@
+.cast { --mint:var(--sl-color-accent-high,#74f2d1); --muted:#a8b4c3; --edge:#303941; --paper:#151a20; color:var(--sl-color-text); font-size:1rem; line-height:1.52; }
+.cast [hidden] { display:none!important }
+.cast :is(p,h2,button,input,ul) { margin:0; font-family:inherit }
+.cast :is(input,button) { color:inherit; font:inherit }
+.cast button { cursor:pointer; background:none; border:0; padding:0 }
+.cast a { color:var(--mint); text-underline-offset:.2em }
+.cast :is(button,a,input,summary):focus-visible { outline:3px solid #f6c976; outline-offset:3px }
+.cast .cast-lead { font-size:1.08rem; max-width:68ch }
+.cast details { margin:.75rem 0 1.5rem; max-width:80ch; font-size:.95rem }
+.cast summary { cursor:pointer; color:var(--mint); font-weight:600 }
+.cast details p { margin:.75rem 0 }
+.cast .finder { margin-block:1.5rem 1.35rem }
+.cast .query, .cast .query label, .cast .companies, .cast .moves, .cast .moves button, .cast .primary, .cast .rehearse, .cast .voice { display:flex; align-items:center; gap:.5rem }
+.cast .query { justify-content:space-between; flex-wrap:wrap; gap:.6rem 1rem }
+.cast .query label { border:1px solid #414952; border-radius:.55rem; min-width:min(100%,17rem); flex:1 1 17rem; max-width:31rem; background:#111519; padding:.52rem .8rem; }
+.cast input { color:#fff; background:none; border:0; min-width:0; width:100%; padding:0 .2rem }
+.cast input::placeholder { color:#a7b2bd }
+.cast [role=status], .cast .credits { color:var(--muted); font-size:.9rem }
+.cast .companies, .cast .moves { flex-wrap:wrap }
+.cast .companies { margin-top:.85rem; font-size:.88rem }
+.cast .companies button, .cast .moves button { border:1px solid #414d57; line-height:1.35; border-radius:2rem; padding:.48rem .82rem; font-weight:550 }
+.cast .companies button:hover, .cast .moves button:hover { border-color:var(--mint); color:var(--mint) }
+.cast .companies [aria-pressed=true] { color:var(--mint); background:#11352f; border-color:#387e70 }
+.cast .empty { padding:2rem 0 }
+.cast .empty button { color:var(--mint); text-decoration:underline }
+.cast .players { display:grid; gap:1.15rem; grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr)); align-items:stretch }
+.cast article { display:flex; flex-direction:column; min-width:0; border-radius:1rem; background:var(--paper); border:1px solid var(--edge); overflow:hidden; scroll-margin-top:6rem }
+.cast article:target { border-color:var(--mint) }
+.cast .portrait { position:relative; aspect-ratio:16/9; background:#091723; overflow:hidden }
+.cast .portrait :is(img,canvas) { width:100%; height:100%; display:block; object-fit:cover }
+.cast .reset { position:absolute; top:.65rem; right:.7rem; padding:.25rem .62rem; border-radius:2rem; font-size:.8rem; background:#10161edb; color:#fff; border:1px solid #ffffff50 }
+.cast .part { padding:1.05rem 1.15rem .9rem; flex:1; display:flex; flex-direction:column }
+.cast .production { font-size:.78rem; color:var(--muted); font-weight:550; letter-spacing:.02em }
+.cast h2 { font-size:1.38rem; line-height:1.22; margin:.15rem 0 .78rem; letter-spacing:-.02em }
+.cast h2 a { color:#f6fafc; text-decoration:none }
+.cast h2 a:hover { text-decoration:underline }
+.cast .moves { gap:.4rem; font-size:.86rem }
+.cast .moves button { background:#202730; color:#ebf1f7; padding:.43rem .68rem; border-radius:.5rem; gap:.38rem }
+.cast .moves svg { color:#7de6ce; width:.59rem }
+.cast .moves [aria-pressed=true] { color:var(--mint); background:#123b35; border-color:var(--mint) }
+.cast .cue { margin:.8rem 0 .9rem; font-size:.94rem; min-height:2.85em }
+.cast .all-moves { padding-left:1.2rem; margin-bottom:1rem }
+.cast .voice { color:#afbac8; font-size:.86rem; gap:.32rem; margin-top:auto; }
+.cast .voice svg,.cast .voice strong { color:#f4ca86 }
+.cast .get { border-top:1px solid var(--edge); padding:.9rem 1.15rem 1.05rem; }
+.cast .primary { justify-content:center; padding:.65rem; font-size:.94rem; color:#062e27; background:var(--mint); font-weight:670; text-decoration:none; border-radius:.55rem }
+.cast .primary:hover { background:#9bf9dd }
+.cast .rehearse { margin-top:.85rem; justify-content:space-evenly; font-size:.88rem; gap:.4rem }
+.cast .rehearse a { text-decoration:none; color:#d7e1ea }
+.cast .rehearse a:hover { text-decoration:underline; color:var(--mint) }
+.cast .rehearse::before { content:''; height:1rem; width:1px; background:#45535f; order:1 }
+.cast .rehearse a:last-child { order:2 }
+.cast .credits { padding-top:2rem; line-height:2 }
+@media(min-width:75rem) { .cast .players { grid-template-columns:repeat(3,minmax(0,1fr)) } }
+@media(max-width:33rem) { .cast .query label { font-size:.93rem } .cast .moves button { min-height:2.5rem } }

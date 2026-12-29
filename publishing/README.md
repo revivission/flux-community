@@ -20,6 +20,17 @@ For an offline stereo project with a scene and a Player pack, use [The Callback]
 
 The exported library and One More Touch page provide the HTML templates. Include both on a full documentation refresh. Check the staged site size as more projects are added.
 
+## Character library
+
+The [Character library](https://revivission.github.io/flux-community/characters/) is built from [the original cast](../demos/character-stages/). Each role has one manual Stage, one rehearsal and one matching Player pack. The publishing step adds an optional **Voice** input to a copy of the Stage. The originals and their existing links stay intact. No voice recordings ship in the character files. The **Through** output passes audio on to the scene’s mixer.
+
+1. Put the actor in `cast/<slug>/` with `<slug>.flux`, `<slug>-practice.flux`, `<slug>-practice.fluxpack` and `preview.jpg`. Use a transparent **Art** output and named Number controls with a range of 0 to 1. Keep timing, audio playback and the background in the host.
+2. Include the new actor in [the index](../demos/character-stages/poses/index.json). Use the same name, source production, group, cue and ordered controls as the illustrated catalog. Choose a single gesture for speech and set its follower gain. A connected voice can raise that gesture above the manual setting. The other controls still work independently.
+3. Supply `poses/<slug>.webp`. Render the rehearsal at 384 × 216 with Perform and all other controls at zero. Each row shows one gesture, in control order. Each row has nine frames from 0 through 1, one eighth apart. Keep one row per gesture. Record SHA-256 for the sheet and all four files. The browser loads the sheet on demand. No scripts from a demo folder run during publishing.
+4. Follow [the local build instructions](#check-a-build-locally). Try every button, reset the portrait and check the card’s direct link. Open both rehearsal files. Load the generated patch in a Stage, check its disconnected poses, then connect one dry voice to **Voice** and route **Through** to Audio Output once. Check that silence returns it to rest and that other actors keep still. See [speech tuning](../skills/flux-waveform-lip-sync/SKILL.md).
+
+The build reuses the Project library layout. Include the documentation home page, library, Explore sidebar and sitemap in a fresh export. The build adds navigation to the generated site before the projects and search index are created.
+
 ## Add an editable show to a project
 
 [Billboard Marketing](../demos/billboard-marketing/) includes a short scene and matching pack, plus an optional timed show. The build assembles one `.fluxshow` from the reviewed scenes. It never executes contributor code. Projects without a `show.json` keep their existing downloads and layout.
