@@ -28,6 +28,18 @@ The desk lamp brightens in short bursts. Tested in Flux Editor and Player 1.8 be
 
 [Try the audition →](the-callback/README.md)
 
+## [Mark’s audition](marks-audition/README.md)
+
+[![A sweater stretches one sleeve across a stage toward a red phone. A yellow tape X lifts a corner.](marks-audition/preview.jpg)](marks-audition/README.md)
+
+The director wants two words. Mark has no mouth. Watch Lucky’s band back his audition, then make a character patch and give it a part in your own scene.
+
+**Character patches** · 36 seconds · Stereo · Offline on Mac
+
+A telephone rings. Start at low volume. Tested with Flux Editor CLI and Player 1.8 beta 3 (build 29). Other builds are unverified.
+
+[Play the film and make a character →](marks-audition/README.md) · [Browse all 38 character patches](character-stages/README.md)
+
 ## [A Light in Every Window](a-light-in-every-window/README.md)
 
 [![Thousands of points form a white dove with a gold wing on the left and a blue wing on the right above a river.](a-light-in-every-window/preview.jpg)](a-light-in-every-window/README.md)
@@ -99,3 +111,15 @@ The billboard keeps one second from every sponsor. Count the amber lamps, catch 
 Bright flashes and sudden sounds. Start at low volume. Two QR codes lead to https://revivission.ai/. Use Flux Editor 1.8 beta 4 (build 30) for automatic show playback. The short Rain+ pack also plays in Player build 29. Public beta 2 is unverified.
 
 [Follow the whole show →](billboard-marketing/README.md) · [Try Rain+ in 20 seconds](billboard-marketing/README.md#quick-edit)
+
+## [Mark hits his mark · 38 reusable characters](character-stages/README.md)
+
+[![A yellow tape X peels one corner off the boards toward a red sneaker.](character-stages/preview.jpg)](character-stages/README.md)
+
+A sneaker misses its mark. The mark does something about it. Give two copies of Mark different cues, borrow an actor from the cast or [build a character from base patches](character-stages/guide.md).
+
+**Silent film and character templates** · 10 seconds · Offline · No devices needed
+
+The stage light rises quickly. Tested with Flux Editor and Player 1.8 beta 3 (build 29). Individual rehearsals were verified with the Editor CLI.
+
+[Meet the cast →](character-stages/README.md)
