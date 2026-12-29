@@ -84,6 +84,7 @@ test('adds a searchable project with filters, instructions and exact downloads',
   const path = `/flux-community/library/${slug}/`
   assert.ok(card.includes(`href="${path}"`))
   const page = read(`library/${slug}/index.html`)
+  assert.doesNotMatch(page, /\.fluxshow|id="running-order"/)
   assert.match(page, /<main[^>]*data-pagefind-body/)
   assert.match(page, /<h1[^>]*>Paper Planes<\/h1>/)
   assert.match(page, /&lt;script&gt;test\(\)&lt;\/script&gt;/)
@@ -120,5 +121,78 @@ for (const [problem, change, error] of [
     const { dir, stage } = fixture(t)
     change(dir)
     assert.throws(stage, error)
+  })
+}
+
+function addShow(dir) {
+  const folder = join(dir, 'cues')
+  mkdirSync(folder)
+  const hash = bytes => createHash('sha256').update(bytes).digest('hex')
+  const cues = [3, 8].map((seconds, i) => {
+    const key = ['takeoff', 'landing'][i]
+    const graph = { surface: { duration: seconds }, patches: [{ kind: 'Render' }] }
+    const bytes = JSON.stringify(graph) + '\n'
+    writeFileSync(join(folder, key + '.flux'), bytes)
+    cpSync(preview, join(folder, key + '.jpg'))
+    return { key, id: '00000000-0000-4000-b000-00000000000' + i, seconds,
+      name: i ? 'Landing' : 'Takeoff', caption: 'Look <up> & down.', alt: 'A wing "above" the trees.',
+      sha256: hash(bytes) }
+  })
+  const body = cues.map(({ id, name, seconds: hold, key }) => {
+    const data = readFileSync(join(folder, key + '.flux'), 'utf8')
+    return `{"id":"${id}","name":"${name}","follow":"Seconds","hold":${hold},"fade":{"duration":0,"style":"Dissolve","unit":"Beats"},"graph":${data}}`
+  })
+  const bytes = '{"version":3,"bpm":120,"grid":"Now","cascade":false,"loop":false,' +
+    '"size":{"width":1920,"height":1080},"cues":[' + body.join(',') + ']}\n'
+  const manifest = { version: 1, seconds: 11, cues, sha256: hash(bytes) }
+  const guide = join(dir, 'README.md')
+  writeFileSync(guide, readFileSync(guide, 'utf8').replace('## Change one thing',
+    '## Quick edit\n\nTry the short flight\n\n## Change one thing'))
+  return { manifest, bytes }
+}
+
+test('offers the checked full show first and links each timed source at this revision', t => {
+  const { dir, output, stage } = fixture(t)
+  const { manifest, bytes } = addShow(dir)
+  writeFileSync(join(dir, 'show.json'), JSON.stringify(manifest))
+  stage()
+  const page = readFileSync(join(output, 'library', slug, 'index.html'), 'utf8')
+  const target = join(output, 'projects', slug)
+  assert.equal(readFileSync(join(target, slug + '.fluxshow'), 'utf8'), bytes)
+  assert.match(page, /Full show · 0:11/)
+  assert.match(page, /Try the short flight/)
+  assert.match(page, /Short scene tested with Flux 1\.8 beta 3 CLI \(build 25\)/)
+  assert.ok(page.indexOf('download="paper-planes.fluxshow"') < page.indexOf('download="paper-planes.fluxpack"'))
+  assert.match(page, /0:03 · Landing/)
+  assert.match(page, /Look &lt;up&gt; &amp; down/)
+  assert.match(page, /A wing &quot;above&quot; the trees/)
+  for (const { key } of manifest.cues) {
+    assert.ok(page.includes(`/blob/${revision}/demos/${slug}/cues/${key}.flux`))
+    assert.deepEqual(readFileSync(join(target, 'cue-' + key + '.jpg')), readFileSync(preview))
+  }
+})
+
+for (const [problem, change, error] of [
+  ['unsafe source key', m => { m.cues[0].key = '../x' }, /Invalid or duplicate/],
+  ['duplicate ID', m => { m.cues[1].id = m.cues[0].id }, /Invalid or duplicate/],
+  ['duplicate key', m => { m.cues[1].key = m.cues[0].key }, /Invalid or duplicate/],
+  ['source hash', m => { m.cues[0].sha256 = 'bad' }, /Cue hash mismatch/],
+  ['source duration', m => { m.cues[0].seconds++ }, /duration or Render/],
+  ['show duration', m => { m.seconds++ }, /Show duration mismatch/],
+  ['reordered cues', m => m.cues.reverse(), /Show hash mismatch/],
+  ['missing still', (m, dir) => rmSync(join(dir, 'cues', 'takeoff.jpg')), /ENOENT/],
+  ['symlinked scene', (m, dir) => {
+    const file = join(dir, 'cues', 'takeoff.flux')
+    rmSync(file)
+    symlinkSync(join(dir, scene), file)
+  }, /Invalid cue file/],
+]) {
+  test('rejects show with ' + problem, t => {
+    const { dir, output, stage } = fixture(t)
+    const { manifest } = addShow(dir)
+    change(manifest, dir)
+    writeFileSync(join(dir, 'show.json'), JSON.stringify(manifest))
+    assert.throws(stage, error)
+    assert.throws(() => readFileSync(join(output, 'projects', slug, slug + '.fluxshow')), /ENOENT/)
   })
 }
