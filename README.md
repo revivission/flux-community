@@ -44,6 +44,7 @@ Use Editor build 30 or later for automatic show playback. [Check a transition](t
 Our [gap analysis](https://revivission.github.io/flux-community/roadmap/#gap-analysis) looks at the major players in live visuals and sound, specialist tools and the origins of Flux.
 
 - [TouchDesigner](https://revivission.github.io/flux-community/touchdesigner/) for installations and live visuals, [Max/MSP and Jitter](https://revivission.github.io/flux-community/max-msp-jitter/) for instruments and audiovisual performance, and [Resolume Wire and Arena](https://revivission.github.io/flux-community/resolume-wire-arena/) for custom effects, live video mixing and venue output.
+- [vvvv gamma](https://revivission.github.io/flux-community/vvvv-gamma/) for live programming with .NET and interactive installations that span multiple computers.
 - [Vuo](https://revivission.github.io/flux-community/vuo/) for visual tools on the Mac and [Pure Data and GEM](https://revivission.github.io/flux-community/pure-data-gem/) for open-source instruments and graphics.
 - [Quartz Composer](https://revivission.github.io/flux-community/quartz-composer/) was our original Mac reference. [ComfyUI](https://revivission.github.io/flux-community/comfyui/) offers lessons from generative AI workflows.
 
