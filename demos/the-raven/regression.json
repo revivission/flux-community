@@ -1,0 +1,35 @@
+{
+  "title": "The Raven",
+  "edition": "The visitor’s answer",
+  "scene": "the-raven.flux",
+  "pack": "the-raven.fluxpack",
+  "sha256": {
+    "the-raven.flux": "50c6a62321377450fbf84ecd08c853657a339fa86d0f5c462683a9f0d53ba0f0",
+    "the-raven.fluxpack": "727469e01bd7987c75bea090e546caa5d4c757169e77d5ed74272e4aa27eb522"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 25,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 16,
+    "frames": 480,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 768000,
+    "patches": 149,
+    "links": 255
+  },
+  "change": {
+    "control": "Halation",
+    "from": 0.172,
+    "to": 0,
+    "observe_seconds": 13.2,
+    "expect": "The haze around the bust and window recedes. The edges look sharper.",
+    "keep": "The bird should still answer on cue and its eye should still light up. The reading and room sounds should be unchanged.",
+    "unchanged_decoded_track": "audio",
+    "restore": 0.172
+  }
+}

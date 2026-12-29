@@ -15,3 +15,15 @@ Pull an amber curl and let go. Flux answers in turquoise. Can you keep the sculp
 Tested on Flux 1.8 beta 3 (build 25). Compatibility with public beta 2 (build 22) is unverified.
 
 [Play, watch a take or change the lighting →](one-more-touch/README.md)
+
+## [The Raven](the-raven/README.md)
+
+[![A dark figure faces the raven. Its eye glows red above the white bust of Pallas.](the-raven/preview.jpg)](the-raven/README.md)
+
+The man expects his visitor to leave in the morning. Listen to the raven’s reply. Does it sound like a threat or a promise?
+
+**Poetry and light** · 16 seconds · Stereo · Offline
+
+Includes a sudden low voice and a small flash of red light. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+
+[Try the visitor’s answer →](the-raven/README.md)
