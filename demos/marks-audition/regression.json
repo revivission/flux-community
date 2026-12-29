@@ -1,0 +1,35 @@
+{
+  "title": "Mark’s audition",
+  "edition": "The Callback",
+  "scene": "marks-audition.flux",
+  "pack": "marks-audition.fluxpack",
+  "sha256": {
+    "marks-audition.flux": "f7e691b9a2865f3912c25765b1f339e9cac84dec73089e4062a9b888dd4b25a0",
+    "marks-audition.fluxpack": "a8a6a383a3fd60e3a61a93105df2907800df62010ab8f37a273679c2ad60bc42"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 29,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 36,
+    "frames": 1080,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 1728000,
+    "patches": 287,
+    "links": 446
+  },
+  "change": {
+    "control": "Ride",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 26.4,
+    "expect": "Mark and the sweater stay on the left. The sleeve cannot reach the receiver.",
+    "keep": "Dialogue, stage sounds and the band stay in time.",
+    "unchanged_decoded_track": "audio",
+    "restore": 1
+  }
+}

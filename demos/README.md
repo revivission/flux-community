@@ -28,6 +28,18 @@ The desk lamp brightens in short bursts. Tested in Flux Editor and Player 1.8 be
 
 [Try the audition →](the-callback/README.md)
 
+## [Mark’s audition](marks-audition/README.md)
+
+[![A sweater stretches one sleeve across a stage toward a red phone. A yellow tape X lifts a corner.](marks-audition/preview.jpg)](marks-audition/README.md)
+
+The director wants two words. Mark has no mouth. Watch Lucky’s band back his audition, then make a character patch and give it a part in your own scene.
+
+**Character patches** · 36 seconds · Stereo · Offline on Mac
+
+A telephone rings. Start at low volume. Tested with Flux Editor CLI and Player 1.8 beta 3 (build 29). Other builds are unverified.
+
+[Play the film and make a character →](marks-audition/README.md) · [Browse all 38 character patches](character-stages/README.md)
+
 ## [A Light in Every Window](a-light-in-every-window/README.md)
 
 [![Thousands of points form a white dove with a gold wing on the left and a blue wing on the right above a river.](a-light-in-every-window/preview.jpg)](a-light-in-every-window/README.md)
