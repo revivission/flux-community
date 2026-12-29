@@ -24,7 +24,7 @@ A sweater, a fan, a desk lamp and a rotary phone audition for the same part. Can
 
 **Voice animation** · 23 seconds · Stereo · Offline
 
-The desk lamp brightens in short bursts. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
+The desk lamp brightens in short bursts. Tested in Flux Editor and Player 1.8 beta 2 (build 22) and with the Flux Editor 1.8 beta 3 CLI (build 25).
 
 [Try the audition →](the-callback/README.md)
 
