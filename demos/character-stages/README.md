@@ -1,6 +1,6 @@
 # Mark hits his mark
 
-**A ten-second silent film and 38 reusable performers** · [Open the film in Editor](character-stages.flux) · [Play the film in Player](character-stages.fluxpack) · [Make a character from base patches](guide.md)
+**A ten-second silent film and a cast you can direct** · [Open the film in Editor](character-stages.flux) · [Play the film in Player](character-stages.fluxpack) · [Make a character from base patches](guide.md)
 
 A nervous sneaker misses the yellow X. The X has a plan.
 
@@ -28,17 +28,18 @@ Pick any actor below. The three files serve different purposes.
 
 ## Credits and reuse
 
-Revivission Studio created these studies with AI assistance. Mark began as an OpenAI ImageGen concept sketch. The tape is drawn live by Flux. The film uses original illustrated floor and shoe textures. The instruments use original component drawings. Several story and commercial roles are new patch interpretations of earlier studio work. The black bird is our own design for a reading of Edgar Allan Poe. No recordings or movie excerpts are included.
+Revivission Studio created these studies with AI assistance. Mark and Pico began as OpenAI ImageGen concept sketches. Flux draws both performers live. The film uses original illustrated floor and shoe textures. The instruments use original component drawings. Several story and commercial roles are new patch interpretations of earlier studio work. The black bird is our own design for a reading of Edgar Allan Poe. No recordings or movie excerpts are included.
 
 See **Help → Sample License** in Flux for remix and sharing terms. You can perform the samples, edit them and share new work including editable projects under those terms. The license excludes repackaging sample assets for resale as a standalone stock library.
 
-The build 29 Editor CLI inspected the actor graphs and rendered the exercises. All 38 actors changed under independent control tests. The film ran in Player and the two-copy exercise ran in Editor. Other exercises were checked offline. Earlier versions and live playback of each individual pack are unverified. [Share a performance](https://github.com/revivission/flux-community/discussions) or [report a problem](https://github.com/revivission/flux-community/issues/new?template=bug.yml).
+The build 29 Editor CLI inspected the actor graphs and rendered the exercises. Each performer responded to independent control tests. The film ran in Player and the two-copy exercise ran in Editor. Other exercises were checked offline. Earlier versions and live playback of each individual pack are unverified. [Share a performance](https://github.com/revivission/flux-community/discussions) or [report a problem](https://github.com/revivission/flux-community/issues/new?template=bug.yml).
 
 ## On the boards
 
 | Actor | Try this | Files |
 | --- | --- | --- |
 | ![Mark](cast/mark/preview.jpg) <br> **Mark** <br> Mark hits his mark | A shy stage mark wants everyone to land in exactly the right spot.<br><br>**Look** · Raise the leading tip to listen. **Snag** · Hold the two trailing ends back. **Bound** · Arch both strips off the floor. **Bow** · Lift the free end for a bow. | [Stage](cast/mark/mark.flux) · [Practice](cast/mark/mark-practice.flux) · [Player](cast/mark/mark-practice.fluxpack) |
+| ![Pico Farad](cast/pico/preview.jpg) <br> **Pico Farad** <br> Standing Ovation | A Flux capacitor tries to save every clap for the curtain call. One always gets away.<br><br>**Flash** · Light the filament and lift the lid on a syllable. **Gaze** · Look down toward the little mark. **Lean** · Tip the whole can toward a friend. **Tap** · Lift the toe of the copper lead. **Charge** · Fill the glass with applause. **Release** · Let the claps escape in a spray of sparks. | [Stage](cast/pico/pico.flux) · [Practice](cast/pico/pico-practice.flux) · [Player](cast/pico/pico-practice.fluxpack) |
 | ![The red sneaker](cast/sneaker/preview.jpg) <br> **The red sneaker** <br> Mark hits his mark | Land a little short and take one nervous half step.<br><br>**Step** · Lift off the floor. **Rock** · Shift weight toward the toe. | [Stage](cast/sneaker/sneaker.flux) · [Practice](cast/sneaker/sneaker-practice.flux) · [Player](cast/sneaker/sneaker-practice.fluxpack) |
 
 ## The Callback

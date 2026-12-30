@@ -2,7 +2,7 @@ const gallery = document.querySelector('.cast')
 const finder = gallery.querySelector('.finder')
 const input = finder.querySelector('input')
 const options = [...finder.querySelectorAll('[data-filter]')]
-const count = finder.querySelector('[role=status]')
+const result = finder.querySelector('[role=status]')
 const empty = finder.querySelector('.empty')
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const normal = s => s.toLowerCase().replace(/[’']/g,'').trim()
@@ -13,14 +13,16 @@ let group = ''
 
 function filter() {
   const words = normal(input.value).split(/\s+/)
-  let n = 0
+  let first
   for (const {el,words: index} of cards) {
     el.hidden = !!((group && el.dataset.troupe !== group) || !words.every(w => index.includes(w)))
-    if (!el.hidden) n++
+    if (!el.hidden && !first) first = el
   }
   for (const option of options) option.setAttribute('aria-pressed', String(option.dataset.filter === group))
-  count.textContent = n + (n === 1 ? ' character' : ' characters')
-  empty.hidden = n > 0
+  empty.hidden = !!first
+  if (!first) result.textContent = 'No matches'
+  else if (group || words[0]) result.textContent = 'First match · ' + first.querySelector('h2').textContent
+  else result.textContent = 'Full cast'
 }
 
 function clear() {
