@@ -1,0 +1,35 @@
+{
+  "title": "The City That Plays Itself",
+  "edition": "Full performance",
+  "scene": "the-city-that-plays-itself.flux",
+  "pack": "the-city-that-plays-itself.fluxpack",
+  "sha256": {
+    "the-city-that-plays-itself.flux": "8d973cc144ad781f8e285cc652e70940132da8d2c4d4c9b7dae8ba6a5cb127c7",
+    "the-city-that-plays-itself.fluxpack": "a23e9ede7ac9bf7fb21278beee45d98e43d5bde727b5d16b909d98f54b3e45e2"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 29,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 144,
+    "frames": 4320,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 6912000,
+    "patches": 470,
+    "links": 1058
+  },
+  "change": {
+    "control": "City response",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 120,
+    "expect": "The four districts lose their bursts of gold around the island.",
+    "keep": "The camera path, hammer motion and full stereo performance stay the same.",
+    "unchanged_decoded_track": "audio",
+    "restore": 1
+  }
+}
