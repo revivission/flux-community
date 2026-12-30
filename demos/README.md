@@ -159,3 +159,15 @@ Turn a forest into a rainy stairwell while the reading continues. Set the pulse 
 Playback can start on opening. The light pulses at 6 Hz by default, with presets from 2 to 8 Hz. Start at low volume. Tested in beta 3 (build 29). Both packs and the opening renders passed offline checks in beta 5 (build 31). A full real-time listening test is still pending.
 
 [Play the audition or settle in for half an hour →](the-quiet-year/README.md)
+
+## [The Next Word](next-word/README.md)
+
+[![A five-word prompt about a bat in the park gives three likely next words.](next-word/preview.jpg)](next-word/README.md)
+
+Does the bat fly or hit the ball? Change one word, watch a tiny transformer recalculate the odds, then write an ending one token at a time.
+
+**Interactive language model** · 4:30 lesson or direct lab · One pointer · Stereo · Offline
+
+Start with the sound low. Tested with the Flux Editor 1.8 beta 3 CLI (build 29). Live Editor and Player use and beta 5 (build 31) remain unverified.
+
+[Play the lesson or try the temperature experiment →](next-word/README.md)
