@@ -76,6 +76,18 @@ Tested with Flux Player and the Flux Editor CLI on 1.8 beta 3 (build 29), then o
 
 [Play or remix the lesson →](come-on-in/README.md) · [Watch the 5:10 film on YouTube](https://youtu.be/bGuSYp3YaRM)
 
+## [I Brought You the Moon](i-brought-you-the-moon/README.md)
+
+[![Two hands lift a glass jar past a star and bring down a golden moon.](i-brought-you-the-moon/preview.jpg)](i-brought-you-the-moon/README.md)
+
+Someone asks for a night-light. On the first try, the jar catches a star. Watch where it goes on the second try.
+
+**Painted glass** · 12 seconds · Narrated with on-screen text · Stereo · Offline on Mac
+
+Tested in Flux Player and with the Flux Editor 1.8 beta 3 CLI (build 29). Start at low volume.
+
+[Catch the moon →](i-brought-you-the-moon/README.md) · [Watch the YouTube Short](https://www.youtube.com/shorts/WDJZ62xOhV0)
+
 ## [Could You Hold This End?](could-you-hold-this-end/README.md)
 
 [![Scissors meet a strand of red yarn stretched from a coffee cup to a ball of wool under the words “A nanosecond.”](could-you-hold-this-end/preview.jpg)](could-you-hold-this-end/README.md)

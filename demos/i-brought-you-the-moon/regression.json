@@ -1,0 +1,36 @@
+{
+  "title": "I Brought You the Moon",
+  "edition": "Painted glass",
+  "scene": "i-brought-you-the-moon.flux",
+  "pack": "i-brought-you-the-moon.fluxpack",
+  "sha256": {
+    "i-brought-you-the-moon.flux": "d60445e06e01aefa9fc1b3277cb05a2b949811405ed79ed36e1884819bf5cee7",
+    "i-brought-you-the-moon.fluxpack": "35f70e1207d80c6d6010ef955f1cc4ed27ad98ab5e7d04a2d13bfa4fc2249a72"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 29,
+    "width": 1024,
+    "height": 576,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 12,
+    "frames": 360,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 576000,
+    "patches": 63,
+    "links": 88,
+    "input": "Play from zero with sound enabled, Story text at 1 and Reading level at 1. The portrait window sits in the center of the 16:9 canvas."
+  },
+  "change": {
+    "control": "Story text",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 3.3,
+    "expect": "The star shines in the jar with no lettering above it.",
+    "keep": "Savannah still reads the same three lines over the wind and glass taps.",
+    "unchanged_decoded_track": "audio",
+    "restore": 1
+  }
+}
