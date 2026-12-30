@@ -112,6 +112,18 @@ Repeated bright flashes coincide with bell strikes. Start at low volume. Checked
 
 [Try the tower study →](carol-of-the-bells/README.md)
 
+## [The City That Plays Itself](the-city-that-plays-itself/README.md)
+
+[![Gold light sweeps across rings of snowy towers on an island surrounded by blue water and mountains.](the-city-that-plays-itself/preview.jpg)](the-city-that-plays-itself/README.md)
+
+Follow one hammer out of the bell tower, across the canal and over a winter city. Can you tell which neighborhood answers each of the four bells?
+
+**Music visualization** · 2 minutes 24 seconds · Stereo · Offline
+
+Repeated bright flashes. Start at low volume. Tested in Flux Editor and Player 1.8 beta 3 (build 29).
+
+[Play the full performance →](the-city-that-plays-itself/README.md)
+
 ## [The Last Spark of the Year](the-last-spark-of-the-year/README.md)
 
 [![A bright train signal appears to the right of a little house drawn in particles of light.](the-last-spark-of-the-year/preview.jpg)](the-last-spark-of-the-year/README.md)

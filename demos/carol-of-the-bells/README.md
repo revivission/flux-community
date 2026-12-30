@@ -10,6 +10,8 @@ Repeated bright flashes coincide with bell strikes. Start at low volume. The sce
 
 [Player pack · 18.1 MiB](https://github.com/revivission/flux-community/releases/download/library-2/carol-of-the-bells.fluxpack) · [Editable scene · 24.2 MiB](https://github.com/revivission/flux-community/releases/download/library-2/carol-of-the-bells.flux)
 
+Follow the bells across the canal in [The City That Plays Itself · full 2:24 performance](../the-city-that-plays-itself/README.md).
+
 ## First play
 
 Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
