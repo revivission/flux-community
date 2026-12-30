@@ -110,7 +110,7 @@ The whole poem unfolds on sliding panes of painted glass. Watch the space betwee
 
 Grief, sudden knocks and a raised voice. Tested with Flux Player and the Flux Editor 1.8 beta 3 CLI (build 29).
 
-[Step into the chamber →](the-raven-revisited/README.md)
+[Step into the chamber →](the-raven-revisited/README.md) · [Watch the 10:23 film on YouTube](https://youtu.be/WhA35lh2eIM)
 
 ## [Carol of the Bells](carol-of-the-bells/README.md)
 
