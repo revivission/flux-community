@@ -98,7 +98,7 @@ A toy boat runs out of sea. Ask the moon for one more wave and see what becomes 
 
 Soft narration, taps and splashes. Tested with Flux Player and the Flux Editor 1.8 beta 3 CLI (build 29).
 
-[Set sail with Rabbit →](the-night-the-bed-set-sail/README.md)
+[Set sail with Rabbit →](the-night-the-bed-set-sail/README.md) · [Watch the 1:40 film on YouTube](https://youtu.be/MIp5lHK4AZ4)
 
 ## [The Raven](the-raven/README.md)
 
