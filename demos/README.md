@@ -40,18 +40,6 @@ Tested with the Flux Editor 1.8 beta 3 CLI (build 29). Start at low volume.
 
 [Watch and try the Voice inputs →](the-callback-voice/README.md)
 
-## [Exactly One · The neural network](exactly-one/README.md)
-
-[![A glowing lamp sits between a pair of hidden neurons and a four-row test panel.](exactly-one/preview.jpg)](exactly-one/README.md)
-
-Teach a lamp to light for either switch alone. Train one connection, then find out what the other one learned.
-
-**Interactive lesson** · 2:21, then an open lab · One pointer · Stereo · Offline
-
-Rendered with Flux Editor 1.8 beta 3 tools (build 29). Public beta 5 (build 31) is untested.
-
-[Follow the signals or teach the network →](exactly-one/README.md)
-
 ## [Mark’s audition](marks-audition/README.md)
 
 [![A sweater stretches one sleeve across a stage toward a red phone. A yellow tape X lifts a corner.](marks-audition/preview.jpg)](marks-audition/README.md)
@@ -195,3 +183,27 @@ Can you turn seven into eight one square at a time? Run the program, then change
 Rendered with Flux Editor 1.8 beta 3 tools (build 29). Public beta 5 (build 31) is untested.
 
 [Follow the tape or change the program →](turing-machine/README.md)
+
+## [Exactly One · The neural network](exactly-one/README.md)
+
+[![A glowing lamp sits between a pair of hidden neurons and a four-row test panel.](exactly-one/preview.jpg)](exactly-one/README.md)
+
+Teach a lamp to light for either switch alone. Train one connection, then find out what the other one learned.
+
+**Interactive lesson** · 2:21, then an open lab · One pointer · Stereo · Offline
+
+Rendered with Flux Editor 1.8 beta 3 tools (build 29). Public beta 5 (build 31) is untested.
+
+[Follow the signals or teach the network →](exactly-one/README.md)
+
+## [The Next Word](next-word/README.md)
+
+[![A five-word prompt about a bat in the park gives three likely next words.](next-word/preview.jpg)](next-word/README.md)
+
+Does the bat fly or hit the ball? Change one word, watch a tiny transformer recalculate the odds, then write an ending one token at a time.
+
+**Interactive language model** · 4:30 lesson or direct lab · One pointer · Stereo · Offline
+
+Start with the sound low. Tested with the Flux Editor 1.8 beta 3 CLI (build 29). Live Editor and Player use and beta 5 (build 31) remain unverified.
+
+[Play the lesson or try the temperature experiment →](next-word/README.md)
