@@ -9,12 +9,12 @@ Press **⌘R** to start from zero. **⌘P** pauses or resumes. The times below s
 | Scene | Download | Play for | What to watch | Compare at |
 | --- | ---: | ---: | --- | ---: |
 | [Audition](audition.flux) | 25.9 MiB | 23 s | Four objects read the same line. Then the sweater reaches for the phone. | 9.70 s |
-| [Range](range.flux) | 86.9 MiB | 53 s | Watch the light spread across the floor when the lamp speaks. | 15.87 s |
-| [Hold Please](hold.flux) | 84.9 MiB | 46 s | Follow the lamp through the interruptions. | 34.10 s |
-| [The Note](note.flux) | 58.9 MiB | 28 s | The phone speaks first. Watch the lamp answer. | 22.67 s |
-| [Exit](exit.flux) | 30.0 MiB | 15 s | The first four actors speak together and roll offstage. | 1.57 s |
-| [Entrance](entrance.flux) | 30.1 MiB | 21 s | Follow the camera iris as the second cast takes over. | 4.57 s |
-| [Company](company.flux) | 47.1 MiB | 22 s | Watch both rows deliver the pledge and take their bows. | 5.57 s |
+| [Range](range.flux) | 86.9 MiB | 53 s | Watch the light spread across the floor when the lamp speaks. | 42.27 s |
+| [Hold Please](hold.flux) | 84.9 MiB | 46 s | Follow the lamp through the interruptions. | 13.37 s |
+| [The Note](note.flux) | 58.9 MiB | 28 s | The phone speaks first. Watch the lamp answer. | 26.80 s |
+| [Exit](exit.flux) | 30.0 MiB | 15 s | The first four actors speak together and roll offstage. | 7.10 s |
+| [Entrance](entrance.flux) | 30.1 MiB | 21 s | Follow the camera iris as the second cast takes over. | 10.10 s |
+| [Company](company.flux) | 47.1 MiB | 22 s | Watch both rows deliver the pledge and take their bows. | 5.00 s |
 | [The Solo](solo.flux) | 60.3 MiB | 25.6 s | Find the lamp before all eight start talking at once. | 13.10 s |
 
 ## Can you silence a gesture?
