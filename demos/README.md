@@ -64,6 +64,18 @@ Includes a bright countdown, moving lights and a sudden reveal. Checked with the
 
 [Try the midnight rehearsal →](a-light-in-every-window/README.md)
 
+## [Come On In](come-on-in/README.md)
+
+[![A yellow duck in a sailor cap floats beside the lesson and practice buttons at sunset.](come-on-in/preview.jpg)](come-on-in/README.md)
+
+Can you help two volunteers change the same line on a website? Follow their AI helpers through Git branches, worktrees and a GitHub pull request. When it’s your turn to review, try the calendar button on the illustrated phone.
+
+**Interactive lesson** · 5:17 and open-ended practice · One pointer · Narrated and captioned · Offline on Mac
+
+Tested with Flux Player and the Flux Editor CLI, 1.8 beta 3 (build 29). Beta 5 (build 31) is unverified.
+
+[Play or remix the lesson →](come-on-in/README.md) · [Watch the 5:10 film on YouTube](https://youtu.be/bGuSYp3YaRM)
+
 ## [Could You Hold This End?](could-you-hold-this-end/README.md)
 
 [![Scissors meet a strand of red yarn stretched from a coffee cup to a ball of wool under the words “A nanosecond.”](could-you-hold-this-end/preview.jpg)](could-you-hold-this-end/README.md)
