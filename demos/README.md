@@ -88,6 +88,18 @@ Includes a brief flash of light and a sharp snip. Tested in Flux Editor and Play
 
 [Try a nanosecond of wool →](could-you-hold-this-end/README.md)
 
+## [The Night the Bed Set Sail](the-night-the-bed-set-sail/README.md)
+
+[![A child in a wooden bed holds a white rabbit as a blue whale blows a fountain of stars beside the sail.](the-night-the-bed-set-sail/preview.jpg)](the-night-the-bed-set-sail/README.md)
+
+A toy boat runs out of sea. Ask the moon for one more wave and see what becomes of the bedroom curtain.
+
+**Bedtime story in painted glass** · 1 min 40 sec · Stereo · Offline
+
+Soft narration, taps and splashes. Tested with Flux Player and the Flux Editor 1.8 beta 3 CLI (build 29).
+
+[Set sail with Rabbit →](the-night-the-bed-set-sail/README.md)
+
 ## [The Raven](the-raven/README.md)
 
 [![A dark figure faces the raven. Its eye glows red above the white bust of Pallas.](the-raven/preview.jpg)](the-raven/README.md)

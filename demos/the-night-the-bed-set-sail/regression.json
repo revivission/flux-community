@@ -1,0 +1,36 @@
+{
+  "title": "The Night the Bed Set Sail",
+  "edition": "Painted glass",
+  "scene": "the-night-the-bed-set-sail.flux",
+  "pack": "the-night-the-bed-set-sail.fluxpack",
+  "sha256": {
+    "the-night-the-bed-set-sail.flux": "d9c73055843479cee376a278660c04b52c06b7b678cc18b3a57de502ffc7af09",
+    "the-night-the-bed-set-sail.fluxpack": "07495baef837ade282d1141a1f172340400493593660c795ac8ab0aa2b1aa925"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 29,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 100,
+    "frames": 3000,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 4800000,
+    "patches": 591,
+    "links": 884,
+    "input": "Play from zero with audio enabled and Reading level at 1."
+  },
+  "change": {
+    "control": "Reading level",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 3,
+    "expect": "The voice and room sounds fall silent.",
+    "keep": "The same painted panes move on the same cues.",
+    "unchanged_decoded_track": "picture",
+    "restore": 1
+  }
+}
