@@ -8,11 +8,11 @@ The man expects his visitor to leave in the morning. Listen to the raven’s rep
 
 Includes a sudden low voice and a small flash of red light. The scene plays offline on a Mac with Flux. All media are embedded. We tested the Editor command-line renderer in Flux 1.8 beta 3 (build 25). Live Editor and Player behavior and [public beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) compatibility are still open for testing.
 
-[Player pack · 9.7 MiB](the-raven.fluxpack) · [Editable scene · 13.0 MiB](the-raven.flux)
+[Player pack · 9.7 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-raven.fluxpack) · [Editable scene · 13.0 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-raven.flux)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Watch the pale light around the marble bust as the man finishes speaking. The bird gives its one-word reply near the end.
 

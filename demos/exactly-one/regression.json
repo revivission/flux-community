@@ -1,0 +1,36 @@
+{
+  "title": "Exactly One · The neural network",
+  "edition": "Inside the Machine · 02",
+  "scene": "exactly-one.flux",
+  "pack": "exactly-one.fluxpack",
+  "sha256": {
+    "exactly-one.flux": "9851eeed776d734079a52961b3177d91f89926402b241c7f74349eb92d56ae7b",
+    "exactly-one.fluxpack": "de91783234c62df88acef14994f6c475b57f51074e033ab279d13574bed8fab0"
+  },
+  "reference": {
+    "tool": "Flux Editor and Player CLIs",
+    "version": "1.8 beta 5",
+    "build": 31,
+    "width": 640,
+    "height": 360,
+    "fps": 10,
+    "start_seconds": 1,
+    "duration_seconds": 141,
+    "frames": 1410,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 6768000,
+    "patches": 1779,
+    "links": 2104,
+    "input": "Press Play the lesson at 1 second. The reference spans the 141 seconds from this tap."
+  },
+  "change": {
+    "control": "Narration",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 3,
+    "expect": "The opening narration is silent.",
+    "keep": "The mint signal follows the same path.",
+    "unchanged_decoded_track": "picture",
+    "restore": 1
+  }
+}

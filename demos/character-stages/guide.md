@@ -7,12 +7,12 @@ Try Mark first. Then use the same method to make a character of your own. These 
 1. Download the **Stage** file for Mark from the [cast](README.md). In a new composition add a **Stage** patch. Choose **Load .flux…** and select `mark.flux`. The rehearsal and film files include a floor and their own direction. Keep them separate.
 2. Add **Gradient**, **Transform**, **Blend** and **Render**. Connect **Gradient → Blend Base**. Connect **Stage Art → Transform Image → Blend Layer**. Send **Blend Image → Render Image**. Use normal blending at full opacity. **Art** carries just the transparent actor and any attached shadows. The built-in **Image** socket includes the inner preview's backdrop.
 3. Set **Look** to 0 and **Bow** to 0. Raise **Look** to 0.85. Only the right tip should rise. Try **Snag** at 0.7. Lower both, then raise **Bow**. The left tip takes the credit.
-4. Duplicate the Stage and Transform. Add a second Blend above the first. Set each Transform's Scale to 0.8 and X to −0.24 or +0.24. Change only the second copy. [After you](duet/duet.flux) is a wired example. A Stage holds a snapshot, so edits stay local to that copy.
+4. Duplicate the Stage and Transform. Add a second Blend above the first. Set each Transform's Scale to 0.8 and X to −0.24 or +0.24. Change only the second copy. [After you](https://github.com/revivission/flux-community/releases/download/library-2/duet.flux) is a wired example. A Stage holds a snapshot, so edits stay local to that copy.
 5. To perform a gesture, connect a number cable to its input. To place it on the outer control surface instead, keep it uncabled and publish it with **+**. Disconnecting a cable brings back the saved default. Use **Export scene…** on a revised Stage to save another reusable actor. Replacing its original file on disk does not update earlier productions.
 
 ## Build a first character
 
-[Open the seven-patch starter](peek.flux) or build it below. A good test is a shy strip of paper trying to attract attention. Keep the base planted. Rotate just its loose tip. Use two different pauses before a lift and see how the same drawing changes meaning.
+[Open the seven-patch starter](https://github.com/revivission/flux-community/releases/download/library-2/peek.flux) or build it below. A good test is a shy strip of paper trying to attract attention. Keep the base planted. Rotate just its loose tip. Use two different pauses before a lift and see how the same drawing changes meaning.
 
 | Patch | Setting or connection |
 | --- | --- |

@@ -8,11 +8,11 @@ A sweater, a fan, a desk lamp and a rotary phone audition for the same part. Can
 
 The desk lamp brightens in short bursts. The scene plays offline on a Mac with Flux. All media are embedded. We played both lamp settings in Flux Editor and Player [1.8 beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) (build 22) on one Mac. We also rendered both settings with the Flux Editor 1.8 beta 3 command-line tool (build 25).
 
-[Player pack · 19.2 MiB](the-callback.fluxpack) · [Editable scene · 26.1 MiB](the-callback.flux)
+[Player pack · 19.2 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-callback.fluxpack) · [Editable scene · 26.1 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-callback.flux)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Watch the pool of light under the lamp as the third actor speaks. The housing stays still. A moment later the phone lifts its receiver.
 

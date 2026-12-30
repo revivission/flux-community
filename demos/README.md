@@ -2,7 +2,7 @@
 
 Each demo comes with something you can play and something you can change. Check the tested build before you download. You can find yours in **About** in Flux Player or Flux Editor.
 
-[Flux releases](https://github.com/revivission/flux-community/releases) · [Contribute a demo](CONTRIBUTING.md) · [Share a remix](https://github.com/revivission/flux-community/discussions)
+[Project library](https://revivission.github.io/flux-community/library/) · [Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) · [Flux releases](https://github.com/revivission/flux-community/releases) · [Contribute a demo](CONTRIBUTING.md) · [Share a remix](https://github.com/revivission/flux-community/discussions)
 
 ## [One More Touch](one-more-touch/README.md)
 
@@ -50,7 +50,7 @@ The director wants two words. Mark has no mouth. Watch Lucky’s band back his a
 
 A telephone rings. Start at low volume. Tested with Flux Editor CLI and Player 1.8 beta 3 (build 29). Other builds are unverified.
 
-[Play the film and make a character →](marks-audition/README.md) · [Browse all 38 character patches](character-stages/README.md)
+[Play the film and make a character →](marks-audition/README.md) · [Browse the character library](character-stages/README.md)
 
 ## [A Light in Every Window](a-light-in-every-window/README.md)
 
@@ -63,6 +63,18 @@ Two towns send lights across a river. At midnight, the lights become a dove. Can
 Includes a bright countdown, moving lights and a sudden reveal. Checked with the Flux 1.8 beta 3 CLI (build 25). Public beta 2 is unverified.
 
 [Try the midnight rehearsal →](a-light-in-every-window/README.md)
+
+## [Come On In](come-on-in/README.md)
+
+[![A yellow duck in a sailor cap floats beside the lesson and practice buttons at sunset.](come-on-in/preview.jpg)](come-on-in/README.md)
+
+Can you help two volunteers change the same line on a website? Follow their AI helpers through Git branches, worktrees and a GitHub pull request. When it’s your turn to review, try the calendar button on the illustrated phone.
+
+**Interactive lesson** · 5:17 and open-ended practice · One pointer · Narrated and captioned · Offline on Mac
+
+Tested with Flux Player and the Flux Editor CLI on 1.8 beta 3 (build 29), then offline with both 1.8 beta 5 command-line tools (build 31).
+
+[Play or remix the lesson →](come-on-in/README.md) · [Watch the 5:10 film on YouTube](https://youtu.be/bGuSYp3YaRM)
 
 ## [Could You Hold This End?](could-you-hold-this-end/README.md)
 
@@ -124,7 +136,7 @@ Bright flashes and sudden sounds. Start at low volume. Two QR codes lead to http
 
 [Follow the whole show →](billboard-marketing/README.md) · [Try Rain+ in 20 seconds](billboard-marketing/README.md#quick-edit)
 
-## [Mark hits his mark · 38 reusable characters](character-stages/README.md)
+## [Mark hits his mark · Reusable characters](character-stages/README.md)
 
 [![A yellow tape X peels one corner off the boards toward a red sneaker.](character-stages/preview.jpg)](character-stages/README.md)
 
@@ -132,7 +144,7 @@ A sneaker misses its mark. The mark does something about it. Give two copies of 
 
 **Silent film and character templates** · 10 seconds · Offline · No devices needed
 
-The stage light rises quickly. Tested with Flux Editor and Player 1.8 beta 3 (build 29). Individual rehearsals were verified with the Editor CLI.
+The stage light rises quickly. Tested with Flux Editor and Player 1.8 beta 3 (build 29). Try [Pico Farad](https://revivission.github.io/flux-community/characters/#actor-pico). His six gestures passed offline checks with both build 31 command-line tools.
 
 [Meet the cast →](character-stages/README.md)
 
@@ -144,7 +156,7 @@ The mirrors can make it rain once. Can the planet do it again? Watch a fern unfu
 
 **Playable film** · 7 minutes · Stereo · Offline · Optional mouse or trackpad
 
-Lightning flashes and sudden thunder. Start at low volume. Tested in Flux Player and Editor 1.8 beta 3 (build 29). Beta 4 (build 30) is unverified.
+Lightning flashes and sudden thunder. Start at low volume. Tested in Flux Player and Editor 1.8 beta 3 (build 29). Both build 31 command-line tools rendered the complete film and the Three worlds experiment.
 
 [Watch the voyage or try the mirrors →](the-second-rain/README.md)
 
@@ -159,3 +171,43 @@ Turn a forest into a rainy stairwell while the reading continues. Set the pulse 
 Playback can start on opening. The light pulses at 6 Hz by default, with presets from 2 to 8 Hz. Start at low volume. Tested in beta 3 (build 29). Both packs and the opening renders passed offline checks in beta 5 (build 31). A full real-time listening test is still pending.
 
 [Play the audition or settle in for half an hour →](the-quiet-year/README.md)
+
+## [Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine)
+
+Three lessons, each with a working lab. Follow a rule, teach a network, then change what a model predicts. Start with the volume low for narration.
+
+### [01 · One More · The Turing Machine](turing-machine/README.md)
+
+[![A gold head reads the first digit of 0111 beside six rules on a green card.](turing-machine/preview.jpg)](turing-machine/README.md)
+
+Can you turn seven into eight one square at a time? Run the program, then change a single rule to send the head the wrong way.
+
+**Interactive lesson** · Two minutes, then an open lab · One pointer · Stereo · Offline
+
+Tested offline with the Flux Editor and Player 1.8 beta 5 command-line tools (build 31).
+
+[Follow the tape or change the program →](turing-machine/README.md)
+
+### [02 · Exactly One · The neural network](exactly-one/README.md)
+
+[![A glowing lamp sits between a pair of hidden neurons and a four-row test panel.](exactly-one/preview.jpg)](exactly-one/README.md)
+
+Teach a lamp to light for either switch alone. Train one connection, then find out what the other one learned.
+
+**Interactive lesson** · 2:21, then an open lab · One pointer · Stereo · Offline
+
+Tested offline with the Flux Editor and Player 1.8 beta 5 command-line tools (build 31).
+
+[Follow the signals or teach the network →](exactly-one/README.md)
+
+### [03 · The Next Word](next-word/README.md)
+
+[![A five-word prompt about a bat in the park gives three likely next words.](next-word/preview.jpg)](next-word/README.md)
+
+Does the bat fly or hit the ball? Change one word, watch a tiny transformer recalculate the odds, then write an ending one token at a time.
+
+**Interactive language model** · 4:30 lesson or direct lab · One pointer · Stereo · Offline
+
+Tested offline with the Flux Editor and Player 1.8 beta 5 command-line tools (build 31). Unzip the editable scene before opening it in Editor.
+
+[Play the lesson or try the temperature experiment →](next-word/README.md)

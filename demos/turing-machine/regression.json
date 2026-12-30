@@ -1,0 +1,36 @@
+{
+  "title": "One More · The Turing Machine",
+  "edition": "Inside the Machine · 01",
+  "scene": "turing-machine.flux",
+  "pack": "turing-machine.fluxpack",
+  "sha256": {
+    "turing-machine.flux": "552789ed2739e53e4e9f907bfbbe1e2ac6cc40bb3d55f62957beb5c68523929a",
+    "turing-machine.fluxpack": "f2fe11ca92600680d512828a1f3a3c5913a25da071b29901286f28a504bf4554"
+  },
+  "reference": {
+    "tool": "Flux Editor and Player CLIs",
+    "version": "1.8 beta 5",
+    "build": 31,
+    "width": 640,
+    "height": 360,
+    "fps": 10,
+    "start_seconds": 1,
+    "duration_seconds": 120,
+    "frames": 1200,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 5760000,
+    "patches": 1000,
+    "links": 1361,
+    "input": "Press Play the lesson at 1 second. The reference spans the 120 seconds from this tap."
+  },
+  "change": {
+    "control": "Narration",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 3,
+    "expect": "The opening narration is silent.",
+    "keep": "The head follows the same tape.",
+    "unchanged_decoded_track": "picture",
+    "restore": 1
+  }
+}

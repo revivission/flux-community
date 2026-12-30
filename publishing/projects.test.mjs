@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
 import { stageProjects } from './projects.mjs'
+import { stageReleaseAssets } from './release-assets.mjs'
 
 const revision = 'a'.repeat(40)
 const docs = join(import.meta.dirname, '../docs')
@@ -104,6 +106,88 @@ test('adds a searchable project with filters, instructions and exact downloads',
     assert.ok(page.includes(`/flux-community/${file}`))
     assert.deepEqual(readFileSync(join(output, file)), readFileSync(join(dir, name)))
   }
+})
+
+function lesson(dir, id, title, extraFile = false) {
+  const folder = join(dir, '..', id)
+  mkdirSync(folder)
+  cpSync(preview, join(folder, 'preview.jpg'))
+  const guide = readFileSync(join(dir, 'README.md'), 'utf8')
+    .replace('# Paper Planes', '# ' + title)
+    .replace('Fly a plane over the lake.', 'Change *cave* to **stadium**.')
+    .replace('Watch <script>test()</script> as text.', 'Watch **the lamp**.')
+  writeFileSync(join(folder, 'README.md'), guide)
+  const data = JSON.parse(readFileSync(join(dir, 'regression.json')))
+  data.title = title
+  data.scene = id + '.flux'
+  data.pack = id + '.fluxpack'
+  cpSync(join(dir, scene), join(folder, data.scene))
+  cpSync(join(dir, pack), join(folder, data.pack))
+  if (id === 'next-word') {
+    execFileSync('zip', ['-q', data.scene + '.zip', data.scene, ...(extraFile ? ['preview.jpg'] : [])], { cwd: folder })
+    rmSync(join(folder, data.scene))
+    data.scene += '.zip'
+  }
+  data.sha256 = {}
+  for (const name of [data.scene, data.pack])
+    data.sha256[name] = createHash('sha256').update(readFileSync(join(folder, name))).digest('hex')
+  writeFileSync(join(folder, 'regression.json'), JSON.stringify(data))
+  return data
+}
+
+test('features Inside the Machine once in lesson order with filters, navigation and a verified ZIP', t => {
+  const { dir, stage, output } = fixture(t)
+  const next = lesson(dir, 'next-word', 'The Next Word · How an LLM works')
+  lesson(dir, 'turing-machine', 'One More · The Turing Machine')
+  lesson(dir, 'exactly-one', 'Exactly One · The neural network')
+  stage()
+  const read = name => readFileSync(join(output, 'library', name), 'utf8')
+  const index = read('index.html')
+  assert.match(index, /id="inside-the-machine"/)
+  assert.match(index, /inside-the-machine\.css/)
+  assert.ok(read('inside-the-machine.css').includes('@container'))
+  assert.equal(index.match(/<article\b/g).length, 5)
+  const ids = ['turing-machine', 'exactly-one', 'next-word']
+  const links = ids.map(id => `href="/flux-community/library/${id}/"`)
+  for (const [i, id] of ids.entries()) {
+    const entries = index.match(/<article\b[\s\S]*?<\/article>/g)
+    assert.ok(entries[i].includes(links[i]))
+    assert.match(entries[i], /data-demo="Watch the lamp\."/)
+    assert.match(entries[i], /data-experiment="Can you make the plane turn\?"/)
+    assert.match(entries[i], /Change cave to stadium\./)
+    const page = read(id + '/index.html')
+    const nav = page.match(/<nav class="machine-nav"[\s\S]*?<\/nav>/)[0]
+    assert.match(nav, /href="\/flux-community\/library\/#inside-the-machine"/)
+    for (const link of links) assert.ok(nav.includes(link))
+    assert.ok(nav.includes(links[i] + ' aria-current="page">0' + (i + 1)))
+  }
+  assert.doesNotMatch(read(slug + '/index.html'), /machine-nav/)
+  const page = read('next-word/index.html')
+  assert.match(page, /download="next-word\.flux\.zip"/)
+  assert.match(page, /Unzip the scene/)
+  assert.doesNotMatch(page, /next-word\.flux"/)
+  stageReleaseAssets(output, [{ path: 'projects/next-word/' + next.scene, tag: 'library-2', sha256: next.sha256[next.scene] }])
+  assert.ok(read('next-word/index.html').includes('/releases/download/library-2/next-word.flux.zip'))
+})
+
+test('publishes only available lessons and keeps YouTube links clickable', t => {
+  const { dir, stage, output } = fixture(t)
+  lesson(dir, 'turing-machine', 'One More')
+  const guide = join(dir, 'README.md')
+  const video = 'https://youtu.be/bGuSYp3YaRM'
+  writeFileSync(guide, readFileSync(guide, 'utf8').replace('Open the pack', `[Watch on YouTube](${video}). Open the pack`))
+  stage()
+  const index = readFileSync(join(output, 'library/index.html'), 'utf8')
+  assert.match(index, /library\/turing-machine\//)
+  assert.doesNotMatch(index, /inside-the-machine|library\/next-word\//)
+  const page = readFileSync(join(output, 'library', slug, 'index.html'), 'utf8')
+  assert.ok(page.includes(`<a href="${video}">Watch on YouTube</a>`))
+})
+
+test('rejects a scene ZIP with an extra file even if the hash matches', t => {
+  const { dir, stage } = fixture(t)
+  lesson(dir, 'next-word', 'The Next Word', true)
+  assert.throws(stage, /Expected only next-word\.flux/)
 })
 
 for (const [problem, change, error] of [

@@ -2,17 +2,17 @@
 
 **The Callback · 36 seconds · Stereo** · [All demos](../README.md)
 
-A yellow tape X auditions for The Callback. The director wants two words. Mark has no mouth. Watch him perform with eight other actors, then cast one of 38 reusable character patches or make your own.
+A yellow tape X auditions for The Callback. The director wants two words. Mark has no mouth. Watch his audition, then cast a character from the library or make your own.
 
 ![A sweater stretches one sleeve toward a red phone. Mark lifts a corner of his yellow tape between them.](preview.jpg)
 
 A telephone rings. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux Editor CLI and Player 1.8 beta 3 (build 29). Other builds, including beta 4, are unverified.
 
-[Player pack · 74.6 MiB](marks-audition.fluxpack) · [Editable scene · 99.6 MiB](marks-audition.flux) · [The 38 character patches](../character-stages/README.md)
+[Player pack · 74.6 MiB](https://github.com/revivission/flux-community/releases/download/library-1/marks-audition.fluxpack) · [Editable scene · 99.6 MiB](https://github.com/revivission/flux-community/releases/download/library-1/marks-audition.flux) · [Character patches](../character-stages/README.md)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Player or the scene in Editor’s **Play** mode. Choose **Sound → Enable audio** and press **⌘R**. Use **⌘P** to pause or resume.
+Open the pack in Player or the scene in Editor’s **Play** mode. Choose **Sound → Enable audio** and press **⌘R**. Use **⌘P** to pause or resume.
 
 Listen to Mark answer the director with two little peels of tape. When the telephone rings, keep an eye on the floor.
 
@@ -25,7 +25,7 @@ Listen to Mark answer the director with two little peels of tape. When the telep
 3. Connect the left piece to **Blend Base**, the transformed tip to **Blend Layer** and **Blend Image** to **Render Image**. Keep the background outside the actor.
 4. Right-click Number’s free **Value** input and publish it as **Peek**. Publish the Blend’s **Image** output as **Art**. Save the composition as **peek.flux**. That file is your character patch.
 
-[Open the seven-patch example](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/peek.flux) or [follow the wiring guide](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/guide.md). On GitHub choose **Download raw file** for a Flux file.
+[Open the seven-patch example](https://github.com/revivission/flux-community/releases/download/library-2/peek.flux) or [follow the wiring guide](https://github.com/revivission/flux-community/blob/main/demos/character-stages/guide.md).
 
 **Cast the character in a new scene**
 
@@ -33,11 +33,11 @@ Listen to Mark answer the director with two little peels of tape. When the telep
 2. Set **Peek** to 0, wait, then raise it to 1. Duplicate the Stage, move the copy aside with its own Transform and blend it over the first. Let the second strip answer a beat late. Each copy has its own controls.
 3. Try the same wiring with Mark from the cast below. Raise **Look** to 0.85. Lower it, then raise **Bow**. The opposite corner takes a bow. To borrow a performer from the film itself, select its Stage in Editor and choose **Export scene…**.
 
-**Choose from 38 character patches**
+**Choose a character**
 
-[Try the gestures in the Character library](https://revivission.github.io/flux-community/characters/). Each library patch has an optional Voice input. For the original silent Stages used in this film, pick a name below and choose **Download raw file** on GitHub. For a scene with two actors, try giving the director’s pencil a question and letting the boot tap out the answer.
+[Try the gestures in the Character library](https://revivission.github.io/flux-community/characters/). Each library patch has an optional Voice input. For the silent Stages, pick a name below and choose **Download raw file** on GitHub. For a scene with two actors, try giving the director’s pencil a question and letting the boot tap out the answer.
 
-**On the boards** · [Mark](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/mark/mark.flux) · [The red sneaker](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/sneaker/sneaker.flux)
+**On the boards** · [Mark](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/mark/mark.flux) · [Pico Farad](https://github.com/revivission/flux-community/blob/main/demos/character-stages/cast/pico/pico.flux) · [The red sneaker](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/sneaker/sneaker.flux)
 
 **The Callback** · [The sweater](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/sweater/sweater.flux) · [Paper fan](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/fan/fan.flux) · [Desk lamp](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/lamp/lamp.flux) · [Rotary phone](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/phone/phone.flux) · [Pocket accordion](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/accordion/accordion.flux) · [Kettle](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/kettle/kettle.flux) · [Camera](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/camera/camera.flux) · [Toaster](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/toaster/toaster.flux) · [Director’s pencil](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/director/director.flux)
 
@@ -47,7 +47,7 @@ Listen to Mark answer the director with two little peels of tape. When the telep
 
 **The commercials** · [Shift Double](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/clerk/clerk.flux) · [Otto](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/otto/otto.flux) · [Dust bunny](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/bunny/bunny.flux) · [FloorMate](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/vacuum/vacuum.flux) · [Counting sheep](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/sheep/sheep.flux) · [Megaphone tiger](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/tiger/tiger.flux) · [The shelter](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/billboard/billboard.flux) · [The finalist](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/finalist/finalist.flux) · [Chorus ticket](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/cast/ticket/ticket.flux)
 
-[See all 38 portraits and try the six-second rehearsals](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/README.md). **Find and share character patches** at [Flux Community](https://revivission.github.io/flux-community/).
+[Browse the portraits and try the six-second rehearsals](https://github.com/revivission/flux-community/blob/main/demos/character-stages/README.md). **Find and share character patches** at [Flux Community](https://revivission.github.io/flux-community/).
 
 ## Change one thing
 

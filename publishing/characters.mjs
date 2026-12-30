@@ -88,6 +88,7 @@ function card(a, index) {
 
 function content(actors, rev) {
   const groups = [...new Set(actors.map(a => a.group))]
+  const release = repo + '/releases/download/library-2/'
   const guide = repo + '/blob/' + rev + '/demos/character-stages/'
   return `<div class="cast library not-content">
     <p class="cast-lead">Try a gesture, then download the character to direct it in Flux. Give it a voice or let it act in silence.</p>
@@ -97,6 +98,8 @@ function content(actors, rev) {
       <p><strong>Cast a character.</strong> Download the patch. In Flux Editor on Mac, add a Stage, choose Load .flux… and open the file. Connect Art to the Layer of a Blend over your background. Connect the result to Render. The manual controls run from 0 to 1.</p>
       <p><strong>Let it speak.</strong> Connect Sample Player Audio to Stage Voice. Send Through to Audio Output once. Enable sound and start the player. Use one isolated voice per actor. Speech volume drives the gesture named on its card. Start that control at zero and adjust Sensitivity. Leave Voice unplugged for manual acting. Recordings stay in your scene.</p>
       <p><strong>Rehearse.</strong> Try in Player downloads a six-second silent loop. Edit rehearsal downloads the same exercise for Editor. Set Perform to 0 to pose by hand. These original exercises cover manual gestures. Use Download patch for the optional audio input.</p>
+      <p><strong>Mark hits his mark.</strong> Watch a sneaker miss its cue in this silent ten-second film. <a href="${release}character-stages.fluxpack">Play the film</a> · <a href="${release}character-stages.flux">Edit the film</a></p>
+      <p><strong>After you.</strong> Try directing two actors at once. Raise Left look and see who moves. <a href="${release}duet.fluxpack">Play the duet</a> · <a href="${release}duet.flux">Edit the duet</a></p>
       <p><a href="${base}library/marks-audition/">Mark’s audition</a> · <a href="${guide}guide.md">Make a patch</a> · <a href="${repo}/tree/${rev}/skills/flux-waveform-lip-sync">Tune speech</a></p>
     </details>
     <div class="finder" hidden data-pagefind-ignore>
@@ -113,7 +116,7 @@ function content(actors, rev) {
       <p class="empty" hidden>No characters match. <button type="button">Clear filters</button></p>
     </div>
     <div class="players">${actors.map(card).join('')}</div>
-    <p class="credits">Tested with Flux Editor CLI 1.8 beta 3 on Mac · Revivission Studio · Made with AI assistance. <a href="${guide}README.md">Cast credits</a> · <a href="${base}generated/sample-license/">Flux sample license</a> · <a href="${repo}/discussions">Share a character</a></p>
+    <p class="credits">Tested with Flux Editor CLI 1.8 beta 3 on Mac. Pico’s six gestures also passed offline checks with Editor and Player 1.8 beta 5 (build 31). · Revivission Studio · Made with AI assistance. <a href="${guide}README.md">Cast credits</a> · <a href="${base}generated/sample-license/">Flux sample license</a> · <a href="${repo}/discussions">Share a character</a></p>
   </div><script type="module" src="${path}library.js"></script>`
 }
 

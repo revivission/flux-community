@@ -14,7 +14,7 @@ demos/one-more-touch/
   preview.jpg
 ```
 
-Include the editable scene and a matching Player pack when available. For a show, include the editable show and explain how to start it. Choose a small still with descriptive alt text. Link to large movies or optional downloads elsewhere and explain who hosts them. Use relative links for files in the repository.
+Include the editable scene and a matching Player pack when available. For a show, include the editable show and explain how to start it. Choose a small still with descriptive alt text. Link to large movies or optional downloads elsewhere and explain who hosts them. Use relative links for files in the repository. Maintainers move reviewed demo downloads to [GitHub Releases](../publishing/README.md#host-large-downloads-on-github-releases) and update the guide links. For oversized editable scenes, see the [single-file ZIP instructions](../publishing/README.md#how-a-demo-reaches-the-project-library).
 
 ## Write for someone opening it for the first time
 

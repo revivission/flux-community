@@ -1,0 +1,35 @@
+{
+  "title": "The Second Rain",
+  "edition": "A playable terraforming film",
+  "scene": "the-second-rain.flux",
+  "pack": "the-second-rain.fluxpack",
+  "sha256": {
+    "the-second-rain.flux": "6bbe23eea56397272d4a2e98b5956411efa019e174abb6b7406a8b6fc46996da",
+    "the-second-rain.fluxpack": "aa67d8f83dec6464991de137660e53f3c699a6ab12f338aa88bbda667242d101"
+  },
+  "reference": {
+    "tool": "Flux Editor and Player CLI",
+    "version": "1.8 beta 5",
+    "build": 31,
+    "width": 640,
+    "height": 360,
+    "fps": 12,
+    "start_seconds": 0,
+    "duration_seconds": 420,
+    "frames": 5040,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 20160000,
+    "patches": 794,
+    "links": 1272
+  },
+  "change": {
+    "control": "Three worlds",
+    "from": 0,
+    "to": 1,
+    "observe_seconds": 215,
+    "expect": "Untouched and Always on appear beside Your world. Compare again at 376 seconds.",
+    "keep": "The stereo wind, rain and thunder stay in sync throughout the film.",
+    "unchanged_decoded_track": "audio",
+    "restore": 0
+  }
+}

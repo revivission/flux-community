@@ -22,6 +22,30 @@
     "gain": 1.6
   },
   {
+    "slug": "pico",
+    "name": "Pico Farad",
+    "origin": "Standing Ovation",
+    "group": "On the boards",
+    "voice": "Flash",
+    "gain": 1.6,
+    "cue": "A Flux capacitor tries to save every clap for the curtain call. One always gets away.",
+    "controls": {
+      "Flash": "Light the filament and lift the lid on a syllable.",
+      "Gaze": "Look down toward the little mark.",
+      "Lean": "Tip the whole can toward a friend.",
+      "Tap": "Lift the toe of the copper lead.",
+      "Charge": "Fill the glass with applause.",
+      "Release": "Let the claps escape in a spray of sparks."
+    },
+    "hashes": {
+      "pico.flux": "0a315c650b25e65fd36a18832ce0eb95026bd9b9115cc1840ed2d2dd8cfc2ac3",
+      "pico-practice.flux": "8f55de72a76dee1769cdccb7955f13eb2fad69233eead423e7061cd7b8d047ab",
+      "pico-practice.fluxpack": "ac276ec1315ed67465f8d1361cf2a213343b1d0610b878a506e2fd9306761b23",
+      "preview.jpg": "1edbe6d36e7f4b3d4bb0c1dc5f6b94c1f8496df66e20cfca3d09838bb92975c0",
+      "pico.webp": "800c23ab9c594d18277147bde50b11ca044012adbc9053b887ecb7d98f0d3696"
+    }
+  },
+  {
     "slug": "sneaker",
     "name": "The red sneaker",
     "origin": "Mark hits his mark",

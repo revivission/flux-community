@@ -6,7 +6,10 @@ import operator
 import os
 import plistlib
 import re
+import stat
 import sys
+import zipfile
+import zlib
 from fractions import Fraction
 from functools import lru_cache
 from pathlib import Path
@@ -209,6 +212,18 @@ def graphs(path):
     if path.suffix.lower() == ".fluxpack":
         with path.open("rb") as stream:
             yield plistlib.load(stream)["graph"]
+    elif path.name.lower().endswith(".flux.zip"):
+        # Read the one scene in memory. Never unpack contributor files on disk.
+        with zipfile.ZipFile(path) as archive:
+            if archive.namelist() != [path.stem]:
+                raise ValueError(f"Expected only {path.stem}")
+            member = archive.infolist()[0]
+            if (member.orig_filename != path.stem or
+                    stat.S_IFMT(member.external_attr >> 16) not in (0, stat.S_IFREG) or
+                    member.compress_type not in (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED) or
+                    member.flag_bits & 1 or member.file_size > 256 * 1024 * 1024):
+                raise ValueError("Expected one regular, unencrypted Flux scene up to 256 MiB")
+            yield json.loads(archive.read(member))
     elif path.suffix.lower() == ".fluxshow":
         for cue in json.loads(path.read_bytes())["cues"]:
             yield cue["graph"]
@@ -271,7 +286,7 @@ def documents(root):
     if root.is_dir():
         for child in sorted(root.iterdir()):
             yield from documents(child)
-    elif root.suffix.lower() in (".flux", ".fluxpack", ".fluxshow"):
+    elif root.name.lower().endswith((".flux", ".flux.zip", ".fluxpack", ".fluxshow")):
         if not root.is_file():
             raise ValueError(f"Expected regular file: {root}")
         yield root
@@ -297,7 +312,7 @@ def main():
                             errors += 1
                             report("error", path, f"{title}: {problem} {GUIDE}")
         except (OSError, ValueError, TypeError, KeyError, IndexError, OverflowError,
-                RecursionError, plistlib.InvalidFileException) as error:
+                RecursionError, plistlib.InvalidFileException, zipfile.BadZipFile, zlib.error, EOFError) as error:
             errors += 1
             report("error", path, f"Cannot check project: {error}")
     print(f"Audio cue timing: {files} documents, {checked} trigger paths, {starts} starts, "

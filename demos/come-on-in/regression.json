@@ -1,0 +1,36 @@
+{
+  "title": "Come On In",
+  "edition": "Teamwork with AI, Git and GitHub",
+  "scene": "come-on-in.flux",
+  "pack": "come-on-in.fluxpack",
+  "sha256": {
+    "come-on-in.flux": "0ac06c46f2c6e3350c302d45eec2d31ce410ad86545bf9532637a2752656d952",
+    "come-on-in.fluxpack": "fd6534e7e5e6ac8c04f5da25f8b3c471cd7e4d711262aa85e0942b9794a84c0b"
+  },
+  "reference": {
+    "tool": "Flux Editor and Player CLIs",
+    "version": "1.8 beta 5",
+    "build": 31,
+    "width": 640,
+    "height": 360,
+    "fps": 10,
+    "start_seconds": 1,
+    "duration_seconds": 317,
+    "frames": 3170,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 15216000,
+    "patches": 1705,
+    "links": 2224,
+    "input": "Press Play lesson at 1 second. The reference spans the 317 seconds from this tap."
+  },
+  "change": {
+    "control": "Narration",
+    "from": 0.85,
+    "to": 0,
+    "observe_seconds": 3,
+    "expect": "The spoken invitation is silent.",
+    "keep": "The same duck swims in and the invitation is captioned.",
+    "unchanged_decoded_track": "picture",
+    "restore": 0.85
+  }
+}

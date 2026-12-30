@@ -8,11 +8,11 @@ Two knitters are making baby mittens. One asks for a nanosecond of yarn. Where s
 
 Includes a brief flash of light and a sharp snip. The scene plays offline on a Mac with Flux. All media are embedded. We played the full scene with Dialogue on and off in Flux Editor and Player [1.8 beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) (build 22) on one Mac. We also rendered both versions with the Flux Editor 1.8 beta 3 command-line tool (build 25).
 
-[Player pack · 16.0 MiB](could-you-hold-this-end.fluxpack) · [Editable scene · 21.8 MiB](could-you-hold-this-end.flux)
+[Player pack · 16.0 MiB](https://github.com/revivission/flux-community/releases/download/library-2/could-you-hold-this-end.fluxpack) · [Editable scene · 21.8 MiB](https://github.com/revivission/flux-community/releases/download/library-2/could-you-hold-this-end.flux)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Listen to the question about the mittens, then watch the scissors. When the second cup arrives, look at the ruler between the cups.
 

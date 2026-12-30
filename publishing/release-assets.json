@@ -18,5 +18,155 @@
     "path": "files/Flux-examples.zip",
     "tag": "library-1",
     "sha256": "d576f1af22fed5921a90dca3c92439cca624850f0517f109b938c9a3644b50f3"
+  },
+  {
+    "path": "projects/a-light-in-every-window/a-light-in-every-window.flux",
+    "tag": "library-2",
+    "sha256": "447d0910f5885fc3479f5ba3c35149cbb03e6828d34d3ed86d9b36da430b7817"
+  },
+  {
+    "path": "projects/a-light-in-every-window/a-light-in-every-window.fluxpack",
+    "tag": "library-2",
+    "sha256": "8e9c6ef3197ccfc8b35ad2129c65a8ff987bed17f877db6a67a9790fd023e73f"
+  },
+  {
+    "path": "projects/billboard-marketing/billboard-marketing.flux",
+    "tag": "library-2",
+    "sha256": "f43abef0f7583d44bb75f43590309ef7fdbe716acbb8ba4a0aa762db132b3c3e"
+  },
+  {
+    "path": "projects/billboard-marketing/billboard-marketing.fluxpack",
+    "tag": "library-2",
+    "sha256": "971908d6f24bed671f735251b1f304f39a43fc3bbb2f87651d6c95c31bc9908a"
+  },
+  {
+    "path": "projects/carol-of-the-bells/carol-of-the-bells.flux",
+    "tag": "library-2",
+    "sha256": "00d3224dd385c482a173e4c6da173f00f26f9b145331a20cf8527621a2df1822"
+  },
+  {
+    "path": "projects/carol-of-the-bells/carol-of-the-bells.fluxpack",
+    "tag": "library-2",
+    "sha256": "c625f4064a7720cb05c80201cf0af07fcbd4a96d0365ed4001e2562b2b227671"
+  },
+  {
+    "path": "projects/come-on-in/come-on-in.flux",
+    "tag": "library-2",
+    "sha256": "0ac06c46f2c6e3350c302d45eec2d31ce410ad86545bf9532637a2752656d952"
+  },
+  {
+    "path": "projects/come-on-in/come-on-in.fluxpack",
+    "tag": "library-2",
+    "sha256": "fd6534e7e5e6ac8c04f5da25f8b3c471cd7e4d711262aa85e0942b9794a84c0b"
+  },
+  {
+    "path": "projects/could-you-hold-this-end/could-you-hold-this-end.flux",
+    "tag": "library-2",
+    "sha256": "9c2851b7e77ccfc269d9ee34692530050642e6f1266325a434a1259da48a096a"
+  },
+  {
+    "path": "projects/could-you-hold-this-end/could-you-hold-this-end.fluxpack",
+    "tag": "library-2",
+    "sha256": "2cfd570d5d7d784c57118433b03c18f678b665e1141b73ded01cf2723cc2b317"
+  },
+  {
+    "path": "projects/exactly-one/exactly-one.flux",
+    "tag": "library-2",
+    "sha256": "9851eeed776d734079a52961b3177d91f89926402b241c7f74349eb92d56ae7b"
+  },
+  {
+    "path": "projects/exactly-one/exactly-one.fluxpack",
+    "tag": "library-2",
+    "sha256": "de91783234c62df88acef14994f6c475b57f51074e033ab279d13574bed8fab0"
+  },
+  {
+    "path": "projects/next-word/next-word.flux.zip",
+    "tag": "library-2",
+    "sha256": "b3a08fc0d18446d7d77d8156e47389083c2d663621da18c2f5638ead4a24af70"
+  },
+  {
+    "path": "projects/next-word/next-word.fluxpack",
+    "tag": "library-2",
+    "sha256": "79e5bb0c3101a33428318cf6084e081cf8803798b63a7b1516a66b922d1061ba"
+  },
+  {
+    "path": "projects/one-more-touch/one-more-touch.flux",
+    "tag": "library-2",
+    "sha256": "1fb696c8e7e884b9076d9d1cf5855e27b9b3db4cc8ace75d8eaf1448138f662e"
+  },
+  {
+    "path": "projects/one-more-touch/one-more-touch.fluxpack",
+    "tag": "library-2",
+    "sha256": "8ecd698286f1478194ed5af64e250e5f1e55e528d591607549ca6ffc88cdfe2b"
+  },
+  {
+    "path": "projects/the-callback/the-callback.flux",
+    "tag": "library-2",
+    "sha256": "7c8531e63afce8a2f4fbfc2d139c8c6d525098a450823796558f736938722380"
+  },
+  {
+    "path": "projects/the-callback/the-callback.fluxpack",
+    "tag": "library-2",
+    "sha256": "f90a32720b5213d1bb0aa0ee9dc7f2747e4d58efdbcab33c1729a222f80a71dd"
+  },
+  {
+    "path": "projects/the-callback-voice/the-callback-voice.flux",
+    "tag": "library-2",
+    "sha256": "dd1d3de4fe10a00977c40eb3817c689c0f58dbb69e8a131cd92d18c6a01a4915"
+  },
+  {
+    "path": "projects/the-callback-voice/the-callback-voice.fluxpack",
+    "tag": "library-2",
+    "sha256": "89c45272e1eb911389376a0556376ad8a7b77d57158731805badb2237666fba5"
+  },
+  {
+    "path": "projects/the-last-spark-of-the-year/the-last-spark-of-the-year.flux",
+    "tag": "library-2",
+    "sha256": "56dbb5610d9f58c797ad225d5f4468c3e8332fec5dd4ac728f7c848d992b302a"
+  },
+  {
+    "path": "projects/the-last-spark-of-the-year/the-last-spark-of-the-year.fluxpack",
+    "tag": "library-2",
+    "sha256": "fbd9eaa74ec7b69458e4c2387365702680e124a121a66ed4d4d36ff5359ad23c"
+  },
+  {
+    "path": "projects/the-quiet-year/the-quiet-year.flux",
+    "tag": "library-2",
+    "sha256": "8c715efb3a17523d2c34015a07eef89e9bc1717b5de9472f6308a35de663aaef"
+  },
+  {
+    "path": "projects/the-quiet-year/the-quiet-year.fluxpack",
+    "tag": "library-2",
+    "sha256": "5933448786acd2a00635914bc3285e8d7cbfbe19244d373fa7843c94549874b1"
+  },
+  {
+    "path": "projects/the-raven/the-raven.flux",
+    "tag": "library-2",
+    "sha256": "50c6a62321377450fbf84ecd08c853657a339fa86d0f5c462683a9f0d53ba0f0"
+  },
+  {
+    "path": "projects/the-raven/the-raven.fluxpack",
+    "tag": "library-2",
+    "sha256": "727469e01bd7987c75bea090e546caa5d4c757169e77d5ed74272e4aa27eb522"
+  },
+  {
+    "path": "projects/the-second-rain/the-second-rain.flux",
+    "tag": "library-2",
+    "sha256": "6bbe23eea56397272d4a2e98b5956411efa019e174abb6b7406a8b6fc46996da"
+  },
+  {
+    "path": "projects/the-second-rain/the-second-rain.fluxpack",
+    "tag": "library-2",
+    "sha256": "aa67d8f83dec6464991de137660e53f3c699a6ab12f338aa88bbda667242d101"
+  },
+  {
+    "path": "projects/turing-machine/turing-machine.flux",
+    "tag": "library-2",
+    "sha256": "552789ed2739e53e4e9f907bfbbe1e2ac6cc40bb3d55f62957beb5c68523929a"
+  },
+  {
+    "path": "projects/turing-machine/turing-machine.fluxpack",
+    "tag": "library-2",
+    "sha256": "f2fe11ca92600680d512828a1f3a3c5913a25da071b29901286f28a504bf4554"
   }
 ]
