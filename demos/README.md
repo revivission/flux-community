@@ -100,6 +100,18 @@ Includes a sudden low voice and a small flash of red light. Checked with the Flu
 
 [Try the visitor’s answer →](the-raven/README.md)
 
+## [The Raven (Revisited)](the-raven-revisited/README.md)
+
+[![A reader and the pale figure of Lenore reach across a lamp. A raven perches on the white bust above the doorway.](the-raven-revisited/preview.jpg)](the-raven-revisited/README.md)
+
+The whole poem unfolds on sliding panes of painted glass. Watch the space between two hands as the raven gives its fifth reply.
+
+**Poetry in painted glass** · 10 min 23 sec · Stereo · Offline
+
+Grief, sudden knocks and a raised voice. Tested with Flux Player and the Flux Editor 1.8 beta 3 CLI (build 29).
+
+[Step into the chamber →](the-raven-revisited/README.md)
+
 ## [Carol of the Bells](carol-of-the-bells/README.md)
 
 [![Four bronze bells hang above snowy rooftops. A bright strike catches the rim of the bell on the right.](carol-of-the-bells/preview.jpg)](carol-of-the-bells/README.md)
