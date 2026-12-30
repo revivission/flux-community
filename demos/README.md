@@ -40,6 +40,18 @@ Tested with the Flux Editor 1.8 beta 3 CLI (build 29). Start at low volume.
 
 [Watch and try the Voice inputs →](the-callback-voice/README.md)
 
+## [Exactly One · The neural network](exactly-one/README.md)
+
+[![A glowing lamp sits between a pair of hidden neurons and a four-row test panel.](exactly-one/preview.jpg)](exactly-one/README.md)
+
+Teach a lamp to light for either switch alone. Train one connection, then find out what the other one learned.
+
+**Interactive lesson** · 2:21, then an open lab · One pointer · Stereo · Offline
+
+Rendered with Flux Editor 1.8 beta 3 tools (build 29). Public beta 5 (build 31) is untested.
+
+[Follow the signals or teach the network →](exactly-one/README.md)
+
 ## [Mark’s audition](marks-audition/README.md)
 
 [![A sweater stretches one sleeve across a stage toward a red phone. A yellow tape X lifts a corner.](marks-audition/preview.jpg)](marks-audition/README.md)
