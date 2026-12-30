@@ -2,7 +2,7 @@
 
 **Four readings · 10 seconds · Stereo** · [All demos](../README.md)
 
-Eight actors want one solo. None of them has a mouth. Watch the 3:25 film, then try four of the character patches in a 10-second audition.
+Eight actors want one solo. None of them has a mouth. Watch the 3:25 film, try four readings in ten seconds or open any of the eight production scenes in Flux Editor.
 
 ![A sweater, fan, lamp and phone stand above a red accordion, a steaming kettle, a camera and a toaster on a theater stage.](preview.jpg)
 
@@ -12,7 +12,7 @@ The lamp pulses, a phone rings and voices overlap. Start at low volume. The scen
 
 [Player pack · 2.8 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-callback-voice.fluxpack) · [Editable scene · 4.0 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-callback-voice.flux) · [The original audition](../the-callback/README.md)
 
-Flux Community hosts both complete screenings. The films share one soundtrack. In the comparison, the original is on the left and the Voice remake is on the right. The downloads contain the four “Pick me” readings, with the director and room effects set aside.
+Flux Community hosts both complete screenings. The films share one soundtrack. In the comparison, the original is on the left and the Voice remake is on the right. The short exercise contains the four “Pick me” readings, with the director and room effects set aside.
 
 ## First play
 
@@ -21,6 +21,8 @@ Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** 
 Four actors say “Pick me.” Follow the collar, the paper pleats, the light on the floor and the receiver. Can you tell who is talking with the sound off?
 
 **Compare the films.** At **0:21**, the sweater tugs on the receiver. The phone tips toward the sweater in the remake. At **2:53**, the argument over the solo begins. At **3:12**, watch the lamp as all eight voices overlap. The other seven actors fall silent just in time for its last line.
+
+**Edit the production.** [Choose one of the eight scenes](https://github.com/revivission/flux-community/tree/main/demos/the-callback-voice/scenes). Each file opens on its own in Flux Editor, with the actors and recordings inside. Try **The Solo** at 20 seconds to follow the lamp through the argument. The scene guide gives a different moment to try in every file.
 
 ## Change one thing
 

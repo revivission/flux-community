@@ -34,7 +34,7 @@ The desk lamp brightens in short bursts. Tested in Flux Editor and Player 1.8 be
 
 Can you follow the lamp when all eight actors talk at once? Watch the remake, compare it with the original, then give four character patches their own lines.
 
-**Character patches** · 3:25 film and comparison with captions · 10-second offline stereo exercise for Mac
+**Character patches** · 3:25 film and comparison with captions · 10-second offline stereo exercise · [Eight editable production scenes for Mac](the-callback-voice/scenes/README.md)
 
 Tested with the Flux Editor 1.8 beta 3 CLI (build 29). Start at low volume.
 
