@@ -8,9 +8,9 @@
     "come-on-in.fluxpack": "fd6534e7e5e6ac8c04f5da25f8b3c471cd7e4d711262aa85e0942b9794a84c0b"
   },
   "reference": {
-    "tool": "Flux Editor CLI",
-    "version": "1.8 beta 3",
-    "build": 29,
+    "tool": "Flux Editor and Player CLIs",
+    "version": "1.8 beta 5",
+    "build": 31,
     "width": 640,
     "height": 360,
     "fps": 10,

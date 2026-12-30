@@ -4,9 +4,9 @@ You and the Mimic take turns shaping the same piece of clay. Your strokes are am
 
 **Tested on Flux 1.8 beta 3 (build 25).** Compatibility with [public beta 2 (build 22)](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) is unverified. Use a mouse or trackpad. The scene is silent, runs offline and needs no camera, microphone or extra media.
 
-[Player pack](one-more-touch.fluxpack) · [Editable scene](one-more-touch.flux) · [All demos](../README.md)
+[Player pack](https://github.com/revivission/flux-community/releases/download/library-2/one-more-touch.fluxpack) · [Editable scene](https://github.com/revivission/flux-community/releases/download/library-2/one-more-touch.flux) · [All demos](../README.md)
 
-On GitHub, open a file link and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor.
+Open the pack in Flux Player or a copy of the scene in Flux Editor.
 
 ## Your first turn
 

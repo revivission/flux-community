@@ -1,24 +1,22 @@
 # The Next Word · How an LLM works
 
-**Inside the Machine · 03** · [All demos](../README.md)
+**[Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) · 03** · [All demos](../README.md)
 
 “In the cave the bat …” What word came to mind? Swap *cave* for *stadium* and watch the same network change its mind.
 
 ![In the park the bat … The model gives flew 55%, hit 23% and broke 19%.](preview.jpg)
 
-[Play in Flux Player](next-word.fluxpack) · [Download the editable scene (ZIP)](next-word.flux.zip)
+Small dots move along the connections and a lamp lights up. Start with the volume low for narration and soft clicks. The scene plays offline on a Mac with Flux. All media are embedded. Use a mouse or trackpad. No camera, microphone, model download or paid service is required. The recording needs reader build 26 or later. We tested the scene and reopened pack with the Flux Editor and Player command-line tools in 1.8 beta 5 (build 31). Live app playback and speaker output remain unverified.
 
-## Before opening
+[Play in Flux Player](https://github.com/revivission/flux-community/releases/download/library-2/next-word.fluxpack) · [Download the editable scene (ZIP)](https://github.com/revivission/flux-community/releases/download/library-2/next-word.flux.zip)
 
-Choose **Download raw file** on GitHub. Open the pack in Flux Player on a Mac. To edit, unzip the archive and open a copy of `next-word.flux` in Flux Editor. Choose Play mode. Both editions contain the same network and embedded voice.
+## First play
 
-Use one pointer. Start with the volume low for narration and soft clicks. Small dots move along the connections and a lamp lights up. Playback is offline. No camera, microphone, model download or paid service is needed.
+Open the pack directly in Flux Player. To edit, unzip the archive and open a copy of `next-word.flux` in Flux Editor’s **Play** mode. Choose **Sound → Enable audio**, then **Play the lesson**.
 
-Tested with the Flux Editor 1.8 beta 3 command-line tools on Mac (build 29). The recording requires build 26 or later. Live Editor and Player interaction and public beta 5 (build 31) are untested.
+Guess the next word in “In the cave the bat …” and see how the model ranks your guess. What happens if you move the bat to a stadium?
 
-## First minute
-
-Choose **Sound → Enable audio** before pressing **Play the lesson**. Guess the next word, then see how the lamp from the neural network lesson connects to training on text. The controls appear at 4:30. Press **Setting** once to try the attic, then **Top choice**. Try **Again** and **Sample**. Did you get the same word?
+The controls appear at 4:30. Press **Setting** once to try the attic, then **Top choice**. Try **Again** and **Sample**. Did you get the same word?
 
 **Open the lab** starts immediately in the cave. Press **Reset** for the original prompt, temperature and sequence of draws. **⌘P** pauses or resumes. **⌘R** returns to the menu.
 
@@ -30,6 +28,14 @@ Choose **Sound → Enable audio** before pressing **Play the lesson**. Guess the
 
 This miniature transformer learned from 152 short sentences, counting repeats. The mint bars show how much attention the last position gives each of five tokens. The model computes all 24 next-token probabilities in Flux. You see the top three, rounded. **Top choice** takes the favorite. **Sample** draws from the full distribution. Each new token becomes part of the next input. A period or four tokens ends the run.
 
-Tap any input card to cycle its word and clear the output. Try a sentence the model never saw. The training sequence replays measurements from the original training run. The meeting reminder illustrates what a larger model can do.
+The training sequence replays measurements from the original training run. The meeting reminder illustrates what a larger model can do.
+
+To tell the story yourself, press **⌘R**, turn **Narration** from **1** to **0** and play the lesson again. The same prompt appears. Set **Narration** back to **1** to hear the voice again.
+
+## Make it yours
+
+Tap a word on any of the five input cards to change it. Try to make “hit” outrank “flew” by changing just one word. What happens to the attention bars under the cards?
+
+[Regression case](regression.json)
 
 **Credits and reuse** · Revivission Studio created this sample with AI assistance. The artwork and control sounds are native Flux graphics and synthesis. Savannah is a stock [Zonos3-Mini](https://github.com/Zyphra/ZONOS3-Mini) voice. You can use, remix and share the sample under **Help → Sample License** in Flux.

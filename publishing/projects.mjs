@@ -1,8 +1,13 @@
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { stageShow } from './shows.mjs'
 import { renderProjects } from './project-pages.mjs'
+
+// Filtered cards and metadata are plain text, even when the guide uses Markdown.
+const plain = source => source.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+  .replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|`([^`\n]+)`/g, '$1$2$3')
 
 // A regression case opts a demo into the library. Keep the contributor's
 // warnings, instructions and credits together with the exact tested files.
@@ -13,7 +18,8 @@ function project(dir, slug, output, revision) {
     return readFileSync(path)
   }
   const { title, scene, pack, sha256, reference, change, screening } = JSON.parse(read('regression.json'))
-  if (scene !== slug + '.flux' || pack !== slug + '.fluxpack' || !change?.control || !change.expect ||
+  if (![slug + '.flux', slug + '.flux.zip'].includes(scene) || pack !== slug + '.fluxpack' ||
+      !change?.control || !change.expect ||
       !reference?.version || !Number.isInteger(reference.build) ||
       !Number.isFinite(reference.duration_seconds) || reference.duration_seconds <= 0)
     throw new Error(`Invalid regression case for ${slug}`)
@@ -58,17 +64,27 @@ function project(dir, slug, output, revision) {
       throw new Error(`Expected WebVTT for ${slug}/${name}`)
     if (createHash('sha256').update(bytes).digest('hex') !== sha256[name])
       throw new Error(`Download does not match regression.json: ${name}`)
+    // Oversized scenes may ship as a single-file ZIP. Inspect the member
+    // list only, never extract a contributor's archive into the site.
+    if (name.endsWith('.zip')) {
+      const members = execFileSync('unzip', ['-Z1', join(dir, name)], { encoding: 'utf8', maxBuffer: 4096 })
+      if (members !== slug + '.flux\n') throw new Error(`Expected only ${slug}.flux in ${name}`)
+    }
     writeFileSync(join(target, name), bytes)
   }
 
   const show = stageShow(dir, slug, target)
+  const seconds = reference.duration_seconds
+  const duration = seconds >= 60 && Number.isInteger(seconds)
+    ? Math.floor(seconds / 60) + ' min' + (seconds % 60 ? ' ' + (seconds % 60) + ' sec' : '')
+    : seconds + ' seconds'
   const [warning, versions] = notice.split(' The scene plays offline on a Mac with Flux. All media are embedded.')
   return {
-    slug, title, description, alt, revision, show, screening,
+    slug, title, description: plain(description), alt, revision, show, screening, scene,
     short: show ? section('Quick edit').split('\n\n')[0] : undefined,
     requirements: `${show ? show.cues.length + ' cues · Flux Editor' : reference.duration_seconds + ' seconds'} · Stereo · Offline on Mac. ${warning} ${show ? 'Short scene tested' : 'Tested'} with Flux ${reference.version} CLI (build ${reference.build}).`,
-    demo: play.split('\n\n')[1] ?? description,
-    experiment,
+    demo: plain(play.split('\n\n')[1] ?? description),
+    experiment: plain(experiment),
     play,
     change: changeText + '\n\n' + experiment,
     credits: [versions?.trim().replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'), credits].filter(Boolean).join('\n\n'),

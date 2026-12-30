@@ -8,11 +8,11 @@ Wick repairs lights. Her sister drives the midnight train. They have a way of sa
 
 Includes two brief, bright signals against a dark scene. The scene plays offline on a Mac with Flux. All media are embedded. We tested the Editor command-line renderer in Flux 1.8 beta 3 (build 25). Live Editor and Player behavior and [public beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) compatibility are still open for testing.
 
-[Player pack · 10.2 MiB](the-last-spark-of-the-year.fluxpack) · [Editable scene · 13.6 MiB](the-last-spark-of-the-year.flux)
+[Player pack · 10.2 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-last-spark-of-the-year.fluxpack) · [Editable scene · 13.6 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-last-spark-of-the-year.flux)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Watch the dark space to the right of the porch around nine seconds. Then watch the light closer to home around twelve seconds.
 

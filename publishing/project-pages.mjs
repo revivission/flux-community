@@ -7,6 +7,10 @@ const repo = 'https://github.com/revivission/flux-community'
 const path = p => base + 'library/' + p.slug + '/'
 const files = p => base + 'projects/' + p.slug + '/'
 const attr = (node, key) => node.attrs?.find(a => a.name === key)?.value
+const series = ['turing-machine', 'exactly-one', 'next-word']
+const seriesStyle = `<link rel="stylesheet" href="${base}library/inside-the-machine.css">`
+const number = p => String(series.indexOf(p.slug) + 1).padStart(2, '0')
+const shortTitle = p => p.title.split(' · ')[0]
 
 function* elements(node) {
   if (node.tagName) yield node
@@ -39,15 +43,50 @@ function preview(root, p) {
   set(image, 'alt', p.alt)
 }
 
-function card(template, p) {
+function card(template, p, lesson = false) {
   const article = one(parseFragment(template), 'article')
   set(article, 'data-demo', p.demo)
   set(article, 'data-experiment', p.experiment)
   set(one(article, 'a', 'class', 'entry'), 'href', path(p))
   preview(article, p)
-  text(one(article, 'h2'), p.title)
+  const title = one(article, 'h2')
+  if (lesson) {
+    const label = one(parseFragment('<span class="lesson-number"></span>'), 'span')
+    text(label, [number(p), ...p.title.split(' · ').slice(1)].join(' · '))
+    const name = one(parseFragment('<h3></h3>'), 'h3')
+    text(name, shortTitle(p))
+    dom.insertBefore(title.parentNode, label, title)
+    dom.insertBefore(title.parentNode, name, title)
+    dom.detachNode(title)
+  } else text(title, p.title)
   text(one(article, 'p'), p.description)
   return serializeOuter(article)
+}
+
+// Keep the actual filterable cards together. A partial collection falls back
+// to the normal alphabetical list, with no links to unavailable lessons.
+function seriesFeature(template, lessons) {
+  return `<section id="inside-the-machine" aria-labelledby="machine-title">
+    <h2 id="machine-title">Inside the Machine</h2>
+    <p>Change a rule, teach a network and predict the next word. Start with a narrated lesson or jump straight into the lab.</p>
+    <div class="lessons">${lessons.map(p => card(template, p, true)).join('')}</div>
+  </section>`
+}
+
+function seriesNav(lessons, current) {
+  const nav = one(parseFragment(`<nav class="machine-nav" aria-label="Inside the Machine lessons">
+    <a href="${base}library/#inside-the-machine">Inside the Machine</a>
+    <ol data-pagefind-ignore></ol>
+  </nav>`), 'nav')
+  for (const lesson of lessons) {
+    const item = one(parseFragment('<li><a href=""></a></li>'), 'li')
+    const link = one(item, 'a')
+    set(link, 'href', path(lesson))
+    if (lesson === current) link.attrs.push({ name: 'aria-current', value: 'page' })
+    text(link, number(lesson) + ' · ' + shortTitle(lesson))
+    dom.appendChild(one(nav, 'ol'), item)
+  }
+  return nav
 }
 
 // Limit project notes to text, simple emphasis, numbered steps and HTTPS citations.
@@ -55,6 +94,7 @@ function notes(source) {
   const safe = source.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
     .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
     .replace(/\*([^*\n]+)\*/g, '<em>$1</em>')
+    .replace(/`([^`\n]+)`/g, '<code>$1</code>')
     .replace(/\[([^\]\n]+)\]\((https:\/\/[a-z0-9.-]+\/[\w./~-]*)\)/gi, '<a href="$2">$1</a>')
   const html = safe.trim().split(/\n\s*\n/).map(block => {
     const lines = block.split('\n')
@@ -90,7 +130,7 @@ function addShowDownload(copy, p) {
   text(label, p.short)
   const group = one(parseFragment(serializeOuter(buttons)), 'div', 'class', 'downloads')
   group.childNodes = []
-  const editable = one(buttons, 'a', 'download', p.slug + '.flux')
+  const editable = one(buttons, 'a', 'download', p.scene)
   dom.detachNode(pack)
   dom.detachNode(editable)
   dom.appendChild(group, pack)
@@ -153,7 +193,7 @@ function screening(feature, p) {
   wrapper.attrs.find(a => a.name === 'class').value += ' with-screening'
 }
 
-function detail(template, p) {
+function detail(template, p, lessons) {
   const page = parse(template)
   const url = 'https://revivission.github.io' + path(p)
   text(one(page, 'title'), p.title + ' | Revivission Flux')
@@ -172,16 +212,27 @@ function detail(template, p) {
   text(one(copy, 'span'), p.requirements)
   for (const ext of ['.flux', '.fluxpack']) {
     const link = one(copy, 'a', 'download', 'one-more-touch' + ext)
-    set(link, 'download', p.slug + ext)
-    set(link, 'href', files(p) + p.slug + ext)
+    const name = ext === '.flux' ? p.scene : p.slug + ext
+    set(link, 'download', name)
+    set(link, 'href', files(p) + name)
+    if (name.endsWith('.zip')) text(one(link, 'small'), '.flux.zip')
   }
   if (p.show) addShowDownload(copy, p)
+  if (p.scene.endsWith('.zip')) {
+    const hint = one(parseFragment(serializeOuter(one(copy, 'span'))), 'span')
+    text(hint, 'Unzip the scene before opening it in Flux Editor. The Player pack opens directly.')
+    dom.appendChild(copy, hint)
+  }
   if (p.screening) {
     screening(feature, p)
     const style = parseFragment(`<link rel="stylesheet" href="${files(p)}screening.css">`).childNodes[0]
     dom.appendChild(one(page, 'head'), style)
   }
   set(one(feature, 'a', 'class', 'source'), 'href', `${repo}/tree/${p.revision}/demos/${p.slug}`)
+  if (lessons.includes(p)) {
+    dom.appendChild(one(page, 'head'), parseFragment(seriesStyle).childNodes[0])
+    dom.appendChild(feature, seriesNav(lessons, p))
+  }
 
   const heading = id => one(body, 'h2', 'id', id).parentNode
   const credit = one(body, 'h3', 'id', 'tested-versions-and-credits').parentNode
@@ -209,6 +260,8 @@ export function renderProjects(output, projects) {
   const source = node => html.slice(node.sourceCodeLocation.startOffset, node.sourceCodeLocation.endOffset)
   const page = readFileSync(join(library, 'one-more-touch/index.html'), 'utf8')
   const cards = articles.map(node => ({ title: one(node, 'h2').childNodes[0].value, html: source(node) }))
+  const sequence = series.map(slug => projects.find(p => p.slug === slug))
+  const lessons = sequence.every(Boolean) ? sequence : []
 
   for (const p of projects) {
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug) || !/^[a-f0-9]{40}$/.test(p.revision))
@@ -219,11 +272,16 @@ export function renderProjects(output, projects) {
       for (const name of ['screening.js', 'screening.css'])
         writeFileSync(join(output, 'projects', p.slug, name), readFileSync(join(import.meta.dirname, name)))
     }
-    writeFileSync(join(dir, 'index.html'), detail(page, p))
-    cards.push({ title: p.title, html: card(source(template), p) })
+    writeFileSync(join(dir, 'index.html'), detail(page, p, lessons))
+    if (!lessons.includes(p)) cards.push({ title: p.title, html: card(source(template), p) })
   }
   cards.sort((a, b) => a.title.localeCompare(b.title, 'en'))
   const start = articles[0].sourceCodeLocation.startOffset
   const end = articles.at(-1).sourceCodeLocation.endOffset
-  writeFileSync(index, html.slice(0, start) + cards.map(c => c.html).join('') + html.slice(end))
+  let prefix = html.slice(0, start)
+  if (lessons.length) {
+    writeFileSync(join(library, 'inside-the-machine.css'), readFileSync(join(import.meta.dirname, 'inside-the-machine.css')))
+    prefix = prefix.replace('</head>', seriesStyle + '</head>') + seriesFeature(source(template), lessons)
+  }
+  writeFileSync(index, prefix + cards.map(c => c.html).join('') + html.slice(end))
 }

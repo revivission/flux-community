@@ -45,7 +45,7 @@ Click a scene name and choose **Download raw file** for a single editable scene.
 
 Try Rain+ in 20 seconds
 
-[Player pack · 9.9 MiB](billboard-marketing.fluxpack) · [Editable scene · 13.2 MiB](billboard-marketing.flux)
+[Player pack · 9.9 MiB](https://github.com/revivission/flux-community/releases/download/library-2/billboard-marketing.fluxpack) · [Editable scene · 13.2 MiB](https://github.com/revivission/flux-community/releases/download/library-2/billboard-marketing.flux)
 
 ## Change one thing
 

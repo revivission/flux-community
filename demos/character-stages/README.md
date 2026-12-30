@@ -1,6 +1,6 @@
 # Mark hits his mark
 
-**A ten-second silent film and a cast you can direct** · [Open the film in Editor](character-stages.flux) · [Play the film in Player](character-stages.fluxpack) · [Make a character from base patches](guide.md)
+**A ten-second silent film and a cast you can direct** · [Open the film in Editor](https://github.com/revivission/flux-community/releases/download/library-2/character-stages.flux) · [Play the film in Player](https://github.com/revivission/flux-community/releases/download/library-2/character-stages.fluxpack) · [Make a character from base patches](guide.md)
 
 A nervous sneaker misses the yellow X. The X has a plan.
 
@@ -10,7 +10,7 @@ Flux 1.8 beta 3, build 29 for Mac. All files work offline and are silent. No cam
 
 ## First play
 
-Download the file with GitHub’s **Download raw file** button. Open the film, press **⌘R** and watch the corner farthest from the shoe. **⌘P** pauses or resumes. Watch the first time before trying the sliders.
+Open the film, press **⌘R** and watch the corner farthest from the shoe. **⌘P** pauses or resumes. Watch the first time before trying the sliders.
 
 ## Change one thing
 
@@ -18,7 +18,7 @@ Restart, then take **Bow size** from 1 to 0 before the eight-second mark. The en
 
 ## Make it yours
 
-[Give two copies different expressions in Editor](duet/duet.flux) or [try it in Player](duet/duet.fluxpack). Raise **Left look** from 0.67 to 1. Only the left copy should change. Bring it back down and let the right one answer.
+[Give two copies different expressions in Editor](https://github.com/revivission/flux-community/releases/download/library-2/duet.flux) or [try it in Player](https://github.com/revivission/flux-community/releases/download/library-2/duet.fluxpack). Raise **Left look** from 0.67 to 1. Only the left copy should change. Bring it back down and let the right one answer.
 
 Pick any actor below. The three files serve different purposes.
 
@@ -35,6 +35,10 @@ See **Help → Sample License** in Flux for remix and sharing terms. You can per
 The build 29 Editor CLI inspected the actor graphs and rendered the exercises. Each performer responded to independent control tests. The film ran in Player and the two-copy exercise ran in Editor. Other exercises were checked offline. Earlier versions and live playback of each individual pack are unverified. [Share a performance](https://github.com/revivission/flux-community/discussions) or [report a problem](https://github.com/revivission/flux-community/issues/new?template=bug.yml).
 
 ## On the boards
+
+[Try Pico Farad](https://revivission.github.io/flux-community/characters/#actor-pico) beside [Mark](https://revivission.github.io/flux-community/characters/#actor-mark). Bring **Perform** down to 0, raise **Charge** and then try **Release**. For speech, download the library patch and connect **Voice** with **Flash** at 0.
+
+Pico’s six-second rehearsal and all six gestures matched in offline checks with the Flux Editor and Player 1.8 beta 5 command-line tools (build 31). A test tone lit the filament, then it settled back to rest. With **Voice** disconnected, the picture matched the original. **Through** preserved the stereo signal.
 
 | Actor | Try this | Files |
 | --- | --- | --- |

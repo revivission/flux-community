@@ -8,11 +8,11 @@ Watch the hammer meet bronze before the tower comes into view. Can you separate 
 
 Repeated bright flashes coincide with bell strikes. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. We tested the Editor command-line renderer in Flux 1.8 beta 3 (build 25). Live Editor and Player behavior and [public beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) compatibility are still open for testing.
 
-[Player pack · 18.1 MiB](carol-of-the-bells.fluxpack) · [Editable scene · 24.2 MiB](carol-of-the-bells.flux)
+[Player pack · 18.1 MiB](https://github.com/revivission/flux-community/releases/download/library-2/carol-of-the-bells.fluxpack) · [Editable scene · 24.2 MiB](https://github.com/revivission/flux-community/releases/download/library-2/carol-of-the-bells.flux)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Watch the very first impact. Then follow the light to the right as the view opens to reveal four bells. The fourth pitch arrives around ten seconds.
 

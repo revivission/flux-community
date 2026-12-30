@@ -1,0 +1,36 @@
+{
+  "title": "The Next Word · How an LLM works",
+  "edition": "Inside the Machine · 03",
+  "scene": "next-word.flux.zip",
+  "pack": "next-word.fluxpack",
+  "sha256": {
+    "next-word.flux.zip": "b3a08fc0d18446d7d77d8156e47389083c2d663621da18c2f5638ead4a24af70",
+    "next-word.fluxpack": "79e5bb0c3101a33428318cf6084e081cf8803798b63a7b1516a66b922d1061ba"
+  },
+  "reference": {
+    "tool": "Flux Editor and Player CLIs",
+    "version": "1.8 beta 5",
+    "build": 31,
+    "width": 640,
+    "height": 360,
+    "fps": 10,
+    "start_seconds": 1,
+    "duration_seconds": 270,
+    "frames": 2700,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 12960000,
+    "patches": 1957,
+    "links": 3283,
+    "input": "Press Play the lesson at 1 second. The reference spans the 270 seconds from this tap."
+  },
+  "change": {
+    "control": "Narration",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 3,
+    "expect": "The opening narration is silent.",
+    "keep": "The same prompt appears.",
+    "unchanged_decoded_track": "picture",
+    "restore": 1
+  }
+}

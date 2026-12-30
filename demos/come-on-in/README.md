@@ -6,13 +6,13 @@ Jo knows when the pool gates open. Eli knows when the movie starts. Their AI hel
 
 ![A yellow duck in a sailor cap floats beside the Play lesson and Practice buttons at sunset.](preview.jpg)
 
-Use a mouse or trackpad. Start with the volume low for speech. The duck grows quite suddenly. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux Player and the Flux Editor CLI, 1.8 beta 3 (build 29). The recordings need reader build 26 or later. Live editing in the Editor window and beta 5 (build 31) are unverified.
+Use a mouse or trackpad. Start with the volume low for speech. The duck grows quite suddenly. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux Player and the Flux Editor CLI, 1.8 beta 3 (build 29). The recordings need reader build 26 or later. On 1.8 beta 5 (build 31), we checked the scene and reopened pack offline with the Editor and Player command-line tools. We tried both practice schedules, the calendar correction and the Narration slider. Live app playback and speaker output on build 31 remain unverified.
 
-[Player pack](come-on-in.fluxpack) · [Editable scene](come-on-in.flux) · [Watch on YouTube](https://youtu.be/bGuSYp3YaRM)
+[Player pack](https://github.com/revivission/flux-community/releases/download/library-2/come-on-in.fluxpack) · [Editable scene](https://github.com/revivission/flux-community/releases/download/library-2/come-on-in.flux) · [Watch on YouTube](https://youtu.be/bGuSYp3YaRM)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. [Watch Come On In on YouTube](https://youtu.be/bGuSYp3YaRM) for the 5:10 film. To take a turn yourself, open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode.
+[Watch Come On In on YouTube](https://youtu.be/bGuSYp3YaRM) for the 5:10 film. To take a turn yourself, open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode.
 
 When Jo asks for a slightly bigger duck, keep an eye on the other phone. Which version can visitors see?
 

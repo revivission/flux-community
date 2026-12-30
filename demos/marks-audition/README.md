@@ -8,11 +8,11 @@ A yellow tape X auditions for The Callback. The director wants two words. Mark h
 
 A telephone rings. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux Editor CLI and Player 1.8 beta 3 (build 29). Other builds, including beta 4, are unverified.
 
-[Player pack · 74.6 MiB](marks-audition.fluxpack) · [Editable scene · 99.6 MiB](marks-audition.flux) · [Character patches](../character-stages/README.md)
+[Player pack · 74.6 MiB](https://github.com/revivission/flux-community/releases/download/library-1/marks-audition.fluxpack) · [Editable scene · 99.6 MiB](https://github.com/revivission/flux-community/releases/download/library-1/marks-audition.flux) · [Character patches](../character-stages/README.md)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Player or the scene in Editor’s **Play** mode. Choose **Sound → Enable audio** and press **⌘R**. Use **⌘P** to pause or resume.
+Open the pack in Player or the scene in Editor’s **Play** mode. Choose **Sound → Enable audio** and press **⌘R**. Use **⌘P** to pause or resume.
 
 Listen to Mark answer the director with two little peels of tape. When the telephone rings, keep an eye on the floor.
 
@@ -25,7 +25,7 @@ Listen to Mark answer the director with two little peels of tape. When the telep
 3. Connect the left piece to **Blend Base**, the transformed tip to **Blend Layer** and **Blend Image** to **Render Image**. Keep the background outside the actor.
 4. Right-click Number’s free **Value** input and publish it as **Peek**. Publish the Blend’s **Image** output as **Art**. Save the composition as **peek.flux**. That file is your character patch.
 
-[Open the seven-patch example](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/peek.flux) or [follow the wiring guide](https://github.com/revivission/flux-community/blob/e7a316da502643f4f889f7f779bb0ee0b70f4530/demos/character-stages/guide.md). On GitHub choose **Download raw file** for a Flux file.
+[Open the seven-patch example](https://github.com/revivission/flux-community/releases/download/library-2/peek.flux) or [follow the wiring guide](https://github.com/revivission/flux-community/blob/main/demos/character-stages/guide.md).
 
 **Cast the character in a new scene**
 

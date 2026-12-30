@@ -10,13 +10,13 @@ The lamp pulses, a phone rings and voices overlap. Start at low volume. The scen
 
 [Watch the remake](voice.mp4) · [Compare both films](comparison.mp4) · [English captions](english.vtt)
 
-[Player pack · 2.8 MiB](the-callback-voice.fluxpack) · [Editable scene · 4.0 MiB](the-callback-voice.flux) · [The original audition](../the-callback/README.md)
+[Player pack · 2.8 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-callback-voice.fluxpack) · [Editable scene · 4.0 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-callback-voice.flux) · [The original audition](../the-callback/README.md)
 
 Flux Community hosts both complete screenings. The films share one soundtrack. In the comparison, the original is on the left and the Voice remake is on the right. The downloads contain the four “Pick me” readings, with the director and room effects set aside.
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind. If paused, press **⌘P** to start.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind. If paused, press **⌘P** to start.
 
 Four actors say “Pick me.” Follow the collar, the paper pleats, the light on the floor and the receiver. Can you tell who is talking with the sound off?
 

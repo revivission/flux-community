@@ -18,6 +18,10 @@ For an offline stereo project with a scene and a Player pack, use [The Callback]
 - Keep the guide's title, edition, short description, preview with alt text, playback warnings and tested versions in separate paragraphs. Keep the **First play**, **Change one thing**, **Make it yours** and **Credits and reuse** sections. The site uses the first remix prompt in the Experiments filter.
 - The workflow checks the hashes and copies the JPEG and the two verified downloads, plus the optional show and its cue stills. It builds filterable cards, pages and sitemap entries before indexing search. The workflow does not run Flux or execute code in demo folders.
 
+For an editable scene too large for a single Git file, use a ZIP like [The Next Word](../demos/next-word/). Put only the matching `<slug>.flux` at the archive root. Use `<slug>.flux.zip` for the scene name and hash the ZIP itself in `regression.json`. The timing checker reads a regular, unencrypted scene of at most 256 MiB, stored or deflated. The Player pack still opens directly. Compare the extracted scene with the decoded pack in Flux before publishing.
+
+[Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) groups the Turing machine, neural network and language model lessons in that order. Each lesson keeps its own page and both filter descriptions. The series navigation appears once all three projects are present.
+
 The exported library and One More Touch page provide the HTML templates. Include both on a full documentation refresh. Check the staged site size as more projects are added.
 
 ## Character library
@@ -55,7 +59,7 @@ python3 -I publishing/test_audio_cues.py
 python3 -I publishing/check_audio_cues.py
 ```
 
-The [checker](check_audio_cues.py) reads every `.flux`, `.fluxshow` and `.fluxpack` under `demos/` independently, including show cues and nested scenes. It follows **Threshold.Pulse → Sample Player.Trigger** within each graph. It reads saved numbers, Time.Seconds and scalar Expressions, including the built-in `time` and separate outputs. It finds crossings between frames by tracking values and slopes through linear arithmetic, comparisons, logic, ramps and conditions.
+The [checker](check_audio_cues.py) reads every `.flux`, `.flux.zip`, `.fluxshow` and `.fluxpack` under `demos/` independently, including show cues and nested scenes. It follows **Threshold.Pulse → Sample Player.Trigger** within each graph. It reads saved numbers, Time.Seconds and scalar Expressions, including the built-in `time` and separate outputs. It finds crossings between frames by tracking values and slopes through linear arithmetic, comparisons, logic, ramps and conditions.
 
 - **Time zero** means a paused rewind can start the sample before playback. Wait for positive time.
 - **Short high** means an entire cue can fall between frames. **Short low** means the next cue can arrive before Threshold has rearmed. Both checks use one frame at 13 fps (about 77 ms), a rate where the original [room and scissors](https://github.com/revivission/flux-community/pull/22) both went missing. Leave extra time for slower playback.
@@ -76,13 +80,13 @@ The build replaces `_site/`. Serve that directory at `/flux-community/` to test 
 
 ## Host large downloads on GitHub Releases
 
-[Library 1](https://github.com/revivission/flux-community/releases/tag/library-1) hosts the Billboard Marketing show, both Mark’s audition downloads and the examples ZIP. The build still assembles and checks the original files. It matches the SHA-256 values in [release-assets.json](release-assets.json), updates the download links in the staged HTML and removes those four copies from `_site/`. Source files stay in place for future exports and regression checks. The size check runs after Pagefind and includes the search index.
+[Library 1](https://github.com/revivission/flux-community/releases/tag/library-1) hosts the Billboard Marketing show, both Mark’s audition downloads and the examples ZIP. [Library 2](https://github.com/revivission/flux-community/releases/tag/library-2) hosts the other Project library scenes and packs, the full Quiet Year reading and the Character Stages film and exercises. The build still assembles and checks project files. It matches the SHA-256 values in [release-assets.json](release-assets.json), updates download links in the staged HTML and replaces the staged files with bookmark pages. The extra downloads linked directly from guides use the release’s `SHA256SUMS`. Individual character components, streaming previews and captions remain with the site. Source files stay in place for future exports and regression checks. The size check runs after Pagefind and includes the search index.
 
 For existing bookmarks, the build creates a directory at each old download path with a small `index.html`. Its HTML refresh starts the download from the release and a visible link lets visitors retry. Scripts and download managers should use the direct GitHub release URL because the old path now returns HTML. After deployment, open each old URL without a trailing slash in a browser and verify the downloaded filename and SHA-256.
 
 1. To move another file, build it locally before adding it to the manifest. Upload the tested bytes with the same filename to a new Community library tag such as `library-2`. Keep app version tags separate. Publish the library as a prerelease with `--latest=false` and include checksums in its notes.
 2. Download the public asset without signing in and compare it with the original. The build checks local bytes offline. It cannot detect a deleted GitHub asset.
-3. Add the staged path relative to `_site/`, tag and SHA-256 to the manifest. Keep the original download links in the documentation source. Run the tests and build, then verify the link counts and the live downloads after deployment.
+3. Add the staged path relative to `_site/`, tag and SHA-256 to the manifest. Keep the original download links in the documentation templates. Link the GitHub demo guides directly to the matching release assets once verified. Run the tests and build, then verify the link counts and the live downloads after deployment.
 4. For a revised download, use a new tag and update its entry in the same change as the source. Preserve earlier releases for existing links. To return a file to Pages, remove its entry and check the resulting size before merging.
 
 ## Activate or roll back

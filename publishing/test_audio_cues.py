@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 
 
@@ -158,6 +159,26 @@ class CueChecks(unittest.TestCase):
         graph["links"][0] = link("clock", "Value", "expr0", "tick")
         self.write(graph)
         self.check(0, "::warning file=demos/trial/trial.flux::Interactive", "manual review")
+
+    def test_zip_checks_actual_scene_independently_of_pack(self):
+        self.write(scene(("Bell", "tick > 0")), pack=True)
+        path = self.demo / "trial.flux.zip"
+        with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as archive:
+            archive.writestr("trial.flux", json.dumps(scene(("Bell", "tick >= 0"))))
+        self.check(1, "trial.flux.zip", "time zero", "2 documents")
+        self.assertFalse((self.demo / "trial.flux").exists())
+
+    def test_zip_rejects_extra_files_wrong_paths_links_and_corruption(self):
+        path = self.demo / "trial.flux.zip"
+        link = zipfile.ZipInfo("trial.flux")
+        link.external_attr = 0o120777 << 16
+        for names in [["trial.flux", "extra"], ["../trial.flux"], [link]]:
+            with zipfile.ZipFile(path, "w") as archive:
+                for name in names:
+                    archive.writestr(name, json.dumps(scene()))
+            self.check(1, "Cannot check project")
+        path.write_bytes(b"not an archive")
+        self.check(1, "Cannot check project")
 
     def test_unreadable_files_fail(self):
         (self.demo / "trial.flux").write_text("{")

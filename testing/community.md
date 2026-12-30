@@ -10,6 +10,7 @@ Run this pass for each candidate Editor and Player pair. Use the [Project librar
 
 ## Play each project and try its experiment
 
+- For a zipped scene, verify the archive hash before extracting its single `.flux` file. Open the Player pack directly. For a lesson that waits for interaction, replay the start gesture and compare the interval specified by the reference. Also check that going straight to the lab or practice screen keeps the narration silent.
 - Open a copy of the scene in Editor and the matching pack in Player. Start from zero. Check the complete performance, takes, controls and embedded media. For interactive work, include a recorded turn, a different ending and a clean restart.
 - Follow **Change one thing** or the project's experiment. Compare the same instant in both versions. Verify the intended difference and what should stay fixed. Restore the original value, save a separate copy and reopen it. Check the Player handoff.
 - For timed sound, follow the [slow-frame and paused-rewind checks](https://revivission.github.io/flux-community/cookbook/#check-both-starts). Listen for each entrance and repeat. Check that pausing, rewinding and waiting longer than the track preserves the opening.

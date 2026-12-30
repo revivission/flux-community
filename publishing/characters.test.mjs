@@ -39,6 +39,11 @@ test('every character ships with its own voice input, gesture preview, portrait 
   const html = read(join(site, 'characters/index.html'))
   assert.equal(html.match(/<article /g).length, index.length)
   assert.equal(html.match(/ download=/g).length, 3*index.length)
+  for (const demo of ['character-stages', 'duet']) {
+    for (const ext of ['.flux', '.fluxpack']) {
+      assert.ok(html.includes('href="https://github.com/revivission/flux-community/releases/download/library-2/' + demo + ext + '"'))
+    }
+  }
   assert.equal(html.match(/data-row=/g).length, index.reduce((sum,a) => sum+Object.keys(a.controls).length,0))
   assert.ok(!html.includes('document.querySelector(".library .filters")'))
   assert.match(html, /<h1[^>]*>Character library<\/h1>/)

@@ -8,11 +8,11 @@ Two towns send lights across a river. At midnight, the lights become a dove. Can
 
 Includes a bright countdown, moving lights and a sudden reveal. The scene plays offline on a Mac with Flux. All media are embedded. We tested the Editor command-line renderer in Flux 1.8 beta 3 (build 25). Live Editor and Player behavior and [public beta 2](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.2) compatibility are still open for testing.
 
-[Player pack · 16.5 MiB](a-light-in-every-window.fluxpack) · [Editable scene · 22.0 MiB](a-light-in-every-window.flux)
+[Player pack · 16.5 MiB](https://github.com/revivission/flux-community/releases/download/library-2/a-light-in-every-window.fluxpack) · [Editable scene · 22.0 MiB](https://github.com/revivission/flux-community/releases/download/library-2/a-light-in-every-window.flux)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound at low volume. Press **⌘R** to rewind and reset the live controls. If playback is paused, press **⌘P** to start.
 
 Let the countdown run from the start. At 30 seconds the dove appears. Follow the tips of the two wings through their first downstroke.
 
