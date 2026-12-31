@@ -1,10 +1,14 @@
 import { createHash } from 'node:crypto'
 import { closeSync, lstatSync, mkdirSync, openSync, readFileSync, readSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs'
-import { basename, join } from 'node:path'
+import { basename, extname, join } from 'node:path'
 import { parse } from 'parse5'
 
 const pages = 'https://revivission.github.io'
 const releases = 'https://github.com/revivission/flux-community/releases/download/'
+const stagedPath = /^(?:files|(?:projects|skills|characters)\/[a-z0-9-]+)\/[\p{L}0-9_-][\p{L}0-9 &_-]*(?:\.[\p{L}0-9_-]+)*\.(?:zip|flux|fluxpack|fluxshow|mp4|vtt)$/u
+const releaseName = /^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*\.(?:zip|flux|fluxpack|fluxshow|mp4|vtt)$/
+// These four historic URLs have no remaining inbound links in the guides.
+const legacyStudy = /^files\/study-(?:luma-key|region-mask|text|trackpad)\.flux$/
 
 // The full show can be hundreds of megabytes. Hash the staged version in chunks.
 function digest(file) {
@@ -29,7 +33,10 @@ function rewrite(html, page, links) {
       const href = node.attrs.find(a => a.name === 'href')?.value
       if (href) {
         const url = new URL(href, page)
-        const asset = url.origin === pages && links.get(url.pathname)
+        // Compare URL-encoded examples (spaces, ampersands and Unicode) to
+        // manifest paths without treating an encoded slash as a directory.
+        const asset = url.origin === pages && !/%2f/i.test(url.pathname) &&
+          links.get(decodeURIComponent(url.pathname).normalize('NFC'))
         if (asset) {
           const { startOffset, endOffset } = node.sourceCodeLocation.attrs.href
           edits.push({ startOffset, endOffset, url: asset.url + url.search + url.hash })
@@ -80,20 +87,23 @@ function downloadPage(url) {
 export function stageReleaseAssets(output, assets) {
   const links = new Map()
   const destinations = new Set()
-  for (const { path, tag, sha256 } of assets) {
-    if (!/^(?:files|projects\/[a-z0-9-]+)\/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.(?:zip|flux|fluxpack|fluxshow)$/.test(path) ||
-        !/^library-[1-9][0-9]*$/.test(tag)) throw new Error('Invalid library download: ' + path)
-    const key = '/flux-community/' + path
-    const url = releases + tag + '/' + basename(path)
-    if (links.has(key) || destinations.has(url)) throw new Error('Duplicate library download: ' + path)
-    destinations.add(url)
+  for (const { path, tag, sha256, asset = basename(path), bookmarkOnly = false } of assets) {
+    if (typeof path !== 'string' || !stagedPath.test(path) ||
+        typeof asset !== 'string' || !releaseName.test(asset) || extname(path) !== extname(asset) ||
+        typeof tag !== 'string' || !/^library-[1-9][0-9]*$/.test(tag) ||
+        typeof bookmarkOnly !== 'boolean' || (bookmarkOnly && !legacyStudy.test(path)))
+      throw new Error('Invalid library download: ' + path)
+    const key = '/flux-community/' + path.normalize('NFC')
+    const url = releases + tag + '/' + asset
+    if (links.has(key) || destinations.has(url.toLowerCase())) throw new Error('Duplicate library download: ' + path)
+    destinations.add(url.toLowerCase())
     let file = output
     for (const part of path.split('/')) {
       file = join(file, part)
       if (lstatSync(file).isSymbolicLink()) throw new Error('Unexpected symlink: ' + path)
     }
     if (!lstatSync(file).isFile() || digest(file) !== sha256) throw new Error('Release asset mismatch: ' + path)
-    links.set(key, { file, url, count: 0 })
+    links.set(key, { file, url, count: 0, bookmarkOnly })
   }
 
   const changes = new Map()
@@ -108,7 +118,7 @@ export function stageReleaseAssets(output, assets) {
 
   // Fail before removing any local copy if the templates no longer link to it.
   for (const [key, asset] of links) {
-    if (!asset.count) throw new Error('Missing download link: ' + key)
+    if (!asset.count && !asset.bookmarkOnly) throw new Error('Missing download link: ' + key)
   }
   for (const [file, html] of changes) writeFileSync(file, html)
   for (const { file, count, url } of links.values()) {

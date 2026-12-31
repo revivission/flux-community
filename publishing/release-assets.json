@@ -158,5 +158,1367 @@
     "path": "projects/turing-machine/turing-machine.fluxpack",
     "tag": "library-2",
     "sha256": "f2fe11ca92600680d512828a1f3a3c5913a25da071b29901286f28a504bf4554"
+  },
+  {
+    "path": "characters/accordion/accordion-practice.flux",
+    "tag": "library-3",
+    "sha256": "005089b965b8f6a253ef4322a40b84667b9668de2623b39b86732df7b702be32"
+  },
+  {
+    "path": "characters/accordion/accordion-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "60e44bf87549c6efbfdbaeed9937b4c6ded48204da72dea36ee833f1cef106fd"
+  },
+  {
+    "path": "characters/accordion/accordion.flux",
+    "tag": "library-3",
+    "sha256": "168d824ecf06b1778868682f5d13813c3e5aa82165ef49a23f18d024cc9d7a31"
+  },
+  {
+    "path": "characters/bass/bass-practice.flux",
+    "tag": "library-3",
+    "sha256": "8bbd1db064b1f044f114bfd45aeae75f495a1aceeb96dc5044f06cf8ffb91cae"
+  },
+  {
+    "path": "characters/bass/bass-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "c5610678c04422577dea963149875d0b68f07a5bdb5c10fcbc44758edcfd953b"
+  },
+  {
+    "path": "characters/bass/bass.flux",
+    "tag": "library-3",
+    "sha256": "28a85cc9c06f01aff0ceff11bb5eb3c7406b6c5817858fe4b22814145fffa93e"
+  },
+  {
+    "path": "characters/billboard/billboard-practice.flux",
+    "tag": "library-3",
+    "sha256": "03870c6f2408bdd6231623a31dfab04147176601f8fcd0ae1f4df23492631345"
+  },
+  {
+    "path": "characters/billboard/billboard-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "626c26e27949cc07da0476035e74ee91eaacbdf22f2603e15fb8b46a71615327"
+  },
+  {
+    "path": "characters/billboard/billboard.flux",
+    "tag": "library-3",
+    "sha256": "51e557c371803bf96314cd21274f557fb05609bc1322a5858240935c9a8f5152"
+  },
+  {
+    "path": "characters/boot/boot-practice.flux",
+    "tag": "library-3",
+    "sha256": "cbba4ef52bc2771b87d951c2a3e5588acfa33be756025b89c1467f69e5e5765e"
+  },
+  {
+    "path": "characters/boot/boot-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "fb26feaff2c07cf235585c0822f233641c0639148f24618d710b599c65cc801a"
+  },
+  {
+    "path": "characters/boot/boot.flux",
+    "tag": "library-3",
+    "sha256": "ce7ecd33088ba5e167279a673fe2434511431d0f903af028cc2b90bda646a1b2"
+  },
+  {
+    "path": "characters/bunny/bunny-practice.flux",
+    "tag": "library-3",
+    "sha256": "233de86fffb477f1e3a72e387023ac3d77a628cffa3077b0d53abfce2159a357"
+  },
+  {
+    "path": "characters/bunny/bunny-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "dc888302ea4282046bae49f9a2cc9d43bed52fd535fdeac8d7319e518d41a4ea"
+  },
+  {
+    "path": "characters/bunny/bunny.flux",
+    "tag": "library-3",
+    "sha256": "02d65c2bfa1a9700f9223984057ed5e0cc912048c0b6ffc5808c4bf957253eaa"
+  },
+  {
+    "path": "characters/camera/camera-practice.flux",
+    "tag": "library-3",
+    "sha256": "435b9a4f42e6587265fbd1f8c9bd0c493b5f7251d9b1f162b9d09b44ba82f0dc"
+  },
+  {
+    "path": "characters/camera/camera-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "8eb3eb0aaf17ee8bc4748a826d4cedcec4ec597d83eae9d42efdea8f838ac666"
+  },
+  {
+    "path": "characters/camera/camera.flux",
+    "tag": "library-3",
+    "sha256": "355f4456a2ddd7d5e7a0bbde9bae06fb99836f039db0e8ee9e458972291a120b"
+  },
+  {
+    "path": "characters/clerk/clerk-practice.flux",
+    "tag": "library-3",
+    "sha256": "978784c13548eb2dc60c8be81b368ffdf964f40b6260a5150bc12f1bde9784f7"
+  },
+  {
+    "path": "characters/clerk/clerk-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "c286fa4e98e78e4c8ec8366d267fbf9d1d48e69081abf4d32c7f2e7aabe9156c"
+  },
+  {
+    "path": "characters/clerk/clerk.flux",
+    "tag": "library-3",
+    "sha256": "1ead0e9e8864821c88266a8ff0a30e56e2a32bd18ece7ed7fb387b051ce4c287"
+  },
+  {
+    "path": "characters/concert-accordion/concert-accordion-practice.flux",
+    "tag": "library-3",
+    "sha256": "5c5c63c5252cf7191dc9958d4b99ab9c47d5e87acd13765c25b4a8781b70bdd2"
+  },
+  {
+    "path": "characters/concert-accordion/concert-accordion-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "d1033a4172eda119aeaf39953185a5c3887dc516b05a5fe5fabb8b43e9229717"
+  },
+  {
+    "path": "characters/concert-accordion/concert-accordion.flux",
+    "tag": "library-3",
+    "sha256": "269cc77843be60010ef6ede87765d0c40d2b87d7a5830155284cb440c4b3efde"
+  },
+  {
+    "path": "characters/conductor/conductor-practice.flux",
+    "tag": "library-3",
+    "sha256": "e02468f86b0af2c5cb410890cb0cffac010f12d6cee097732078d405f057f264"
+  },
+  {
+    "path": "characters/conductor/conductor-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "ecf8a5e551a01673a8646ab0bd8c2623d92d68d98feca5c7706ad337530c9678"
+  },
+  {
+    "path": "characters/conductor/conductor.flux",
+    "tag": "library-3",
+    "sha256": "76a9fc416b43eaacc91390045b8ad186a852fcb0afeb437d5a35cca7f448eb9d"
+  },
+  {
+    "path": "characters/cup/cup-practice.flux",
+    "tag": "library-3",
+    "sha256": "92177181cbffd6d42e597139a17e2e36b8599acc91d326b112be0255d85dd638"
+  },
+  {
+    "path": "characters/cup/cup-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "ad933b0bd4cda6c0d8b03f6904ccafd5b741d6803a8a2335dd1b11a85101a0c8"
+  },
+  {
+    "path": "characters/cup/cup.flux",
+    "tag": "library-3",
+    "sha256": "038c7697c4d0cec16ec5cb9ae19ef4fabcb073398e15e98cd39df6988922f30d"
+  },
+  {
+    "path": "characters/cutter/cutter-practice.flux",
+    "tag": "library-3",
+    "sha256": "1e0792e87fa75f8d8837558f104cd97dbffa23ce1c60006ff1c8b957951db45a"
+  },
+  {
+    "path": "characters/cutter/cutter-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "9c15f92fbdb709d3209146d216ae48220f8bcaf6bc7b73f6095f8ea940dd6dca"
+  },
+  {
+    "path": "characters/cutter/cutter.flux",
+    "tag": "library-3",
+    "sha256": "3c67a8542c1ab6bd2d65f34017d219b3a14910c9aa7e5e57228feeef44d2107a"
+  },
+  {
+    "path": "characters/director/director-practice.flux",
+    "tag": "library-3",
+    "sha256": "517cb051fb361639da420f57ec3e4ab0d811c909f760b6be779be7416a001742"
+  },
+  {
+    "path": "characters/director/director-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "ad6d08f55b85b91293c30bf5b58596e5997f7d1a4899eb8d9ba211cfba4c45a7"
+  },
+  {
+    "path": "characters/director/director.flux",
+    "tag": "library-3",
+    "sha256": "088788966a0df7c04a354ef3c3967d6d2b413d02c3f9d47cb2936e23697438df"
+  },
+  {
+    "path": "characters/dove/dove-practice.flux",
+    "tag": "library-3",
+    "sha256": "86fe1ae18d1ab9904978e1b945925df6d2fd8eba1da4c12eb3778ef73ffcf64e"
+  },
+  {
+    "path": "characters/dove/dove-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "ac6755cb97f59859beaa91e5def376dbfcd1220b2e60de5d8b44214c90bdab9b"
+  },
+  {
+    "path": "characters/dove/dove.flux",
+    "tag": "library-3",
+    "sha256": "d552f0c7a9aebcea800c7aca0dd2bcbb3e9fc770f73971da428a1b02ac2778e0"
+  },
+  {
+    "path": "characters/express/express-practice.flux",
+    "tag": "library-3",
+    "sha256": "7b305643daf4fb8c3c8d512148a0e2b74d96acd6f0013da6d3e4d12d3b5c34a5"
+  },
+  {
+    "path": "characters/express/express-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "186052059c247eb746221bdcb85320e03ddc67ac262de42bbff2da55d5093e78"
+  },
+  {
+    "path": "characters/express/express.flux",
+    "tag": "library-3",
+    "sha256": "178e110bdec837f9e377b54ec29889789a553d6b75ad8bef5c37338fd93987d5"
+  },
+  {
+    "path": "characters/fan/fan-practice.flux",
+    "tag": "library-3",
+    "sha256": "bafd0155514fb7640e32ee2ec00f74186a5adca824ee75807fba0f81ee5d1c8f"
+  },
+  {
+    "path": "characters/fan/fan-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "a379c94a2639a922057f3de646f6fcb2d050f1c6dc14a7f9b07128f17311a6b8"
+  },
+  {
+    "path": "characters/fan/fan.flux",
+    "tag": "library-3",
+    "sha256": "36c1fe0633d85b2e2847e801f87cc40790da8214407f981827aead8ed0d0a627"
+  },
+  {
+    "path": "characters/fiddle/fiddle-practice.flux",
+    "tag": "library-3",
+    "sha256": "94b2c5deaf132bbf6367a51267177e6282633db3fe5c3cbc77f608c52474ddad"
+  },
+  {
+    "path": "characters/fiddle/fiddle-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "7a0d4f3603ea78f0fca33f2a3dab99fcb6121099f55b1d5e8e160a3f1a23d216"
+  },
+  {
+    "path": "characters/fiddle/fiddle.flux",
+    "tag": "library-3",
+    "sha256": "511a466be024d2e33ef025c4e40b99dfbb6e6d7cf27d1370358c860575bd9e67"
+  },
+  {
+    "path": "characters/finalist/finalist-practice.flux",
+    "tag": "library-3",
+    "sha256": "6c7620c2e89037dc8bccc070818e6a70036f4965b71a84cf331a3311c3d2d101"
+  },
+  {
+    "path": "characters/finalist/finalist-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "031f23f29a46de27f51f70da1043345390052758845d26af809aca8825436f82"
+  },
+  {
+    "path": "characters/finalist/finalist.flux",
+    "tag": "library-3",
+    "sha256": "aac12377059e2080cc4367e496d1f120b32c43f86455ab91fc6ed435b8fe4728"
+  },
+  {
+    "path": "characters/guitar/guitar-practice.flux",
+    "tag": "library-3",
+    "sha256": "d357b9ac3d678b208c13dc24a7faaa0d18e763ad8add52b21fe9e0cfb582b81b"
+  },
+  {
+    "path": "characters/guitar/guitar-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "566be8c0c25c1b9956ebd219bcffc88125c35ef96f0d628c4501cbf778c1acd7"
+  },
+  {
+    "path": "characters/guitar/guitar.flux",
+    "tag": "library-3",
+    "sha256": "016556d85e1374221c27fa0bfff013f8787e7a1563fdbebb252e08cee9743e57"
+  },
+  {
+    "path": "characters/kettle/kettle-practice.flux",
+    "tag": "library-3",
+    "sha256": "3a5b44614883d11e66aa6aab4d8ef90b4daf446337880257b8b58c763950187c"
+  },
+  {
+    "path": "characters/kettle/kettle-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "115e65fb28f39f52076e15fe3044116201f66bb766f4c7aab77e813045f9d5a0"
+  },
+  {
+    "path": "characters/kettle/kettle.flux",
+    "tag": "library-3",
+    "sha256": "904b6efc7547236edba88630904a71208ae1e7a205ff3071aee5c96549ff7137"
+  },
+  {
+    "path": "characters/knitter/knitter-practice.flux",
+    "tag": "library-3",
+    "sha256": "d3aa2130eee5e0037618dc1dcf22cd49c962dc2903751030c6e2663b9daa1055"
+  },
+  {
+    "path": "characters/knitter/knitter-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "10f47657c210e78eb960070090ab738f63dfa59ecb18a2105ac6c2333cea8125"
+  },
+  {
+    "path": "characters/knitter/knitter.flux",
+    "tag": "library-3",
+    "sha256": "e657e55f60b9eeb0ce561ce7bac0e8f92102b6142c10e8a2ce1782f7bcc5cd15"
+  },
+  {
+    "path": "characters/lamp/lamp-practice.flux",
+    "tag": "library-3",
+    "sha256": "5cab80008856c6ad0cd8127769f881e055a747c52af42e66447e2f3318c609ee"
+  },
+  {
+    "path": "characters/lamp/lamp-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "1c3127e838ae8e6a52fc72ae331c1553fefac5062c3b31adae91551df6d8f3b2"
+  },
+  {
+    "path": "characters/lamp/lamp.flux",
+    "tag": "library-3",
+    "sha256": "f92749bc61db468f8e59d6aaa2de14751b8287be8d6f2180d4fdee70257d692e"
+  },
+  {
+    "path": "characters/lighthouse/lighthouse-practice.flux",
+    "tag": "library-3",
+    "sha256": "95174af4e8f7c5f3577c06e6589aad0f0486297e72cfb5b37d21c6d828b74785"
+  },
+  {
+    "path": "characters/lighthouse/lighthouse-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "dd2ce655bd2b27c81bb2c24c5f3f64cb74116588c9e00e3578e9ea8118c608da"
+  },
+  {
+    "path": "characters/lighthouse/lighthouse.flux",
+    "tag": "library-3",
+    "sha256": "064ea2089658089d1f8f6298f0c01f0bc7f0a04fc7d01ed03b867e9a48d67f76"
+  },
+  {
+    "path": "characters/marble/marble-practice.flux",
+    "tag": "library-3",
+    "sha256": "de7a46307949fd6b0e03713672a1fdac0a82c3624bd8d52f3f413f354d74a4df"
+  },
+  {
+    "path": "characters/marble/marble-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "df0cad1a57e0b4534151868f1c9ff0df17851759cc7e210435647435b49183cb"
+  },
+  {
+    "path": "characters/marble/marble.flux",
+    "tag": "library-3",
+    "sha256": "f4c09a60bdb0673d11c4bacf03c575a75573ceed14a04a9221ddc75219bcabca"
+  },
+  {
+    "path": "characters/mark/mark-practice.flux",
+    "tag": "library-3",
+    "sha256": "1f0d28464e8565cf39a40170b5ada65d355c0f4bb4620f77e45305875ad08698"
+  },
+  {
+    "path": "characters/mark/mark-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "4d755037f911939a3b286d8df993426409c4e4b430a76a281a1a3f4ca1762118"
+  },
+  {
+    "path": "characters/mark/mark.flux",
+    "tag": "library-3",
+    "sha256": "8c0c6ac74df78b1d87e40dfb58b3e2d79a26d721876b0c961334799958004567"
+  },
+  {
+    "path": "characters/mimic/mimic-practice.flux",
+    "tag": "library-3",
+    "sha256": "8f27b5864fb2995fdcf39ca517a5fa384ad38febcefccfcff9a0d970e38f334b"
+  },
+  {
+    "path": "characters/mimic/mimic-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "86ee3a58b67fec05f77ff580b95ede221cf60efbd2eda0ca98eb17ab45d37a80"
+  },
+  {
+    "path": "characters/mimic/mimic.flux",
+    "tag": "library-3",
+    "sha256": "d7d18b5a499b66f5d3e498fd443ac54f71a4863d86770292ea241f4346dc230b"
+  },
+  {
+    "path": "characters/otto/otto-practice.flux",
+    "tag": "library-3",
+    "sha256": "4a75216a91879c8eaef63c44db761baeadcd97d85ab01225d3cc95fa255fdc91"
+  },
+  {
+    "path": "characters/otto/otto-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "24592c68c0b69ab8ba18abd19c03dd521fe29b877590dbfc3155eec2a6c1a3da"
+  },
+  {
+    "path": "characters/otto/otto.flux",
+    "tag": "library-3",
+    "sha256": "984a6eb1eaf243c9aacdd566dc32f952c32ef413d0a131e9b7603524ab6825f9"
+  },
+  {
+    "path": "characters/phone/phone-practice.flux",
+    "tag": "library-3",
+    "sha256": "e9149045660348bf0cd28cb79c13038cd7292d0201c820116e539806d5422777"
+  },
+  {
+    "path": "characters/phone/phone-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "fa15437319b589f6be2bb135c3fc861fdc3d31db4cc77ed634701a4f27538bc8"
+  },
+  {
+    "path": "characters/phone/phone.flux",
+    "tag": "library-3",
+    "sha256": "bf13419944ce4a487a192396500436085c2ea0ef5527167fc4c93001a2c53142"
+  },
+  {
+    "path": "characters/pico/pico-practice.flux",
+    "tag": "library-3",
+    "sha256": "8f55de72a76dee1769cdccb7955f13eb2fad69233eead423e7061cd7b8d047ab"
+  },
+  {
+    "path": "characters/pico/pico-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "ac276ec1315ed67465f8d1361cf2a213343b1d0610b878a506e2fd9306761b23"
+  },
+  {
+    "path": "characters/pico/pico.flux",
+    "tag": "library-3",
+    "sha256": "bd387a72dbe569fad40e7427d4d07dd2634ab231c2dc6f83f975b7bf5e1d17a8"
+  },
+  {
+    "path": "characters/raven/raven-practice.flux",
+    "tag": "library-3",
+    "sha256": "85e7959101d5132bcfada553650ba96cd24f7c3f3f380a54dd92f7b67755a46c"
+  },
+  {
+    "path": "characters/raven/raven-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "297b1e559648d97dcfd8d1764ac4f1828f17450260e667ef3d44f774cd11ddfd"
+  },
+  {
+    "path": "characters/raven/raven.flux",
+    "tag": "library-3",
+    "sha256": "32d3f7e46a34c1e52894a31d1b92ce933e37fa556c8eab387e98397517752f98"
+  },
+  {
+    "path": "characters/reader/reader-practice.flux",
+    "tag": "library-3",
+    "sha256": "f17d76ed3777089cba6c61a95e9a584fb807ebcaa359172b1b69d1b08c5f8fa0"
+  },
+  {
+    "path": "characters/reader/reader-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "359fca650ff1e702051480318bbc8885a3c58df7509623fd5020e896fefef3f1"
+  },
+  {
+    "path": "characters/reader/reader.flux",
+    "tag": "library-3",
+    "sha256": "81919c6f8f10c9fd30c53a8ccad2e7d57282cfbf03d9992866eee9e9052789c3"
+  },
+  {
+    "path": "characters/sheep/sheep-practice.flux",
+    "tag": "library-3",
+    "sha256": "a465d069384c20250dd7a6f9ddd3131af5713b9499c2432f2b08813af00c8615"
+  },
+  {
+    "path": "characters/sheep/sheep-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "bbe4ad37c6962522bdb63c17f34e83044ca79ed8343bc78698a2418f334657f8"
+  },
+  {
+    "path": "characters/sheep/sheep.flux",
+    "tag": "library-3",
+    "sha256": "d0e05828b4fa07a25c9ecb61108e507900f41bdaa3a54f319e21bc79c55957a3"
+  },
+  {
+    "path": "characters/sneaker/sneaker-practice.flux",
+    "tag": "library-3",
+    "sha256": "2a257159a0c877d3c1913dbded60267c446c41d37682092dd9acc839d56b648f"
+  },
+  {
+    "path": "characters/sneaker/sneaker-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "40ea2a01f224a57c423dccd6142a3bbe9c0517252438729a3e1bf052e22189fc"
+  },
+  {
+    "path": "characters/sneaker/sneaker.flux",
+    "tag": "library-3",
+    "sha256": "e8511d540eb78a386586c93f75147efa6a5a69a0e2e9152707cd15457cd456f7"
+  },
+  {
+    "path": "characters/spark/spark-practice.flux",
+    "tag": "library-3",
+    "sha256": "af2d3488f857aaabc141dc30b2a6fdb41113226825f00c2924bcada3ee52e7b4"
+  },
+  {
+    "path": "characters/spark/spark-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "ac4dd6ee5bed41f7ee8c19c087697f8e27c66dfa77a0ead5a1f4b0b774b96d8e"
+  },
+  {
+    "path": "characters/spark/spark.flux",
+    "tag": "library-3",
+    "sha256": "7411c0ada34f7f52e0dec278696ef8d97c4d5fcb267cb9346c3bef9c62f8f553"
+  },
+  {
+    "path": "characters/sweater/sweater-practice.flux",
+    "tag": "library-3",
+    "sha256": "988b6f11b2bb651e392c2f2217cdcf62a05492de56f0fc52955c22f1baeba8d5"
+  },
+  {
+    "path": "characters/sweater/sweater-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "69b2e2b8a2208f27f352d420a66d150d8083740b520e5203f6c46f7f26e06c86"
+  },
+  {
+    "path": "characters/sweater/sweater.flux",
+    "tag": "library-3",
+    "sha256": "db41b47d305be2c2fa87e35de1ba9c8f2ef13bd70cb84d494a868a7df35a06c9"
+  },
+  {
+    "path": "characters/ticket/ticket-practice.flux",
+    "tag": "library-3",
+    "sha256": "ca2fd26da2265338491a1d15464c2bffb7870522075bb66fde18007c8456887a"
+  },
+  {
+    "path": "characters/ticket/ticket-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "94e5a9bc3dba36cd805c377c763de809e375c682fe09f699501f37718982bd05"
+  },
+  {
+    "path": "characters/ticket/ticket.flux",
+    "tag": "library-3",
+    "sha256": "bfc5f8132b25d4c9f0f3ce56bc0a24d1515cad53509ad6cb0d6e9b360fcbd9b1"
+  },
+  {
+    "path": "characters/tiger/tiger-practice.flux",
+    "tag": "library-3",
+    "sha256": "48ae7c9bcf1e0a24bee08df0f93459587835d3be0faedf8ea4f0dc4fc5eca39d"
+  },
+  {
+    "path": "characters/tiger/tiger-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "1b167c4b90042998101196248ab6d83d912b6a35e6c9d201a2aa1e965775fb25"
+  },
+  {
+    "path": "characters/tiger/tiger.flux",
+    "tag": "library-3",
+    "sha256": "33f050e08b6cb28a680ca8b90f97f39cfb804fbe08eb146e63009086686238e0"
+  },
+  {
+    "path": "characters/toaster/toaster-practice.flux",
+    "tag": "library-3",
+    "sha256": "dd528f5fbfdb3f4bf19eb5963941f42de4b43f384a943cdfa91c59938be09d72"
+  },
+  {
+    "path": "characters/toaster/toaster-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "796c18cb22e75ad59d086d6cae7916f4cdb9a421c83eb1de81096e0318121ddb"
+  },
+  {
+    "path": "characters/toaster/toaster.flux",
+    "tag": "library-3",
+    "sha256": "496f2000a4636be0c5caf38f5409254c12a229a1624830e672a5af740075c44f"
+  },
+  {
+    "path": "characters/vacuum/vacuum-practice.flux",
+    "tag": "library-3",
+    "sha256": "8c433ca49a627086604f40973e9b5df3085d62c8db9cec1f166c03a3cd9c85dd"
+  },
+  {
+    "path": "characters/vacuum/vacuum-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "d35960556a05e2789a32548798fd564ab4d3961ba1414ca28174e1d2d63c692a"
+  },
+  {
+    "path": "characters/vacuum/vacuum.flux",
+    "tag": "library-3",
+    "sha256": "9278a6d112b90c2586ed1b21a3c1a98c861dbd301ff66927894b72d914c9a396"
+  },
+  {
+    "path": "characters/wick/wick-practice.flux",
+    "tag": "library-3",
+    "sha256": "585f4daa26145ee8275555f23eccc6c86b43ed64762cb2188f119f15fbae7a68"
+  },
+  {
+    "path": "characters/wick/wick-practice.fluxpack",
+    "tag": "library-3",
+    "sha256": "429f0ed9ca24f0baa5a8bd93a75cfb5e7c02a303d1acbb3b33f82599bc3d12bc"
+  },
+  {
+    "path": "characters/wick/wick.flux",
+    "tag": "library-3",
+    "sha256": "8cd30073e43ffb97c5c20c9a4f8a6e1a3e4f8c5e72446ccb3d4c6fdb514e7d50"
+  },
+  {
+    "path": "files/Aether.flux",
+    "tag": "library-3",
+    "sha256": "7e723dc0fa28d924436e7ed9b7a1a3704432b31b75d924a6ccef659900797125"
+  },
+  {
+    "path": "files/Afterglow II.flux",
+    "tag": "library-3",
+    "sha256": "f072f1862e1f8f00b941b23b546d11fce4f4da4cbe4e28866a309e22040b5735",
+    "asset": "Afterglow-II.flux"
+  },
+  {
+    "path": "files/Afterglow III.flux",
+    "tag": "library-3",
+    "sha256": "9f9d96a1ef6bf6488c9b8a2d112988f36c512f1696c46b20401ee8b4afe00fa4",
+    "asset": "Afterglow-III.flux"
+  },
+  {
+    "path": "files/Afterglow.flux",
+    "tag": "library-3",
+    "sha256": "015aff1979c20b7fd6d7ff129c84d37ff9ee9b229547176d3568bb9ab2a3657b"
+  },
+  {
+    "path": "files/Alchemy.flux",
+    "tag": "library-3",
+    "sha256": "0d94292b387ed489ce7957b4dda71cc32019b265e8c91bc4ff754a7e23b61010"
+  },
+  {
+    "path": "files/Bonfire.flux",
+    "tag": "library-3",
+    "sha256": "11ff415e6f43b8e7e813b47b86b11589cd1a4600c1d11b36ee9e156d10140cc1"
+  },
+  {
+    "path": "files/Call and Response.fluxshow",
+    "tag": "library-3",
+    "sha256": "a50617c578ef49a64a1b16e803fd18594a2e3caf4bfddc6042363dc5f8f9b9f6",
+    "asset": "Call-and-Response.fluxshow"
+  },
+  {
+    "path": "files/Cascades.fluxshow",
+    "tag": "library-3",
+    "sha256": "82cf25e678150706d71b10091766f922e36ab41127e5a61d7cd8094fde4aa79b"
+  },
+  {
+    "path": "files/Cathedral.flux",
+    "tag": "library-3",
+    "sha256": "5c2dd4a4f3cd11c6fb8b6a63104909921ab98ad7a2af18e86f54fe1071502249"
+  },
+  {
+    "path": "files/Cellular.flux",
+    "tag": "library-3",
+    "sha256": "db3835f5fd70abdd8109fc5cfba37b9e12d1c74b83108226ebf1ab83546bf5d6"
+  },
+  {
+    "path": "files/Chain Reaction.flux",
+    "tag": "library-3",
+    "sha256": "46a76e32068acd35a90d9f95839466cfaeca3f87192e0b4615a73df8b0157efa",
+    "asset": "Chain-Reaction.flux"
+  },
+  {
+    "path": "files/Chronos.flux",
+    "tag": "library-3",
+    "sha256": "50bf44f5e314fe4247e110df2618e5f853f6abd9c82b7a54b37723c64aefac75"
+  },
+  {
+    "path": "files/Chrysalis.flux",
+    "tag": "library-3",
+    "sha256": "02c094ad1de85d20e62060f92dd8ed893cfc729ecffaab34ebd15917eb421ef9"
+  },
+  {
+    "path": "files/Color Window.flux",
+    "tag": "library-3",
+    "sha256": "b9a55abb567640494104b0cf0cdfdebac2fb39b039cccbf1ae16c44a7a81d3a3",
+    "asset": "Color-Window.flux"
+  },
+  {
+    "path": "files/Conductor.flux",
+    "tag": "library-3",
+    "sha256": "a56d909912bdc6a7821cf87dcdd433ac2e56d588d86be76a1981dac78f19c76f",
+    "asset": "Example-Conductor.flux"
+  },
+  {
+    "path": "files/Confluence.flux",
+    "tag": "library-3",
+    "sha256": "db9c09d8fdeaf7a194a239d2e1b84985174c2603eae89c20d557c25a94e895bc"
+  },
+  {
+    "path": "files/Continuum.fluxshow",
+    "tag": "library-3",
+    "sha256": "2a0fff4758a26d0e3d6dde75767d1375f5da6e343027dbee17d9d963279818ed"
+  },
+  {
+    "path": "files/Correspondence.flux",
+    "tag": "library-3",
+    "sha256": "a20cc5999697c6dab825bba01a7afc897df12de5528fad8603a5eec01b95d5b1"
+  },
+  {
+    "path": "files/Counterpoint.flux",
+    "tag": "library-3",
+    "sha256": "50cfb1872755621fec51b1e714072ebc921a058024a033c485332a56e7939216"
+  },
+  {
+    "path": "files/Darkroom.flux",
+    "tag": "library-3",
+    "sha256": "c0106b1df1407ff4b1ad5f3768e5e54fc9d61d4b1cf25f0f67dada93ace1b4dc"
+  },
+  {
+    "path": "files/Daylight.flux",
+    "tag": "library-3",
+    "sha256": "fedbf0f2c0be4b4140336bd415a75d31b588956f371d7e3290662ee60a7f75f2"
+  },
+  {
+    "path": "files/Descent.flux",
+    "tag": "library-3",
+    "sha256": "0714c39ad41c246a5d2c1ea9cedd974fcca643054fc03cba1607c856b1f312c3"
+  },
+  {
+    "path": "files/Doppelgänger.flux",
+    "tag": "library-3",
+    "sha256": "07af6be34cc75a9ad2d1bef16ab9f951e5b0f22152a96b71de3d8bff1ebd48c9",
+    "asset": "Doppelganger.flux"
+  },
+  {
+    "path": "files/Echo Chamber.flux",
+    "tag": "library-3",
+    "sha256": "48e06f3c8c2174f194eaa9dab05acebf5c089033710bf15912cdce02cab13e5e",
+    "asset": "Echo-Chamber.flux"
+  },
+  {
+    "path": "files/Echo.flux",
+    "tag": "library-3",
+    "sha256": "6f91a97e14ba1eaada3213373230112bbb39028822e392521d4b9058f35f3e7a"
+  },
+  {
+    "path": "files/Elemental.flux",
+    "tag": "library-3",
+    "sha256": "344bfd0feb56186d9c9787a898b5a824eace2dfbf5fe0295797ed4d227f5549b"
+  },
+  {
+    "path": "files/Exposure.flux",
+    "tag": "library-3",
+    "sha256": "3c08771c8ea0d45c62f0fac24db08cdf7b61895d9cca38152d1ae2826c7b015f"
+  },
+  {
+    "path": "files/Fourfold.flux",
+    "tag": "library-3",
+    "sha256": "c04552a158c98fdb625102cf3c4664c514b3fca05c12f4cbd8c2596a56ccca6b"
+  },
+  {
+    "path": "files/Genesis II.flux",
+    "tag": "library-3",
+    "sha256": "62cf8a4869ca3bbe00a0f7f858b08cd41d5fa59cb23509c454757ea811bc216c",
+    "asset": "Genesis-II.flux"
+  },
+  {
+    "path": "files/Genesis.flux",
+    "tag": "library-3",
+    "sha256": "c6bded1618a604a25349dd70da6e47d4083b0a6239a0c01b17ab683dffbb2dbe"
+  },
+  {
+    "path": "files/Ghosts.flux",
+    "tag": "library-3",
+    "sha256": "a5cb88c9a4a2974d7bf1d8668eb0a6863a221b13c9c0a6bc8fbd1588d4c4659c"
+  },
+  {
+    "path": "files/Harmonia.flux",
+    "tag": "library-3",
+    "sha256": "5be1714147575ea9b3e8f83571b55393a8f104e6b999ce10853bb6924e883371"
+  },
+  {
+    "path": "files/Harmonic Garden.flux",
+    "tag": "library-3",
+    "sha256": "e7280fe1e61587dd3bf8477f4451e13e3cf70812283727a8394d46bda9436a0f",
+    "asset": "Harmonic-Garden.flux"
+  },
+  {
+    "path": "files/Herbarium.flux",
+    "tag": "library-3",
+    "sha256": "c0200c77c86d25e41540f833b070bb7aac0e97e167ca16e63e6ce8a1b2547316"
+  },
+  {
+    "path": "files/In Concert.fluxshow",
+    "tag": "library-3",
+    "sha256": "4d8730b3cd6027cdaa93b5106e14d6aea30d82f8f3d22fe90eae4a86a7b72fa8",
+    "asset": "In-Concert.fluxshow"
+  },
+  {
+    "path": "files/In Phase.fluxshow",
+    "tag": "library-3",
+    "sha256": "781f565929a4fe7383158831df9d24aad88a6d06356d12f9f495deed690fd062",
+    "asset": "In-Phase.fluxshow"
+  },
+  {
+    "path": "files/In the Loop.fluxshow",
+    "tag": "library-3",
+    "sha256": "7807ca2bf50ffa02fc5e32ded1de40e95ee6ddf2c67399449fc502f092fc6c88",
+    "asset": "In-the-Loop.fluxshow"
+  },
+  {
+    "path": "files/Ink & Echo.flux",
+    "tag": "library-3",
+    "sha256": "36eb4e39b9de82c17832cbdfc6853a86e4c6c1e4d69d591dbdc1ef7424d88fd2",
+    "asset": "Ink-and-Echo.flux"
+  },
+  {
+    "path": "files/Interference.flux",
+    "tag": "library-3",
+    "sha256": "371754b6789e8faaecbfd5d843bab8a9e67038b6f3530511bf16e0ba3e2b60d8"
+  },
+  {
+    "path": "files/Kaleidoscope.flux",
+    "tag": "library-3",
+    "sha256": "1af4679fc4e51078f3951dd037c1f0ffdc3c7833fb3ea9d8b690c9376024a983"
+  },
+  {
+    "path": "files/Kintsugi.flux",
+    "tag": "library-3",
+    "sha256": "1be57606687c327d2735b7e092f5be32e521f3ac2e304ae5f1259b5af40a64a2"
+  },
+  {
+    "path": "files/Light Drawing.flux",
+    "tag": "library-3",
+    "sha256": "a751c2b96c6423aceece32467c518417df69120ccf5fe319b90d95c571379ad6",
+    "asset": "Light-Drawing.flux"
+  },
+  {
+    "path": "files/Light Relay.flux",
+    "tag": "library-3",
+    "sha256": "6d8f4debdcb4b5e662b6ef7ed519ea92a2e79450fe0115cedc3971c043b0c99a",
+    "asset": "Light-Relay.flux"
+  },
+  {
+    "path": "files/Lissajous.flux",
+    "tag": "library-3",
+    "sha256": "f8e82bff3ceda76bb87611ca89a44793448b4763f4e289b1009b164210cc22c6"
+  },
+  {
+    "path": "files/Live Media.fluxshow",
+    "tag": "library-3",
+    "sha256": "6f25c65713eb08fdcfafc055c8d4c60e571c0808ace47cddc934af0dc4aa013c",
+    "asset": "Live-Media.fluxshow"
+  },
+  {
+    "path": "files/Living Matter.fluxshow",
+    "tag": "library-3",
+    "sha256": "ab626886061f1466e90318768fb2a310d080430f82d6a73e3b52e371cfcedf9d",
+    "asset": "Living-Matter.fluxshow"
+  },
+  {
+    "path": "files/Masquerade.flux",
+    "tag": "library-3",
+    "sha256": "56316a3ac292b678450f7e8f937a285a0ca82114e88afe3538f08c8ebc402943"
+  },
+  {
+    "path": "files/Mercury.flux",
+    "tag": "library-3",
+    "sha256": "322541fe8e636b485bd1451bd8438bfb5ffc1a6fa0bfe74e0cefc9933f554c5e"
+  },
+  {
+    "path": "files/Metamorph.flux",
+    "tag": "library-3",
+    "sha256": "98d60323aa466140d2917385f5d39051f63dbd719c14cc06f507ef310822b6cd"
+  },
+  {
+    "path": "files/Multiverse.flux",
+    "tag": "library-3",
+    "sha256": "aadefb0f5ec524407c8508f0376d914e3c904edcf05112e3ed37112162b69924"
+  },
+  {
+    "path": "files/Nebula.flux",
+    "tag": "library-3",
+    "sha256": "5b6664ee097a167630d26964ebafd9bcdbc7162cd30256df28f264bbebd261e1"
+  },
+  {
+    "path": "files/Neon Type.flux",
+    "tag": "library-3",
+    "sha256": "a1fe8cada9b8868f4554f5b5123501d60537d45c4f89aa34a7ff29b23dde2d85",
+    "asset": "Neon-Type.flux"
+  },
+  {
+    "path": "files/Night Drive.flux",
+    "tag": "library-3",
+    "sha256": "ff02e15249f63870b339e09845c6fca3dff202c61cfddbeff5e13b166dec02ae",
+    "asset": "Night-Drive.flux"
+  },
+  {
+    "path": "files/Orchestrion.flux",
+    "tag": "library-3",
+    "sha256": "35d993473d0456518b15726824bf377c4ad995da78667ac57dff63a2ca2e94a3"
+  },
+  {
+    "path": "files/Ouroboros.flux",
+    "tag": "library-3",
+    "sha256": "67a510da843fb8f21ab16c2ff935555a6e973d233fd6833f7d6b6fb191ed8e8a"
+  },
+  {
+    "path": "files/Palace of Silence.flux",
+    "tag": "library-3",
+    "sha256": "7a8f861f6f7d9f7861fe8fa10f8188e88da2ad0add469815d34dc47b6ad39ebd",
+    "asset": "Palace-of-Silence.flux"
+  },
+  {
+    "path": "files/Palimpsest.flux",
+    "tag": "library-3",
+    "sha256": "3264f3a47f6f73ed7cf3c9f97d2611fb1867441f5bd720e98d077592908cde67"
+  },
+  {
+    "path": "files/Particles and Fields.fluxshow",
+    "tag": "library-3",
+    "sha256": "422b77a2b2fef0cf0513eacec75dcd4fae73a2b50a05cb78737f059ed6c47718",
+    "asset": "Particles-and-Fields.fluxshow"
+  },
+  {
+    "path": "files/Patterns and Intelligence.fluxshow",
+    "tag": "library-3",
+    "sha256": "28c8561131cb4016096b81531e2f95ab7c66d2a904b19bc534fe1315e7a5b481",
+    "asset": "Patterns-and-Intelligence.fluxshow"
+  },
+  {
+    "path": "files/Pendulum.flux",
+    "tag": "library-3",
+    "sha256": "ae9bf59149931bdbca5f2d4cca43fb2a47c7ea3a92728ea5bf44609cb18f892c"
+  },
+  {
+    "path": "files/Piano Rain.flux",
+    "tag": "library-3",
+    "sha256": "dee06f870e2d4bfcf1edf85a1812e64d76375c1ae5b351b5b2362863357d1151",
+    "asset": "Piano-Rain.flux"
+  },
+  {
+    "path": "files/Prism.flux",
+    "tag": "library-3",
+    "sha256": "17fa22d9e58a7c86b19a472c08f2ca09cfc7bc9df8ab35328014624a6e824f9c"
+  },
+  {
+    "path": "files/Pulse Rally.flux",
+    "tag": "library-3",
+    "sha256": "fd69cbd9267873f8b894a519699cd12384a5fa405f9cdcd1db0f513326400430",
+    "asset": "Pulse-Rally.flux"
+  },
+  {
+    "path": "files/Pulse.flux",
+    "tag": "library-3",
+    "sha256": "9bdf485e9a10cc78b4726f6bb7004705a267bd0b294bbec4756f4ec5f594107f"
+  },
+  {
+    "path": "files/Quartet.flux",
+    "tag": "library-3",
+    "sha256": "b0fd5edabb09ff4e03a3ab0e9c162877c1c6bc6220f9b6c3fff2bf9ba13be207"
+  },
+  {
+    "path": "files/Rain Study.flux",
+    "tag": "library-3",
+    "sha256": "c1eb42e77d8f4871f1302ff252ee095c1b5a37ee840f800fc2f7cb565681c8c9",
+    "asset": "Rain-Study.flux"
+  },
+  {
+    "path": "files/Recursion.flux",
+    "tag": "library-3",
+    "sha256": "24e6342b71ec98335ea332a17e990750219b3635c4b5da8e1b989338c7e007e0"
+  },
+  {
+    "path": "files/Refraction.flux",
+    "tag": "library-3",
+    "sha256": "838bef44be6e4305ec76b3e07d3fb170fda584dab7db29651256123851e83068"
+  },
+  {
+    "path": "files/Resonance.flux",
+    "tag": "library-3",
+    "sha256": "8c57e907e1b4afb03ed5f4a761fe46008f969840d44752f3c76c385acadd0461"
+  },
+  {
+    "path": "files/Reverberation.flux",
+    "tag": "library-3",
+    "sha256": "461f9b6f46c5f5aea9101f310db95a8d2ca87c4483c722b0a9e128a9552f9a48"
+  },
+  {
+    "path": "files/Shatter.flux",
+    "tag": "library-3",
+    "sha256": "3b6987947255d5690e6367eebaf9ef40191b6e37c1d020b7abc8f0507fd5dddb"
+  },
+  {
+    "path": "files/Silk.flux",
+    "tag": "library-3",
+    "sha256": "b4761944550b3117bf591f9ef15115de93d785ce37e56b98f5f6b3d57f22518b"
+  },
+  {
+    "path": "files/Sonora.flux",
+    "tag": "library-3",
+    "sha256": "5cbda37b1760334bb243cae32a6140d706306f514f13b6e6d4214469c9bcb3aa"
+  },
+  {
+    "path": "files/Sound and Motion.fluxshow",
+    "tag": "library-3",
+    "sha256": "82a06337512b8265b7c153e7007d62de417d8352a287b34850a8884d43a8f3eb",
+    "asset": "Sound-and-Motion.fluxshow"
+  },
+  {
+    "path": "files/Soundscape.flux",
+    "tag": "library-3",
+    "sha256": "23efbef9df6dcd3314badaba147ae1508e283bc02834b544bafa8ddf38f92245"
+  },
+  {
+    "path": "files/Stardust.flux",
+    "tag": "library-3",
+    "sha256": "5b44d2796422ba1a4a39fa20eae6df9345e47f647058e14de740b1e4476d9512"
+  },
+  {
+    "path": "files/Strange Days.flux",
+    "tag": "library-3",
+    "sha256": "8707d4a0b39de60d607aad9667b935180c3453d08ed071e4672d4e1cbeda07c5",
+    "asset": "Strange-Days.flux"
+  },
+  {
+    "path": "files/Strata.flux",
+    "tag": "library-3",
+    "sha256": "5e66cec08ecd76dede8dce15cf5005b052511f987e2cd785961a602fd49d0cc4"
+  },
+  {
+    "path": "files/Supernova.flux",
+    "tag": "library-3",
+    "sha256": "830532aa77706693d5c4b4a06f5137462c11e6c670cc791804c7bc4dfe1932c6"
+  },
+  {
+    "path": "files/Symbiosis.flux",
+    "tag": "library-3",
+    "sha256": "91c836af4ca3e9c29b6e9ab29604ffeaa6cf8007a5d58543dd5ddec108e90f2a"
+  },
+  {
+    "path": "files/Synesthesia.flux",
+    "tag": "library-3",
+    "sha256": "9abc7e92975d0699eff6b051769d4230bf9a49d48d348ae03953a33b4d4bbf90"
+  },
+  {
+    "path": "files/Terrarium.flux",
+    "tag": "library-3",
+    "sha256": "ab4097713a572d7f24d19b31a0d6273616df293042f937aaba0c5cb95c76a090"
+  },
+  {
+    "path": "files/The Unfinished Quartet.flux",
+    "tag": "library-3",
+    "sha256": "c57e5eaa01cc61b645eb6775faf42c0ac17e8b448961c11c1f2cd5ae5fe925d3",
+    "asset": "The-Unfinished-Quartet.flux"
+  },
+  {
+    "path": "files/Time and Memory.fluxshow",
+    "tag": "library-3",
+    "sha256": "a1249bd13df35bdb96c445174aaf4f1894af13c537c9bd7a36de1c8d0de3091c",
+    "asset": "Time-and-Memory.fluxshow"
+  },
+  {
+    "path": "files/Topography.flux",
+    "tag": "library-3",
+    "sha256": "154c8c3b33a13bad4bfef9b3714c28247f73536c7b6b5f0c6ccae0f78d1433b2"
+  },
+  {
+    "path": "files/Transit.flux",
+    "tag": "library-3",
+    "sha256": "ab39d30c307d5d79d19ef35345b063b905af2e88a202b79f2d9ad43fb374f0ef"
+  },
+  {
+    "path": "files/Undertow.flux",
+    "tag": "library-3",
+    "sha256": "61d2430a09c0e6aaf1d0fd5cf55044c735e9f0dcfd517647fa33e21127607e08"
+  },
+  {
+    "path": "files/Variations.fluxshow",
+    "tag": "library-3",
+    "sha256": "5c0b9b6aaaf23c879c19ea9c0aa8999faf58eb677db1490f0d044be381b543b8"
+  },
+  {
+    "path": "files/Vortex.flux",
+    "tag": "library-3",
+    "sha256": "8a06d04becf84228beda5cee0607a9eaa768035aa79e4efcc6c42a5f64655fff"
+  },
+  {
+    "path": "files/breath.flux",
+    "tag": "library-3",
+    "sha256": "88719dc0da4d644677bef863a9cafae9d4c3c5f9f9805374e9346669d75044c3"
+  },
+  {
+    "path": "files/burst.flux",
+    "tag": "library-3",
+    "sha256": "388a162f92fc3a27f890ca379c32167fdfb776f20e8f694cb9bda0543cac3a99"
+  },
+  {
+    "path": "files/disc.flux",
+    "tag": "library-3",
+    "sha256": "81341f8df73c7c4cbd87b26035c8ee6490cee6b5948cca73526daf9a98188ade"
+  },
+  {
+    "path": "files/follow.flux",
+    "tag": "library-3",
+    "sha256": "de69ab2b6b159b8766276502d9b12b0d2374d6d0df8481fa078f513ebdf47d8d"
+  },
+  {
+    "path": "files/layers.flux",
+    "tag": "library-3",
+    "sha256": "ba627a3614bd21a069ec1cd1e3f0aa545f737b776c7ac51a3a889a8d2f7b26f7"
+  },
+  {
+    "path": "files/mist.flux",
+    "tag": "library-3",
+    "sha256": "8280dfc1c9d0c7d05252736a50d66572e0e384ae47c38b878019fb8a6e34300c"
+  },
+  {
+    "path": "files/paired-rings.flux",
+    "tag": "library-3",
+    "sha256": "beededc14af259d988a1d0e1cd821311138c52ec4ecf76867171504c648a2480"
+  },
+  {
+    "path": "files/ribbon.flux",
+    "tag": "library-3",
+    "sha256": "7c8858e806e5e7adc8e7f8016be6d6873ff50eef3d7ca3efb35de7f90ff21c30"
+  },
+  {
+    "path": "files/study-body-joint.flux",
+    "tag": "library-3",
+    "sha256": "5e44da9624b91e7d97abf28d084de513cc115f8d7b3a06d2e1272155c6dba695"
+  },
+  {
+    "path": "files/study-chroma-key.flux",
+    "tag": "library-3",
+    "sha256": "695de9003e6d98e29fa7e2e127495e215b0bab699bd27ba8b0a061acf094f89b"
+  },
+  {
+    "path": "files/study-clock.flux",
+    "tag": "library-3",
+    "sha256": "9fc1c94f77a0b350178283e03a7389b2c188ce93bebe9792ea2209707fe03c30"
+  },
+  {
+    "path": "files/study-color-segments.flux",
+    "tag": "library-3",
+    "sha256": "3b263b02fabc964ec26d97b7ac10354d4c0c121ebd5a784f4aaf505eb5291155"
+  },
+  {
+    "path": "files/study-curve.flux",
+    "tag": "library-3",
+    "sha256": "d8cca96fc5073d29f597a57de7257a14058068e191c96feca828685874d38e0e"
+  },
+  {
+    "path": "files/study-depth-estimate.flux",
+    "tag": "library-3",
+    "sha256": "f99a72b5cc5cd284022f04a332e1d2cef3563ddf3c07dbf269be2c3408a27379"
+  },
+  {
+    "path": "files/study-forces.flux",
+    "tag": "library-3",
+    "sha256": "1565b77bbf2f1b1de166e8495c89d5eb227b08e1e5b90b92169b8b94324b317b"
+  },
+  {
+    "path": "files/study-frame-difference.flux",
+    "tag": "library-3",
+    "sha256": "f5edd247b2a45ae99606e8ab17d5e6d4f8496e4a1bf3404f8723b3cbfc13856c"
+  },
+  {
+    "path": "files/study-image-folder.flux",
+    "tag": "library-3",
+    "sha256": "c5e70e29399598e495702070cd66edf7dda2123203ed6fb20a9cc001697d812f"
+  },
+  {
+    "path": "files/study-invert.flux",
+    "tag": "library-3",
+    "sha256": "557008737a34f5bdb7b3fb43dfebd17754d923df4b48b683897295df930e2eb3"
+  },
+  {
+    "path": "files/study-light.flux",
+    "tag": "library-3",
+    "sha256": "2812cf5326364d8ea4b22d2bd81f3d985401d53c646e55fc525bd68e08d92cce"
+  },
+  {
+    "path": "files/study-lists.flux",
+    "tag": "library-3",
+    "sha256": "e637faf68d1745fd21f4abe1fe8630b6ebaeb5f550092a4169fad397249488a6"
+  },
+  {
+    "path": "files/study-loop-layer.flux",
+    "tag": "library-3",
+    "sha256": "7c4ed1dc41f2c6134503b70609464406467f3fcb34679c84481a79c0ca638e24"
+  },
+  {
+    "path": "files/study-luma-key.flux",
+    "tag": "library-3",
+    "sha256": "4fa420b0763d5b19c9e633dd4a49c86e7c6de33651145c0dbb52a15eef388914",
+    "bookmarkOnly": true
+  },
+  {
+    "path": "files/study-metal-shader.flux",
+    "tag": "library-3",
+    "sha256": "9a5494998b4185d7ce216f49ed29870834ec30f68f8c42f2565651c87cd67aa4"
+  },
+  {
+    "path": "files/study-petals.flux",
+    "tag": "library-3",
+    "sha256": "b85b3f0dbf47795de3beeed21f0a0d6348a8b82b56b5551c1677368be0dc2bca"
+  },
+  {
+    "path": "files/study-pixelate.flux",
+    "tag": "library-3",
+    "sha256": "6702c2ff6b970c6786078621207c13410954e2a1c6850b8d905f19b7e7e773a7"
+  },
+  {
+    "path": "files/study-region-mask.flux",
+    "tag": "library-3",
+    "sha256": "0f226fc5abbf30b38786c71dbb2a59dbe42e06d35dcc851d1ebd34fc69c627b7",
+    "bookmarkOnly": true
+  },
+  {
+    "path": "files/study-sampling.flux",
+    "tag": "library-3",
+    "sha256": "05de02e0d772cf3abed05358d4006ad04cd189ea17ea5471ae7ea8e55be99888"
+  },
+  {
+    "path": "files/study-screen-capture.flux",
+    "tag": "library-3",
+    "sha256": "843da6899715141b91f805cff7b9a5cfbda35591d200a51fdff1b9c300bf8f6a"
+  },
+  {
+    "path": "files/study-steps.flux",
+    "tag": "library-3",
+    "sha256": "cde533098b37206cd977f5f37d02e19155b72aa93bfbf15e09ca150bd9527ac2"
+  },
+  {
+    "path": "files/study-syphon-input.flux",
+    "tag": "library-3",
+    "sha256": "b5fea4fef006189c6bb4057172d4cb24273880750572c2a098b3610424518605"
+  },
+  {
+    "path": "files/study-text.flux",
+    "tag": "library-3",
+    "sha256": "2256103c49dc23267d8190fd0c6ea7be090ced75aee9371cf088112f7812f482",
+    "bookmarkOnly": true
+  },
+  {
+    "path": "files/study-tone.flux",
+    "tag": "library-3",
+    "sha256": "c40466bb58caa75a525cdda48cf48194673a1e489da462ef65f45e3ed6766a77"
+  },
+  {
+    "path": "files/study-trackpad.flux",
+    "tag": "library-3",
+    "sha256": "e684feccf1c0032fbb80a6a6ffba3cbdfa8fc7e755b3e59e73feb9d64295c34e",
+    "bookmarkOnly": true
+  },
+  {
+    "path": "files/study-trigger.flux",
+    "tag": "library-3",
+    "sha256": "276ead5f3f88392d459c1f3afebf35ddc3111911174def769c6a5c7dfbe13fde"
+  },
+  {
+    "path": "files/study-unit.flux",
+    "tag": "library-3",
+    "sha256": "2969cdb837f6eb6a3edd1bed7449fe13f6268ace574c019ce85ccde0c9d762b0"
+  },
+  {
+    "path": "files/study-vectors.flux",
+    "tag": "library-3",
+    "sha256": "3473a0d66f9f39a13064a5349ff26788925fe78d9f0c3505d93711d3b55b770e"
+  },
+  {
+    "path": "files/study-voices.flux",
+    "tag": "library-3",
+    "sha256": "68c0bf4b0a918434188ddc2a3c70a8af99c7b2f4350fcc56c2fdb76ec5b43709"
+  },
+  {
+    "path": "files/study-words.flux",
+    "tag": "library-3",
+    "sha256": "2e79c23ab974d5392ac66288da9bbc9c95652714b9cbb7525be8220091ae22b4"
+  },
+  {
+    "path": "files/tilt.flux",
+    "tag": "library-3",
+    "sha256": "d30c100df57d1e01a1d90c131bbb5d56842d59b4ddd23570dddc3b44e58c6947"
+  },
+  {
+    "path": "files/wash.flux",
+    "tag": "library-3",
+    "sha256": "153cbc563a11804596b72b16096d8c087ad0695cc53ba918a4b79ff08ba1357d"
+  },
+  {
+    "path": "projects/i-brought-you-the-moon/i-brought-you-the-moon.flux",
+    "tag": "library-3",
+    "sha256": "d60445e06e01aefa9fc1b3277cb05a2b949811405ed79ed36e1884819bf5cee7"
+  },
+  {
+    "path": "projects/i-brought-you-the-moon/i-brought-you-the-moon.fluxpack",
+    "tag": "library-3",
+    "sha256": "35f70e1207d80c6d6010ef955f1cc4ed27ad98ab5e7d04a2d13bfa4fc2249a72"
+  },
+  {
+    "path": "projects/the-callback-voice/comparison.mp4",
+    "tag": "library-3",
+    "sha256": "30dfd12ed72ecf133f3c66ca95e7cca7cc0d49101bb6d783ee53e7edc49f5418",
+    "asset": "the-callback-comparison.mp4"
+  },
+  {
+    "path": "projects/the-callback-voice/english.vtt",
+    "tag": "library-3",
+    "sha256": "f741e5559e9577d406090576a3b740ef89ff9770bb5571d9fb4c0c126a2c97c0",
+    "asset": "the-callback-english.vtt"
+  },
+  {
+    "path": "projects/the-callback-voice/voice.mp4",
+    "tag": "library-3",
+    "sha256": "342dbbae8e51dba6332575adc3a5a9e470cd0fec6967126c18ddfae7f1b5b02e",
+    "asset": "the-callback-voice.mp4"
+  },
+  {
+    "path": "projects/the-city-that-plays-itself/the-city-that-plays-itself.flux",
+    "tag": "library-3",
+    "sha256": "8d973cc144ad781f8e285cc652e70940132da8d2c4d4c9b7dae8ba6a5cb127c7"
+  },
+  {
+    "path": "projects/the-city-that-plays-itself/the-city-that-plays-itself.fluxpack",
+    "tag": "library-3",
+    "sha256": "a23e9ede7ac9bf7fb21278beee45d98e43d5bde727b5d16b909d98f54b3e45e2"
+  },
+  {
+    "path": "projects/the-night-the-bed-set-sail/the-night-the-bed-set-sail.flux",
+    "tag": "library-3",
+    "sha256": "d9c73055843479cee376a278660c04b52c06b7b678cc18b3a57de502ffc7af09"
+  },
+  {
+    "path": "projects/the-night-the-bed-set-sail/the-night-the-bed-set-sail.fluxpack",
+    "tag": "library-3",
+    "sha256": "07495baef837ade282d1141a1f172340400493593660c795ac8ab0aa2b1aa925"
+  },
+  {
+    "path": "projects/the-raven-revisited/the-raven-revisited.flux.zip",
+    "tag": "library-3",
+    "sha256": "1b774beac541a365c1831dd3af995fe7c0b91019c8ecfa62a615a708031c1ab2"
+  },
+  {
+    "path": "projects/the-raven-revisited/the-raven-revisited.fluxpack",
+    "tag": "library-3",
+    "sha256": "2529572f7b412d8744eb12c772c20bbc2730a2a565c665a8ed9d40470001ad12"
+  },
+  {
+    "path": "projects/the-second-rain/the-second-rain.flux",
+    "tag": "library-3",
+    "sha256": "ade666a3c916551e56a6e2d36665b98a638cfebf633c3b63446930c26c0b8186"
+  },
+  {
+    "path": "projects/the-second-rain/the-second-rain.fluxpack",
+    "tag": "library-3",
+    "sha256": "28f87d8d29aacf813451ef73549ca1d985346dbd52df89e9eaeeed469452ed1a"
+  },
+  {
+    "path": "skills/flux-living-picture/flux-living-picture.flux",
+    "tag": "library-3",
+    "sha256": "638e7c730b6bf90e54bda2646decd59e361f43ab8db48942abd5dc5742ddac5f"
+  },
+  {
+    "path": "skills/flux-living-picture/flux-living-picture.zip",
+    "tag": "library-3",
+    "sha256": "3b242d40090b7c8753c666b34a22345fb05aae8d2fcaa279c632e348a409c78f"
+  },
+  {
+    "path": "skills/flux-playable-story/flux-playable-story.flux",
+    "tag": "library-3",
+    "sha256": "8d74ebbef2196812e165add812de452fca427851b68a82c68204836e9833c3ed"
+  },
+  {
+    "path": "skills/flux-playable-story/flux-playable-story.zip",
+    "tag": "library-3",
+    "sha256": "7393dd571a1c99e1d8bb3a93fe19f2e35f3ce33b176402a1caa1cb31db509726"
+  },
+  {
+    "path": "skills/flux-waveform-lip-sync/flux-waveform-lip-sync.flux",
+    "tag": "library-3",
+    "sha256": "797381649cfd236bd4e5b7f85bc67c03875dfb5c85f5b5b388e9b58346c293b0"
+  },
+  {
+    "path": "skills/flux-waveform-lip-sync/flux-waveform-lip-sync.zip",
+    "tag": "library-3",
+    "sha256": "54dd203165b49b287e2ef0aeda4ca45b593c3c4421819f4dfabf1fdd0ad3ffa9"
   }
 ]

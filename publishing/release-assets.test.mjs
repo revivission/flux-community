@@ -116,3 +116,86 @@ test('preserves neighboring markup and rejects an incomplete migration before ch
   assert.equal(readFileSync(file('gallery/index.html'), 'utf8'),
     source.replace(`'../${zip}?x=1&amp;y=2#notes'`, `"${release}library-1/Flux-examples.zip?x=1&amp;y=2#notes"`))
 })
+
+test('uses safe release filenames for encoded examples, skills, characters, films and captions', t => {
+  const { assets, add, file, write, stage } = fixture(t)
+  const cases = [
+    ['files/Ink & Echo.flux', 'Ink-and-Echo.flux'],
+    ['files/Doppelgänger.flux', 'Doppelganger.flux'],
+    ['files/Living Matter.fluxshow', 'Living-Matter.fluxshow'],
+    ['skills/flux-picture/flux-picture.zip'],
+    ['characters/reader/reader-practice.fluxpack'],
+    ['projects/bird/bird.flux.zip'],
+    ['projects/film/voice.mp4', 'the-callback-voice.mp4'],
+    ['projects/film/english.vtt', 'the-callback-english.vtt'],
+  ]
+  const watch = '<a href="https://www.youtube.com/watch?v=YJUxYV_qMG8">Watch</a>'
+  const links = cases.map(([path, asset]) => {
+    assets.push({ ...add(path, 'library-3'), asset })
+    const href = path.split('/').map(encodeURIComponent).join('/')
+    return `<a href="/flux-community/${href}?quality=1&amp;retry=2#part">Get</a>`
+  })
+  write('guide.html', watch + links.join(''))
+  stage()
+  const html = readFileSync(file('guide.html'), 'utf8')
+  assert.ok(html.startsWith(watch))
+  for (const [path, name = basename(path)] of cases) {
+    const url = release + 'library-3/' + name
+    assert.ok(html.includes(`href="${url}?quality=1&amp;retry=2#part"`))
+    assert.ok(readFileSync(file(path + '/index.html'), 'utf8').includes(`content="0;url=${url}"`))
+  }
+  assert.ok(checkSize(file('.')) > 0)
+})
+
+test('preserves old unlinked studies only when explicitly declared', t => {
+  const { assets, add, file, stage } = fixture(t)
+  const studies = ['luma-key', 'region-mask', 'text', 'trackpad'].map(id => add('files/study-' + id + '.flux'))
+  assets.push(...studies)
+  assert.throws(stage, /Missing download link/)
+  for (const study of studies) study.bookmarkOnly = true
+  stage()
+  for (const { path } of studies) assert.deepEqual(readdirSync(file(path)), ['index.html'])
+})
+
+for (const [problem, change, error] of [
+  ['an unsafe alias', f => { f.assets[0].asset = '../archive.zip' }, /Invalid library/],
+  ['an alias changing file type', f => { f.assets[0].asset = 'archive.mp4' }, /Invalid library/],
+  ['a URL in an alias', f => { f.assets[0].asset = 'archive.zip?x=.zip' }, /Invalid library/],
+  ['an encoded path separator', f => {
+    f.write('index.html', '<a href="/flux-community/files%2FFlux-examples.zip">Get</a>')
+  }, /Missing download link/],
+  ['a bookmark exception for another file', f => { f.assets[0].bookmarkOnly = true }, /Invalid library/],
+  ['case-insensitive collisions', f => {
+    f.assets.push({ ...f.add('skills/flux-demo/demo.zip'), asset: 'flux-examples.zip' })
+  }, /Duplicate library/],
+]) {
+  test('rejects ' + problem, t => {
+    const f = fixture(t)
+    change(f)
+    assert.throws(f.stage, error)
+    assert.equal(readFileSync(f.file(zip), 'utf8'), 'bytes of ' + zip)
+  })
+}
+
+test('final Pages check flags all leftover downloads, videos and unknown formats even below budget', t => {
+  const { write, stage, file } = fixture(t)
+  stage()
+  for (const name of ['.nojekyll', 'files/pose.webp', 'pagefind/pagefind.en_1.pf_meta', 'images/poster.jpg']) {
+    write(name, 'website asset')
+  }
+  const check = () => checkSize(file('.'))
+  assert.ok(check() > 0)
+  const leftovers = [
+    'files/A.flux', 'files/B.fluxshow', 'characters/a/actor.fluxpack', 'skills/new/demo.ZIP',
+    'projects/demo/film.mp4', 'projects/demo/film.vtt', 'video.mov', 'video.webm', 'sample.tar.gz', 'unknown.bin',
+  ]
+  for (const name of leftovers) write(name, 'small download')
+  assert.throws(check, err => err.message.includes('GitHub Releases') && leftovers.every(name => err.message.includes(name)))
+})
+
+test('final Pages check rejects symlinks even with a permitted extension', t => {
+  const { stage, file } = fixture(t)
+  stage()
+  symlinkSync('index.html', file('again.html'))
+  assert.throws(() => checkSize(file('.')), /regular Pages file/)
+})

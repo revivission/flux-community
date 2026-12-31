@@ -22,7 +22,7 @@ We rendered the film one spot at a time and joined the shots over a continuous s
 
 ## Running order
 
-Click a scene name and choose **Download raw file** for a single editable scene. In the full show the lamps are drawn for each sponsor’s original place in the sequence. If you move an ad, its receipt moves with it. The Hush pictures on the sheep are twelve captured frames, so editing the original ad leaves the dream intact.
+Select a scene name to inspect its editable source on GitHub. In the full show the lamps are drawn for each sponsor’s original place in the sequence. If you move an ad, its receipt moves with it. The Hush pictures on the sheep are twelve captured frames, so editing the original ad leaves the dream intact.
 
 | Cue | Start | Scene | Hold | Look or listen for |
 | --- | --- | --- | ---: | --- |

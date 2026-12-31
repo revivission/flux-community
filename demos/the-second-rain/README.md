@@ -8,11 +8,11 @@ You have a chain of mirrors in orbit and enough seed for one cloud. Can you turn
 
 Lightning flashes, sharp metallic sounds and sudden thunder. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. Both Flux 1.8 beta 5 (build 31) command-line tools rendered the full film with Three worlds at 0 and 1. The sound matched throughout. The guided film needs no input. A mouse or trackpad lets you operate the mirrors.
 
-[Player pack · 74.4 MiB](the-second-rain.fluxpack) · [Editable scene · 99.3 MiB](the-second-rain.flux)
+[Player pack · 74.4 MiB](https://github.com/revivission/flux-community/releases/download/library-3/the-second-rain.fluxpack) · [Editable scene · 99.3 MiB](https://github.com/revivission/flux-community/releases/download/library-3/the-second-rain.flux)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio** and press **⌘R** to start over. **⌘P** pauses and resumes.
+[Watch The Second Rain on YouTube](https://youtu.be/eaRWB-iqIWs) or run the film in Flux to control the mirrors. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio** and press **⌘R** to start over. **⌘P** pauses and resumes.
 
 Listen for a pebble hitting the empty copper dish. At about **0:30**, the first drops strike it. Four seconds later the mirrors close. Remember what the dish sounds like. The next time it rings, there’s water in it.
 

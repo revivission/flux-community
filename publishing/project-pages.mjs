@@ -165,32 +165,21 @@ function showGuide(p) {
   return nodes.childNodes
 }
 
-function screening(feature, p) {
+function screeningDownloads(p) {
   const src = files(p)
-  const image = one(feature, 'img')
-  const wrapper = image.parentNode
-  const container = parseFragment(`<section class="screening not-content" aria-label="Watch the film">
-    <div class="cuts">
-      <a href="${src}voice.mp4" aria-current="true">Remake</a>
-      <a href="${src}comparison.mp4">Side by side</a>
-      <span>${clock(Math.round(p.screening.duration_seconds))} · English CC</span>
-    </div>
-    <video controls playsinline preload="none" poster="${src}preview.jpg" src="${src}voice.mp4" aria-label="Remake">
-      <track kind="captions" label="English" srclang="en" src="${src}english.vtt">
-    </video>
-    <div class="moments" hidden></div>
-    <script type="module" src="${src}screening.js"></script>
+  const duration = clock(Math.round(p.screening.duration_seconds))
+  const section = parseFragment(`<section aria-label="Film downloads">
+    <p><a href="${src}voice.mp4">Download the remake · MP4 · ${duration}</a> ·
+      <a href="${src}comparison.mp4">Download the side-by-side comparison · MP4 · ${duration}</a> ·
+      <a href="${src}english.vtt">Download English captions · VTT</a></p>
   </section>`).childNodes[0]
-  const moments = one(container, 'div', 'class', 'moments')
-  for (const { seconds, label } of p.screening.moments) {
-    const button = parseFragment('<button type="button"></button>').childNodes[0]
-    button.attrs.push({ name: 'data-time', value: String(seconds) })
-    text(button, clock(Math.round(seconds)) + ' · ' + label)
-    dom.appendChild(moments, button)
+  const moments = p.screening.moments.map(m => clock(Math.round(m.seconds)) + ' ' + m.label)
+  if (moments.length) {
+    const guide = parseFragment('<p></p>').childNodes[0]
+    text(guide, 'In both downloads · ' + moments.join(' · '))
+    dom.appendChild(section, guide)
   }
-  dom.insertBefore(wrapper, container, image)
-  dom.detachNode(image)
-  wrapper.attrs.find(a => a.name === 'class').value += ' with-screening'
+  return section
 }
 
 function detail(template, p, lessons) {
@@ -224,9 +213,11 @@ function detail(template, p, lessons) {
     dom.appendChild(copy, hint)
   }
   if (p.screening) {
-    screening(feature, p)
-    const style = parseFragment(`<link rel="stylesheet" href="${files(p)}screening.css">`).childNodes[0]
-    dom.appendChild(one(page, 'head'), style)
+    const link = one(parseFragment('<a href=""></a>'), 'a')
+    set(link, 'href', p.screening.watch.url)
+    link.attrs.push({ name: 'class', value: 'video ' + attr(one(copy, 'p'), 'class') })
+    text(link, p.screening.watch.label)
+    dom.insertBefore(copy, link, one(copy, 'div', 'class', 'downloads'))
   }
   set(one(feature, 'a', 'class', 'source'), 'href', `${repo}/tree/${p.revision}/demos/${p.slug}`)
   if (lessons.includes(p)) {
@@ -240,6 +231,7 @@ function detail(template, p, lessons) {
   const extras = parseFragment(`<p><a href="${base}generated/sample-license/">Flux sample license</a> · <a href="${repo}/blob/${p.revision}/demos/${p.slug}/regression.json">Regression test</a></p>`)
   body.childNodes = [
     feature,
+    ...(p.screening ? [screeningDownloads(p)] : []),
     heading('play-the-demo'), ...notes(p.play),
     ...(p.show ? showGuide(p) : []),
     heading('experiment'), ...notes(p.change),
@@ -268,10 +260,6 @@ export function renderProjects(output, projects) {
       throw new Error('Invalid project slug or revision')
     const dir = join(library, p.slug)
     mkdirSync(dir)
-    if (p.screening) {
-      for (const name of ['screening.js', 'screening.css'])
-        writeFileSync(join(output, 'projects', p.slug, name), readFileSync(join(import.meta.dirname, name)))
-    }
     writeFileSync(join(dir, 'index.html'), detail(page, p, lessons))
     if (!lessons.includes(p)) cards.push({ title: p.title, html: card(source(template), p) })
   }
