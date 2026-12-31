@@ -23,6 +23,14 @@
 
 For first use, include elapsed time, first hesitation and any hint for every case, even a pass. Distinguish independent success from completion after help.
 
+## Build 32 observations
+
+For the [frame counter check](https://revivission.github.io/flux-community/release/#read-the-frame-counter), record each app separately. Note the project, render width, display refresh rate, audio output and whether Adaptive resolution and Match display refresh were enabled. Keep the opening seconds separate from steady playback.
+
+- Record **shown** and **sent** together. Keep a dash if the app shows one.
+- Note when the picture held, sound broke up or timing drifted. If both picture and sound were smooth, include that too.
+- Was the window fully visible, covered or shared? Try the same section again with only one condition changed.
+
 ## Build 31 observations
 
 For the [playback comparison](https://revivission.github.io/flux-community/release/#compare-playback-in-editor-and-player), record each project and app separately. Include your Mac model, macOS version, build, output width, sound setting and several frame counter readings during playback. Note whether the width changed. Keep the first seconds after starting or resuming separate from steady playback.
