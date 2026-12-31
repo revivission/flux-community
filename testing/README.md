@@ -1,5 +1,7 @@
 # Help test Flux on a Mac
 
+**Using Flux 1.8.0 (32)?** [Compare shown and sent frames](https://revivission.github.io/flux-community/release/#read-the-frame-counter) on the same display in Editor and Player, one app at a time. [Record the results](report.md#build-32-observations) alongside what you saw and heard.
+
 **Using Flux 1.8.0 (31)?** Try [The Callback](https://revivission.github.io/flux-community/library/the-callback/) and [Could You Hold This End?](https://revivission.github.io/flux-community/library/could-you-hold-this-end/). Both contain bright changes in light. [Compare playback](https://revivission.github.io/flux-community/release/#compare-playback-in-editor-and-player) at the same output width in both apps, then [record the results](report.md#build-31-observations). Keep the previous apps and original projects separate.
 
 **Using Flux 1.8.0 (30)?** Run the [ten-minute check](#ten-minute-check) in both apps. In Editor, [compare automatic and manual transitions](rehearsal.md#show-05--compare-automatic-and-manual-transitions). Keep your earlier apps and original files separate. [Read the beta 4 notes](https://revivission.github.io/flux-community/release/#flux-18-beta-4--build-30).
