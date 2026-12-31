@@ -44,6 +44,16 @@ The build reuses the Project library layout. Include the documentation home page
 3. The assembler preserves each graph verbatim in a 1920 × 1080 show with timed holds, straight cuts and looping off. Use a provisional empty show hash on the first local build. The expected mismatch reports the computed SHA-256. Record it, rebuild, then inspect the actual download in Flux Editor before submitting. Confirm cue order, transitions and audio in **Run show**. The CLI renders fixed decks, so render the individual scenes for frame comparisons.
 4. The generated show must fit within 512 MiB. Check the staged size in the build log and allow room for the search index under the [Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Keep the assembled download out of Git. To restore an earlier show, rebuild the corresponding revision with its manifest and scenes together.
 
+## Add a YouTube viewing link
+
+Add one entry per video to [videos.json](videos.json). Check the public title and duration against the video. Use the 11-character YouTube ID, a short descriptive title and the running time in minutes and seconds.
+
+- Pair an `example` slug with its `tutorial` number for the gallery and the example page.
+- List the matching project slugs in `projects` for the Project library and project pages. Set `showTitle` to `true` when the project card needs to distinguish a related film or tutorial from the project itself.
+- Use `guides` for specific lessons, such as `start#make-a-four-second-sticker`. Omit the fragment to put the link in the introduction.
+
+A video can have several destinations. Keep existing hand-written viewing links in place. The build preserves them and checks that the selected pages and cards exist. Preview the site after building and check that each watch link opens the intended video. Keep downloadable films on GitHub Releases.
+
 ## Link to a screening
 
 [The Callback · Voice remake](../demos/the-callback-voice/) pairs a short editable exercise with two downloadable films. Include a standalone Markdown link in the introduction of the demo guide for viewing on YouTube. Use the canonical watch URL, as in `[Watch Giving Everything a Voice on YouTube · 4:42](https://www.youtube.com/watch?v=YJUxYV_qMG8)`. Label each edition with its own running time. A project can opt in with a `screening` object in [regression.json](../demos/the-callback-voice/regression.json). Give the shared duration in `duration_seconds` and an array of `moments`, each with a `label` and a start time in `seconds`. Keep the normal reference duration and controls specific to the exercise.

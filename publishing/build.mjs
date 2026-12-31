@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import { parse } from 'parse5'
 import { parse as parseYaml } from 'yaml'
 import { stageReleaseAssets } from './release-assets.mjs'
+import { stageViewing } from './viewing.mjs'
 import { stageProjects } from './projects.mjs'
 import { stageCharacters } from './characters.mjs'
 
@@ -122,7 +123,7 @@ function downloads(root, revision, slug, files, output) {
   return { preview, scene }
 }
 
-export function build(root, releaseAssets = []) {
+export function build(root, releaseAssets = [], videos = []) {
   const revision = git(root, 'rev-parse', 'HEAD').trim()
   const output = join(root, '_site')
   const docs = join(root, 'docs')
@@ -154,10 +155,13 @@ export function build(root, releaseAssets = []) {
   stageCharacters(root, output, revision)
   stageProjects(root, output, revision)
   if (releaseAssets.length) stageReleaseAssets(output, releaseAssets)
+  if (videos.length) stageViewing(output, videos)
 }
 
 if (import.meta.main) {
   const assets = JSON.parse(readFileSync(join(import.meta.dirname, 'release-assets.json')))
   if (!Array.isArray(assets)) throw new Error('Expected an array of library downloads')
-  build(join(import.meta.dirname, '..'), assets)
+  const videos = JSON.parse(readFileSync(join(import.meta.dirname, 'videos.json')))
+  if (!Array.isArray(videos) || !videos.length) throw new Error('Expected a list of YouTube videos')
+  build(join(import.meta.dirname, '..'), assets, videos)
 }
