@@ -150,16 +150,6 @@
     "sha256": "727469e01bd7987c75bea090e546caa5d4c757169e77d5ed74272e4aa27eb522"
   },
   {
-    "path": "projects/the-second-rain/the-second-rain.flux",
-    "tag": "library-2",
-    "sha256": "6bbe23eea56397272d4a2e98b5956411efa019e174abb6b7406a8b6fc46996da"
-  },
-  {
-    "path": "projects/the-second-rain/the-second-rain.fluxpack",
-    "tag": "library-2",
-    "sha256": "aa67d8f83dec6464991de137660e53f3c699a6ab12f338aa88bbda667242d101"
-  },
-  {
     "path": "projects/turing-machine/turing-machine.flux",
     "tag": "library-2",
     "sha256": "552789ed2739e53e4e9f907bfbbe1e2ac6cc40bb3d55f62957beb5c68523929a"

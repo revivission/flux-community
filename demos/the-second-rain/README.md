@@ -6,13 +6,13 @@ You have a chain of mirrors in orbit and enough seed for one cloud. Can you turn
 
 ![Lightning strikes the ocean beside two rock spires as a storm rolls over a green river delta.](preview.jpg)
 
-Lightning flashes, sharp metallic sounds and sudden thunder. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. We tested the opening and controls in Flux Player and Editor 1.8 beta 3 (build 29) and rendered both views with the matching Editor CLI. In Flux 1.8 beta 5 (build 31), the Editor and Player command-line tools rendered the full film with Three worlds at 0 and at 1. Both views kept the same sound. The guided film needs no input. A mouse or trackpad lets you operate the mirrors.
+Lightning flashes, sharp metallic sounds and sudden thunder. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. Both Flux 1.8 beta 5 (build 31) command-line tools rendered the full film with Three worlds at 0 and 1. The sound matched throughout. The guided film needs no input. A mouse or trackpad lets you operate the mirrors.
 
-[Player pack · 74.4 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-second-rain.fluxpack) · [Editable scene · 99.3 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-second-rain.flux)
+[Player pack · 74.4 MiB](the-second-rain.fluxpack) · [Editable scene · 99.3 MiB](the-second-rain.flux)
 
 ## First play
 
-Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio** and press **⌘R** to start over. **⌘P** pauses and resumes.
+Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio** and press **⌘R** to start over. **⌘P** pauses and resumes.
 
 Listen for a pebble hitting the empty copper dish. At about **0:30**, the first drops strike it. Four seconds later the mirrors close. Remember what the dish sounds like. The next time it rings, there’s water in it.
 
@@ -30,7 +30,7 @@ The live slider changes the view while the water keeps moving. In this fictional
 
 **Operate the mirrors.** Select **Live** under **Takes**. Pause with **⌘P**, reset with **⌘R**, then move **Automatic voyage** from **1** to **0** while paused. Resume and press the landscape right away. Hold for about thirty seconds, sweeping the light along the ice. Release when the rain starts. If the ice is still there and no rain fell, press again. The clock is running, so give the planet time to recover. Return to **Live** and reset when you’re done.
 
-If playback stalls repeatedly, weather can fall behind the story and the far storm can disappear. Try a smaller viewer and restart.
+If you have an earlier copy from Library 2, download the updated file above. The weather now keeps up through longer gaps between frames. If playback still stutters, try a smaller viewer and restart.
 
 ## Make it yours
 
@@ -40,6 +40,10 @@ How long can you leave the mirrors on and still get a storm on the far side? Try
 
 ## Repeat the check
 
-Pause, rewind, wait a few seconds and resume. Listen for the copper strike. In the guided run, check the first shower near **0:30**, the basin’s own rain near **3:05** and the far storm near **6:19**. At 640 × 360 and 12 fps, the two full renders with **Three worlds** at 0 and 1 had identical stereo samples. [Regression case](regression.json) · [Report a playback issue](https://github.com/revivission/flux-community/issues/new?template=bug.yml) with your app, build, setting and the first difference you noticed.
+Pause, rewind, wait a few seconds and resume. Listen for the copper strike. In the guided run, check the first shower near **0:30**, the basin’s own rain near **3:05**, the far storm near **6:19** and a third answering drop near **6:33**. At 640 × 360 and 12 fps, the two full renders with **Three worlds** at 0 and 1 had identical stereo samples.
+
+For the slow-frame check, repeat a sequence of gaps of 11,500, 700, 9,700, 1,890, 3,410, 15,430, 451 and 4,100 sample frames at 48 kHz. Check the full seven minutes from a fresh start and after a paused rewind. Expect 120 triggers, including three from **An answering drop** and one from **The far storm**.
+
+[Regression case](regression.json) · [Report a playback issue](https://github.com/revivission/flux-community/issues/new?template=bug.yml) with your app, build, setting and the first difference you noticed.
 
 **Credits and reuse** · Revivission Studio made *The Second Rain* with AI assistance for the scene, landscape paintings and guide. The globe uses procedural maps. The sound effects were synthesized for the film. See **Help → Sample License** in Flux for terms and credits when remixing and sharing this sample.

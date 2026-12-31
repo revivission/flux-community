@@ -168,7 +168,7 @@ The mirrors can make it rain once. Can the planet do it again? Watch a fern unfu
 
 **Playable film** · 7 minutes · Stereo · Offline · Optional mouse or trackpad
 
-Lightning flashes and sudden thunder. Start at low volume. Tested in Flux Player and Editor 1.8 beta 3 (build 29). Both build 31 command-line tools rendered the complete film and the Three worlds experiment.
+Lightning flashes and sudden thunder. Start at low volume. Both Flux 1.8 beta 5 (build 31) command-line tools rendered the complete film and the Three worlds experiment. This revision keeps the late rain and thunder in sync through longer gaps between frames.
 
 [Watch the voyage or try the mirrors →](the-second-rain/README.md)
 

@@ -4,8 +4,8 @@
   "scene": "the-second-rain.flux",
   "pack": "the-second-rain.fluxpack",
   "sha256": {
-    "the-second-rain.flux": "6bbe23eea56397272d4a2e98b5956411efa019e174abb6b7406a8b6fc46996da",
-    "the-second-rain.fluxpack": "aa67d8f83dec6464991de137660e53f3c699a6ab12f338aa88bbda667242d101"
+    "the-second-rain.flux": "ade666a3c916551e56a6e2d36665b98a638cfebf633c3b63446930c26c0b8186",
+    "the-second-rain.fluxpack": "28f87d8d29aacf813451ef73549ca1d985346dbd52df89e9eaeeed469452ed1a"
   },
   "reference": {
     "tool": "Flux Editor and Player CLI",
