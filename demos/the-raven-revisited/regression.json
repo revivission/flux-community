@@ -1,0 +1,36 @@
+{
+  "title": "The Raven (Revisited)",
+  "edition": "Painted glass",
+  "scene": "the-raven-revisited.flux.zip",
+  "pack": "the-raven-revisited.fluxpack",
+  "sha256": {
+    "the-raven-revisited.flux.zip": "1b774beac541a365c1831dd3af995fe7c0b91019c8ecfa62a615a708031c1ab2",
+    "the-raven-revisited.fluxpack": "2529572f7b412d8744eb12c772c20bbc2730a2a565c665a8ed9d40470001ad12"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 3",
+    "build": 29,
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "start_seconds": 0,
+    "duration_seconds": 623,
+    "frames": 18690,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 29904000,
+    "patches": 728,
+    "links": 1098,
+    "input": "Play from zero with audio enabled and Reading level at 1."
+  },
+  "change": {
+    "control": "Reading level",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 12,
+    "expect": "The voice and room sounds fall silent.",
+    "keep": "The same painted panes move on the same cues.",
+    "unchanged_decoded_track": "picture",
+    "restore": 1
+  }
+}
