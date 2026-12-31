@@ -8,11 +8,11 @@ A little boat can sail three waves across a quilt. Then it bumps into the end of
 
 Start at low volume for the taps and splashes. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux Player and the Flux Editor command line in 1.8 beta 3 (build 29). Other builds and live Editor playback are unverified.
 
-[Player pack · 55 MiB](the-night-the-bed-set-sail.fluxpack) · [Editable scene · 74 MiB](the-night-the-bed-set-sail.flux) · [Watch on YouTube](https://youtu.be/MIp5lHK4AZ4)
+[Player pack · 55 MiB](https://github.com/revivission/flux-community/releases/download/library-3/the-night-the-bed-set-sail.fluxpack) · [Editable scene · 74 MiB](https://github.com/revivission/flux-community/releases/download/library-3/the-night-the-bed-set-sail.flux) · [Watch on YouTube](https://youtu.be/MIp5lHK4AZ4)
 
 ## First play
 
-[Watch The Night the Bed Set Sail on YouTube](https://youtu.be/MIp5lHK4AZ4) or play it in Flux. For the Flux files, choose **Download raw file** on GitHub. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **960 × 540** below the picture. Click **Sound → Enable audio** if needed, close the panel and press **⌘R**. Use **⌘P** to pause or resume.
+[Watch The Night the Bed Set Sail on YouTube](https://youtu.be/MIp5lHK4AZ4) or play it in Flux. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **960 × 540** below the picture. Click **Sound → Enable audio** if needed, close the panel and press **⌘R**. Use **⌘P** to pause or resume.
 
 Follow the little red flag when the boat goes over the end of the bed. Where does it turn up when the wind fills the curtain?
 

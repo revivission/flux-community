@@ -8,11 +8,11 @@ You asked for a night-light. I took a jar outside. The first thing I caught was 
 
 Start at low volume for the glass taps. The scene plays offline on a Mac with Flux. All media are embedded. Tested in Flux Player and with the Flux Editor command line in 1.8 beta 3 (build 29). Other builds and live Editor playback are unverified.
 
-[Player pack · 11 MiB](i-brought-you-the-moon.fluxpack) · [Editable scene · 15 MiB](i-brought-you-the-moon.flux) · [YouTube Short](https://www.youtube.com/shorts/WDJZ62xOhV0)
+[Player pack · 11 MiB](https://github.com/revivission/flux-community/releases/download/library-3/i-brought-you-the-moon.fluxpack) · [Editable scene · 15 MiB](https://github.com/revivission/flux-community/releases/download/library-3/i-brought-you-the-moon.flux) · [YouTube Short](https://www.youtube.com/shorts/WDJZ62xOhV0)
 
 ## First play
 
-[Watch I Brought You the Moon on YouTube Shorts](https://www.youtube.com/shorts/WDJZ62xOhV0) or open the pack in Flux Player. On GitHub, choose **Download raw file** to save a copy.
+[Watch I Brought You the Moon on YouTube Shorts](https://www.youtube.com/shorts/WDJZ62xOhV0) or open the pack in Flux Player.
 
 The story starts on its own. Keep the wide canvas. The tall window in the middle is the whole painting. Choose **Sound → Enable audio**, close the panel and press **⌘R** to start again. Press **⌘P** to pause or resume.
 

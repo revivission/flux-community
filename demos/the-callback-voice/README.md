@@ -2,17 +2,19 @@
 
 **Four readings · 10 seconds · Stereo** · [All demos](../README.md)
 
-Eight actors want one solo. None of them has a mouth. Watch the 3:25 film, try four readings in ten seconds or open any of the eight production scenes in Flux Editor.
+Eight actors want one solo. None of them has a mouth. Watch the audition on YouTube, try four readings in ten seconds or open any of the eight production scenes in Flux Editor.
 
 ![A sweater, fan, lamp and phone stand above a red accordion, a steaming kettle, a camera and a toaster on a theater stage.](preview.jpg)
 
 The lamp pulses, a phone rings and voices overlap. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. We rendered both settings with the Flux Editor 1.8 beta 3 CLI (build 29). Other builds are unverified.
 
-[Watch the remake](voice.mp4) · [Compare both films](comparison.mp4) · [English captions](english.vtt)
+[Watch Giving Everything a Voice on YouTube · 4:42](https://www.youtube.com/watch?v=YJUxYV_qMG8)
+
+[Download the remake · MP4 · 3:25](https://github.com/revivission/flux-community/releases/download/library-3/the-callback-voice.mp4) · [Download the side-by-side comparison · MP4 · 3:25](https://github.com/revivission/flux-community/releases/download/library-3/the-callback-comparison.mp4) · [Download English captions · VTT](https://github.com/revivission/flux-community/releases/download/library-3/the-callback-english.vtt)
 
 [Player pack · 2.8 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-callback-voice.fluxpack) · [Editable scene · 4.0 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-callback-voice.flux) · [The original audition](../the-callback/README.md)
 
-Flux Community hosts both complete screenings. The films share one soundtrack. In the comparison, the original is on the left and the Voice remake is on the right. The short exercise contains the four “Pick me” readings, with the director and room effects set aside.
+The two downloaded films share a soundtrack and English captions. In the comparison, the original is on the left and the Voice remake is on the right. The short exercise contains the four “Pick me” readings, with the director and room effects set aside.
 
 ## First play
 
@@ -20,7 +22,7 @@ Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** 
 
 Four actors say “Pick me.” Follow the collar, the paper pleats, the light on the floor and the receiver. Can you tell who is talking with the sound off?
 
-**Compare the films.** At **0:21**, the sweater tugs on the receiver. The phone tips toward the sweater in the remake. At **2:53**, the argument over the solo begins. At **3:12**, watch the lamp as all eight voices overlap. The other seven actors fall silent just in time for its last line.
+**Compare the downloaded films.** At **0:21**, the sweater tugs on the receiver. The phone tips toward the sweater in the remake. At **2:53**, the argument over the solo begins. At **3:12**, watch the lamp as all eight voices overlap. The other seven actors fall silent just in time for its last line.
 
 **Edit the production.** [Choose one of the eight scenes](https://github.com/revivission/flux-community/tree/main/demos/the-callback-voice/scenes). Each file opens on its own in Flux Editor, with the actors and recordings inside. Try **The Solo** at 20 seconds to follow the lamp through the argument. The scene guide gives a different moment to try in every file.
 

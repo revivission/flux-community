@@ -32,13 +32,13 @@ The desk lamp brightens in short bursts. Tested in Flux Editor and Player 1.8 be
 
 [![Eight objects talk over one another on a two-level stage.](the-callback-voice/preview.jpg)](the-callback-voice/README.md)
 
-Can you follow the lamp when all eight actors talk at once? Watch the remake, compare it with the original, then give four character patches their own lines.
+Can you follow the lamp when all eight actors talk at once? Watch the audition on YouTube, download the side-by-side comparison, then give four character patches their own lines.
 
-**Character patches** · 3:25 film and comparison with captions · 10-second offline stereo exercise · [Eight editable production scenes for Mac](the-callback-voice/scenes/README.md)
+**Character patches** · 3:25 remake and comparison downloads with captions · 10-second offline stereo exercise · [Eight editable production scenes for Mac](the-callback-voice/scenes/README.md)
 
 Tested with the Flux Editor 1.8 beta 3 CLI (build 29). Start at low volume.
 
-[Watch and try the Voice inputs →](the-callback-voice/README.md)
+[Try the Voice inputs →](the-callback-voice/README.md) · [Watch the 4:42 film on YouTube](https://youtu.be/YJUxYV_qMG8)
 
 ## [Mark’s audition](marks-audition/README.md)
 
@@ -206,7 +206,7 @@ The mirrors can make it rain once. Can the planet do it again? Watch a fern unfu
 
 Lightning flashes and sudden thunder. Start at low volume. Both Flux 1.8 beta 5 (build 31) command-line tools rendered the complete film and the Three worlds experiment. This revision keeps the late rain and thunder in sync through longer gaps between frames.
 
-[Watch the voyage or try the mirrors →](the-second-rain/README.md)
+[Try the mirrors →](the-second-rain/README.md) · [Watch the 7:01 film on YouTube](https://youtu.be/eaRWB-iqIWs)
 
 ## [The Quiet Year](the-quiet-year/README.md)
 

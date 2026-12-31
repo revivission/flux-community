@@ -8,11 +8,11 @@ Follow one hammer out of the bell tower, across the canal and over a winter city
 
 Repeated bright flashes follow the bell strikes. Start at low volume. Each file plays offline on a Mac with Flux. We tested Flux Editor and Player 1.8 beta 3 (build 29). Other builds are unverified for this edition.
 
-[Player pack · 73.2 MiB](the-city-that-plays-itself.fluxpack) · [Editable scene · 97.7 MiB](the-city-that-plays-itself.flux) · [30-second tower study](../carol-of-the-bells/README.md)
+[Player pack · 73.2 MiB](https://github.com/revivission/flux-community/releases/download/library-3/the-city-that-plays-itself.fluxpack) · [Editable scene · 97.7 MiB](https://github.com/revivission/flux-community/releases/download/library-3/the-city-that-plays-itself.flux) · [30-second tower study](../carol-of-the-bells/README.md)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound, then press **⌘R** to start from the first hammer strike. Press **⌘P** to pause or resume.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Enable sound, then press **⌘R** to start from the first hammer strike. Press **⌘P** to pause or resume.
 
 At **0:31**, follow the spark across the canal. At **0:59**, look back through the arch for the little clock tower. By **2:00**, the bells are trading light across the whole island. Stay for the last chord at **2:21**.
 

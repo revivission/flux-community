@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
@@ -209,7 +209,12 @@ for (const [problem, change, error] of [
   })
 }
 
-function addScreening(dir) {
+const watchUrl = 'https://www.youtube.com/watch?v=YJUxYV_qMG8'
+
+function addScreening(dir, url = watchUrl) {
+  const guide = join(dir, 'README.md')
+  const watch = `[Watch <em>Planes</em> on YouTube · 4:42](${url})`
+  writeFileSync(guide, readFileSync(guide, 'utf8').replace('## First play', watch + '\n\n## First play'))
   const path = join(dir, 'regression.json')
   const manifest = JSON.parse(readFileSync(path))
   manifest.screening = { duration_seconds: 12, moments: [{ seconds: 3.5, label: '<em>Plane</em>' }] }
@@ -221,20 +226,31 @@ function addScreening(dir) {
   writeFileSync(path, JSON.stringify(manifest))
 }
 
-test('screens two verified cuts with captions, plain text bookmarks and no autoplay', t => {
+test('links to YouTube and stages both cuts and captions for release without a web player', t => {
   const { dir, stage, output } = fixture(t)
   addScreening(dir)
   stage()
   const html = readFileSync(join(output, 'library', slug, 'index.html'), 'utf8')
-  assert.match(html, /<video controls.*playsinline.*preload="none"/)
-  assert.doesNotMatch(html, /autoplay/)
-  assert.match(html, /<track kind="captions"/)
-  assert.match(html, /data-time="3.5">0:04 · &lt;em&gt;Plane&lt;\/em&gt;/)
-  for (const file of ['voice.mp4', 'comparison.mp4', 'english.vtt', 'screening.js', 'screening.css']) {
-    assert.ok(html.includes(`/flux-community/projects/${slug}/${file}`))
-    const source = file.startsWith('screening.') ? import.meta.dirname : dir
-    assert.deepEqual(readFileSync(join(output, 'projects', slug, file)), readFileSync(join(source, file)))
+  assert.doesNotMatch(html, /<video|<track|<iframe|screening\.(js|css)/)
+  assert.ok(html.includes(`href="${watchUrl}"`))
+  assert.match(html, /Watch &lt;em&gt;Planes&lt;\/em&gt; on YouTube · 4:42/)
+  assert.match(html, /Download the remake · MP4 · 0:12/)
+  assert.match(html, /Download the side-by-side comparison · MP4 · 0:12/)
+  assert.match(html, /Download English captions · VTT/)
+  assert.match(html, /0:04 &lt;em&gt;Plane&lt;\/em&gt;/)
+  for (const file of ['voice.mp4', 'comparison.mp4', 'english.vtt']) {
+    assert.ok(html.includes(`<a href="/flux-community/projects/${slug}/${file}">`))
+    assert.deepEqual(readFileSync(join(output, 'projects', slug, file)), readFileSync(join(dir, file)))
   }
+  for (const file of ['screening.js', 'screening.css']) {
+    assert.equal(existsSync(join(output, 'projects', slug, file)), false)
+  }
+})
+
+test('a screening requires an unambiguous YouTube watch URL', t => {
+  const { dir, stage } = fixture(t)
+  addScreening(dir, 'https://www.youtube.com.example.org/watch?v=YJUxYV_qMG8')
+  assert.throws(stage, /Missing YouTube watch link/)
 })
 
 for (const file of ['voice.mp4', 'comparison.mp4', 'english.vtt']) {

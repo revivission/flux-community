@@ -10,6 +10,8 @@ A skill gives an agent a repeatable way to help you make something in Flux. You 
 
 **[Try Home Light](flux-living-picture/examples/home.md)** · [Read the skill](flux-living-picture/SKILL.md) · [Check the result](flux-living-picture/tests/crossing.md)
 
+[Download skill ZIP](https://github.com/revivission/flux-community/releases/download/library-3/flux-living-picture.zip) · [Download editable scene](https://github.com/revivission/flux-community/releases/download/library-3/flux-living-picture.flux)
+
 The example draws its own harbor and accepts a replacement PNG. Use Flux Editor on an Apple silicon Mac and Python 3 for the optional builder.
 
 ## Make objects talk
@@ -20,6 +22,8 @@ The example draws its own harbor and accepts a replacement PNG. Use Flux Editor 
 
 **[Try the five-second example](flux-waveform-lip-sync/examples/kitchen.md)** · [Read the skill](flux-waveform-lip-sync/SKILL.md) · [Check the result](flux-waveform-lip-sync/tests/audition.md)
 
+[Download skill ZIP](https://github.com/revivission/flux-community/releases/download/library-3/flux-waveform-lip-sync.zip) · [Download editable scene](https://github.com/revivission/flux-community/releases/download/library-3/flux-waveform-lip-sync.flux)
+
 Start with Flux Editor on an Apple silicon Mac. The example can generate its own test sounds with Python 3. For dialogue, bring a separate recording for each object.
 
 ## Let the viewer into a story
@@ -29,6 +33,8 @@ Start with Flux Editor on an Apple silicon Mac. The example can generate its own
 > Let me signal a boat from a lighthouse. Have it answer in my rhythm, then carry on with the story. If I just watch, let the keeper take my place.
 
 **[Try Across the Sound](flux-playable-story/examples/signal.md)** · [Read the skill](flux-playable-story/SKILL.md) · [Check the result](flux-playable-story/tests/replays.md)
+
+[Download skill ZIP](https://github.com/revivission/flux-community/releases/download/library-3/flux-playable-story.zip) · [Download editable scene](https://github.com/revivission/flux-community/releases/download/library-3/flux-playable-story.flux)
 
 Use Flux Editor on an Apple silicon Mac and Python 3 for the example builder. Try the viewer or Full Pad. Six recorded gestures let you compare different endings to the interaction.
 
@@ -51,7 +57,7 @@ description: Float paper lanterns across a night sky and let the viewer steer th
 ---
 ```
 
-Use lowercase letters, numbers and single hyphens. The card title defaults to **Paper Lanterns**. Add an optional `title` field to preserve special spelling or capitalization. A recipe is enough to publish a card. To add a still or an editable download, include a 16:9 `examples/preview.png` or a self-contained `examples/scene.flux`. The build packages the committed skill folder as a ZIP and never runs its scripts. Use regular files and keep hidden files and symbolic links out of the folder.
+Use lowercase letters, numbers and single hyphens. The card title defaults to **Paper Lanterns**. Add an optional `title` field to preserve special spelling or capitalization. A recipe is enough to publish a card. To add a still or an editable download, include a 16:9 `examples/preview.png` or a self-contained `examples/scene.flux`. The build packages the committed skill folder as a ZIP and never runs its scripts. Maintainers publish the ZIP and any editable scene on GitHub Releases before the site goes live. Use regular files and keep hidden files and symbolic links out of the folder.
 
 If the skill schedules recordings, teach the [audio cue recipe](https://revivission.github.io/flux-community/cookbook/#schedule-audio-cues) inside the folder. Keep each cue high until a frame sees it, allow a low frame between starts and keep opening cues low while time is zero. Include a skipped frame and a long paused rewind in the checks.
 

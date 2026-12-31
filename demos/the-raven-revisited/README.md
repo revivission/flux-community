@@ -8,11 +8,11 @@ At first the man thinks his visitor will leave him. Later he asks if he will eve
 
 Grief, darkness, sudden knocks and a raised voice. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux Player and the Flux Editor command line in 1.8 beta 3 (build 29). Other builds and live Editor playback are unverified.
 
-[Player pack · 98 MiB](the-raven-revisited.fluxpack) · [Editable scene · 97 MiB ZIP](the-raven-revisited.flux.zip) · [Watch on YouTube](https://youtu.be/WhA35lh2eIM)
+[Player pack · 98 MiB](https://github.com/revivission/flux-community/releases/download/library-3/the-raven-revisited.fluxpack) · [Editable scene · 97 MiB ZIP](https://github.com/revivission/flux-community/releases/download/library-3/the-raven-revisited.flux.zip) · [Watch on YouTube](https://youtu.be/WhA35lh2eIM)
 
 ## First play
 
-[Watch The Raven (Revisited) on YouTube](https://youtu.be/WhA35lh2eIM) or play it in Flux. For the Flux files, choose **Download raw file** on GitHub. Open the pack directly in Flux Player. For Flux Editor, unzip the scene first and open a copy in **Play** mode. Choose **960 × 540** below the picture. Select **Sound → Enable audio** if needed, close the panel and press **⌘R** to begin. Use **⌘P** to pause or resume.
+[Watch The Raven (Revisited) on YouTube](https://youtu.be/WhA35lh2eIM) or play it in Flux. Open the pack directly in Flux Player. For Flux Editor, unzip the scene first and open a copy in **Play** mode. Choose **960 × 540** below the picture. Select **Sound → Enable audio** if needed, close the panel and press **⌘R** to begin. Use **⌘P** to pause or resume.
 
 Let your eyes adjust. The lamp comes up before the reader speaks. At **0:26** the first three knocks shake the door. At **3:00**, listen for a different surface.
 

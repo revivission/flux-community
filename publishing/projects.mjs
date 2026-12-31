@@ -53,6 +53,11 @@ function project(dir, slug, output, revision) {
         moments.some(m => !Number.isFinite(m?.seconds) || m.seconds < 0 || m.seconds >= seconds ||
           typeof m.label !== 'string' || !m.label.trim()))
       throw new Error(`Invalid screening for ${slug}`)
+    // Keep the viewing link separate from the two timed downloads. Only a
+    // canonical YouTube watch URL on its own line in the guide can supply it.
+    const watch = intro.match(/^\[([^\]\n]+)\]\((https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11})\)$/m)
+    if (!watch?.[1].trim()) throw new Error(`Missing YouTube watch link in ${slug}/README.md`)
+    screening.watch = { label: watch[1], url: watch[2] }
     // File names are fixed. Neither paths nor scripts come from the manifest.
     downloads.push('voice.mp4', 'comparison.mp4', 'english.vtt')
   }

@@ -36,6 +36,8 @@ For recordings started by the scene clock, [check audio cues](https://revivissio
 
 For an offline stereo demo with a reproducible edit, you can also publish a page in the [Project library](https://revivission.github.io/flux-community/library/). Follow [The Callback](the-callback/) and include a matching `regression.json`. The [publishing guide](../publishing/README.md#how-a-demo-reaches-the-project-library) explains which files and sections the site uses.
 
+For a new or changed library download, a maintainer will [publish the reviewed files on GitHub Releases](../publishing/README.md#publish-downloads-on-github-releases) and add the checksums before merging. For video, provide a YouTube viewing link and keep offline downloads separate.
+
 Have an idea or a work in progress? [Start a discussion](https://github.com/revivission/flux-community/discussions) and tell us the moment you want someone to try.
 
 [Back to the catalog](README.md)
