@@ -7,7 +7,7 @@ const repo = 'https://github.com/revivission/flux-community'
 const path = p => base + 'library/' + p.slug + '/'
 const files = p => base + 'projects/' + p.slug + '/'
 const attr = (node, key) => node.attrs?.find(a => a.name === key)?.value
-const series = ['turing-machine', 'exactly-one', 'next-word']
+const series = ['turing-machine', 'exactly-one', 'next-word', 'two-qubits']
 const seriesStyle = `<link rel="stylesheet" href="${base}library/inside-the-machine.css">`
 const number = p => String(series.indexOf(p.slug) + 1).padStart(2, '0')
 const shortTitle = p => p.title.split(' · ')[0]
@@ -68,7 +68,7 @@ function card(template, p, lesson = false) {
 function seriesFeature(template, lessons) {
   return `<section id="inside-the-machine" aria-labelledby="machine-title">
     <h2 id="machine-title">Inside the Machine</h2>
-    <p>Change a rule, teach a network and predict the next word. Start with a narrated lesson or jump straight into the lab.</p>
+    <p>Change a rule, teach a network, predict the next word or build a quantum circuit. Start with a narrated lesson or jump straight into the lab.</p>
     <div class="lessons">${lessons.map(p => card(template, p, true)).join('')}</div>
   </section>`
 }

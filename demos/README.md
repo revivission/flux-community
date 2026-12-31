@@ -222,7 +222,7 @@ Playback can start on opening. The light pulses at 6 Hz by default, with presets
 
 ## [Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine)
 
-Three lessons, each with a working lab. Follow a rule, teach a network, then change what a model predicts. Start with the volume low for narration.
+Four lessons, each with a working lab. Follow a rule, teach a network, change what a model predicts and try a quantum circuit. Start with the volume low for narration.
 
 ### [01 · One More · The Turing Machine](turing-machine/README.md)
 
@@ -259,3 +259,15 @@ Does the bat fly or hit the ball? Change one word, watch a tiny transformer reca
 Tested offline with the Flux Editor and Player 1.8 beta 5 command-line tools (build 31). Unzip the editable scene before opening it in Editor.
 
 [Play the lesson or try the temperature experiment →](next-word/README.md)
+
+### [04 · Two qubits · How quantum computers work](two-qubits/README.md)
+
+[![Two wires connect a pair of gates. The 64 measurements split between 00 and 11.](two-qubits/preview.jpg)](two-qubits/README.md)
+
+The two bits agree every time. Can you make them disagree on all 64 runs by adding one gate?
+
+**Interactive quantum circuit** · 4:05 lesson or direct lab · One pointer · Stereo · Offline
+
+Tested offline with the Flux Editor and Player command-line tools in 1.8 beta 6 (build 32). Unzip the editable scene before opening it in Editor.
+
+[Play the lesson or build a circuit →](two-qubits/README.md)
