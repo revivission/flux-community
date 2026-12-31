@@ -1,0 +1,97 @@
+/* External links only. The original gallery link remains the filter target. */
+.watch-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem 1.4rem;
+}
+.watch-links .watch-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .48rem;
+  min-height: 2rem;
+  margin: 0;
+  padding: .2rem 0;
+  font-size: .97rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--sl-color-accent-high, #76f1d0);
+  text-decoration: none;
+  text-underline-offset: .22em;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+.watch-links .watch-link::before {
+  content: "";
+  flex: none;
+  border-left: .55rem solid currentColor;
+  border-block: .36rem solid transparent;
+}
+.watch-links .watch-link span {
+  margin: 0;
+  font-size: .88rem;
+  font-weight: 450;
+  font-variant-numeric: tabular-nums;
+  color: #c1cace;
+}
+.watch-links .watch-link:is(:hover, :focus-visible) {
+  color: #fff;
+  text-decoration: underline;
+  background: transparent;
+}
+.intro .watch-detail {
+  max-width: 36rem;
+  margin-top: 1.2rem;
+}
+.watch-playlists { margin: .8rem 0; }
+.watch-gallery .watch-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  border: 1px solid #383f45;
+  border-radius: .72rem;
+  background: #101316;
+  overflow: hidden;
+}
+.watch-gallery .watch-card:has(.examples a[hidden]) { display: none; }
+.watch-gallery .watch-card:is(:hover, :focus-within) { border-color: #6befd0; }
+.watch-gallery .watch-card .examples {
+  display: flex;
+  flex: 1;
+  margin: 0;
+}
+.watch-gallery .examples a {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  outline-offset: -3px;
+}
+.watch-card .watch-tile {
+  margin: 0 1rem;
+  border-top: 1px solid #303a3e;
+  padding: .35rem 0;
+  gap: .1rem .8rem;
+}
+.watch-tile .watch-link { font-size: .91rem; }
+@media (min-width: 761px) {
+  .sl-markdown-content .watch-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Keep the project and its viewing link independently focusable. */
+.watch-project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: .55rem;
+}
+.watch-project-card .watch-project { margin: 0; }
+#inside-the-machine .watch-project-card .entry { height: auto; flex: 1; }
+/* Align with the copy column while the preview is alongside it. */
+@container (width > 48rem) {
+  .library > article .watch-project { margin-left: 64.5%; }
+}
+@container (35rem < width <= 48rem) {
+  #inside-the-machine .watch-project { margin-left: calc(42% + 1.2rem); }
+}
