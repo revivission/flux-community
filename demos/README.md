@@ -40,6 +40,18 @@ Tested with the Flux Editor 1.8 beta 3 CLI (build 29). Start at low volume.
 
 [Try the Voice inputs →](the-callback-voice/README.md) · [Watch the 4:42 film on YouTube](https://youtu.be/YJUxYV_qMG8)
 
+## [War of the Worlds 2027](war-of-the-worlds-2027/README.md)
+
+[![Two talking sweaters at their microphones as Dot posts about Mars.](war-of-the-worlds-2027/preview.jpg)](war-of-the-worlds-2027/README.md)
+
+Dot picks the topic. Six seconds of video later, the hosts are taking advice from every AI in the chat. Can you give Mike a straight face without changing his voice?
+
+**Fictional livestream** · 10 minutes · Stereo · Offline · No live inputs
+
+Brief flashes and sudden knocks. Start at low volume. Tested in Flux Player and with the Flux Editor CLI, 1.8 beta 8 (build 34).
+
+[Let Dot in →](war-of-the-worlds-2027/README.md)
+
 ## [Mark’s audition](marks-audition/README.md)
 
 [![A sweater stretches one sleeve across a stage toward a red phone. A yellow tape X lifts a corner.](marks-audition/preview.jpg)](marks-audition/README.md)
