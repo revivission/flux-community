@@ -22,6 +22,8 @@ Use Editor build 30 or later for automatic show playback. [Check a transition](t
 
 ## In the studio
 
+[Community Library 4](https://github.com/revivission/flux-community/releases/tag/library-4) adds three offline projects. Build a circuit in **Two qubits**, tune the hosts’ reactions in **War of the Worlds 2027** or separate music from sound effects in **Steamboat**. Each comes with a Player pack and an editable scene.
+
 [Community Library 3](https://github.com/revivission/flux-community/releases/tag/library-3) includes the corrected **Second Rain**, individual examples and shows, character patches, skills and both downloadable **Callback** screenings. [Watch Giving Everything a Voice on YouTube](https://www.youtube.com/watch?v=YJUxYV_qMG8).
 
 - [Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) takes you from a programmable tape to a neural network, a tiny language model and a two-qubit circuit. Each lesson ends with a lab you can run yourself.
