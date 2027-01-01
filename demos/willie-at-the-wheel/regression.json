@@ -1,0 +1,35 @@
+{
+  "title": "Willie at the Wheel",
+  "edition": "Pit trio",
+  "scene": "willie-at-the-wheel.flux",
+  "pack": "willie-at-the-wheel.fluxpack",
+  "sha256": {
+    "willie-at-the-wheel.flux": "8cd3acff4aff0911842331c5a2320cde9d95d1a10452afc3f512ae361d553fe5",
+    "willie-at-the-wheel.fluxpack": "83bfd7c9fc2b45f0e8f6bf106d13aff421e74bb7c7b5148aeb94a82305baa45a"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 8",
+    "build": 34,
+    "width": 640,
+    "height": 360,
+    "fps": 24,
+    "start_seconds": 0,
+    "duration_seconds": 8,
+    "frames": 192,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 384000,
+    "patches": 282,
+    "links": 393
+  },
+  "change": {
+    "control": "Music",
+    "from": 0.8,
+    "to": 0,
+    "observe_seconds": 4.35,
+    "expect": "The clarinet no longer answers as the cap comes down.",
+    "keep": "Willie whistles twice, the wheel creaks and the cap pops off on the same beats. Every picture frame stays the same.",
+    "unchanged_decoded_track": "video",
+    "restore": 0.8
+  }
+}

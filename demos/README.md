@@ -76,6 +76,18 @@ Tested with Flux Player and the Flux Editor CLI on 1.8 beta 3 (build 29), then o
 
 [Play or remix the lesson →](come-on-in/README.md) · [Watch the 5:10 film on YouTube](https://youtu.be/bGuSYp3YaRM)
 
+## [Willie at the Wheel](willie-at-the-wheel/README.md)
+
+[![Willie winks at us with both hands on a steamboat wheel.](willie-at-the-wheel/preview.jpg)](willie-at-the-wheel/README.md)
+
+The wheel sticks. Willie’s cap goes flying. Take the band out for a turn and see if his glance at the audience still makes you laugh.
+
+**Animated short** · 8 seconds · Stereo · Offline on Mac · No input required for playback
+
+Start at low volume for the whistles and pop. Tested in Flux Player and Editor and with the Editor command line on 1.8 beta 8 (build 34). Other builds are untested.
+
+[Play the scene or try the painted glass experiment →](willie-at-the-wheel/README.md)
+
 ## [I Brought You the Moon](i-brought-you-the-moon/README.md)
 
 [![Two hands lift a glass jar past a star and bring down a golden moon.](i-brought-you-the-moon/preview.jpg)](i-brought-you-the-moon/README.md)
