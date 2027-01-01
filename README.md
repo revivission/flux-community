@@ -2,17 +2,21 @@
 
 Flux is a visual editor for real-time graphics, sound and interactive performances on macOS. Connect patches, play your compositions and learn from finished examples.
 
-## Flux 1.8 beta 6 · Build 32 for Mac
+## Flux 1.8 beta 9 · Build 35 for Mac
 
-[Download Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.6/Revivission-Flux-1.8.0-beta.6-arm64.zip) · [Download Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.6/Flux-Player-1.8.0-beta.6-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.6/SHA256SUMS) · [Release details](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.6)
+[Download Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.9/Revivission-Flux-1.8.0-beta.9-arm64.zip) · [Download Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.9/Flux-Player-1.8.0-beta.9-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.9/SHA256SUMS) · [Release details](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.9)
 
-Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and builds shows. **Flux Player** performs examples, packs and loops. Save previous copies of your apps and projects in a separate folder. Quit both apps. Verify the ZIPs against the matching checksums. Expand in Finder and check **About** for **1.8.0 (32)** in each app.
+Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and builds shows. **Flux Player** performs examples, packs and loops. Use the ZIPs and checksums together when beta 9 is listed on [Releases](https://github.com/revivission/flux-community/releases). If you’re testing a supplied kit, use the files and checksums from that kit.
 
-**Check playback.** [Compare shown and sent frames](https://revivission.github.io/flux-community/release/#read-the-frame-counter) in Editor and Player. Both apps reuse more artwork at 4K. Editor prioritizes visible thumbnails and reduces drift between automatic show cuts. Your current scenes and packs work without conversion.
+**Installing Build 35.** Quit both apps and keep earlier copies separate. Verify each ZIP against the matching **SHA256SUMS**. Expand the ZIPs in Finder, open the new copies and check **About** for **1.8.0 (35)**.
+
+**[Compare a picture with the output](https://revivission.github.io/flux-community/generated/classic-effects/#compare-with-the-original).** Open Chrysalis in Flux Editor and choose **Edit**. Click **Compare** in the Viewer. Use **Original** to switch between Lotus and Morpho on the left while the live output continues on the right. Press **⌘Return** to expand both pictures. Click **Compare** again to see the output alone. [Try the Build 35 checks](testing/README.md#build-35-checks).
+
+**Check the mix before playback.** In Build 32 and the first Build 34 kit, `flux show` can make a scene saved at zero audible. Use **View → Make Show** in Editor with those versions. The revised command keeps the first scene’s stored mix and warns about differences in later cues. Check existing shows separately.
 
 Use Editor build 30 or later for automatic show playback. [Check a transition](testing/rehearsal.md#show-05--compare-automatic-and-manual-transitions) with **Run show**, then take the preview by hand. Try the [ten-minute check](testing/README.md#ten-minute-check) and record [results separately for each app](testing/report.md).
 
-**Use Save As…** for a fresh copy. New saves and packs that depend on meter recovery require Build 29. Check [other compatibility requirements](https://revivission.github.io/flux-community/build-29/#before-you-exchange-files). To return to [beta 5](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.5), reopen the original projects with the previous apps.
+**Use Save As…** to keep your originals. Classic image effects and saved patch presets require Build 35. Mesh Studio features require Build 34 in Editor and Player, including inside a pack. MIDI meter recovery requires Build 29. [Check the file requirements](https://revivission.github.io/flux-community/generated/recovery/#reader-compatibility) before sharing. To return to [beta 6](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.6), reopen the original projects with the earlier apps.
 
 [Create with a GenAI agent](https://revivission.github.io/flux-community/agent/) or open **Help → Create with an Agent** in either app. See **Help → Sample License** for remix and sharing rights and credits for AI-generated material.
 
@@ -23,6 +27,8 @@ Use Editor build 30 or later for automatic show playback. [Check a transition](t
 ## In the studio
 
 [Community Library 4](https://github.com/revivission/flux-community/releases/tag/library-4) adds three offline projects. Build a circuit in **Two qubits**, tune the hosts’ reactions in **War of the Worlds 2027** or separate music from sound effects in **Steamboat**. Each comes with a Player pack and an editable scene.
+
+The same release includes the updated [examples archive](https://github.com/revivission/flux-community/releases/download/library-4/Flux-examples.zip), the [Sideband show](https://github.com/revivission/flux-community/releases/download/library-4/Sideband.fluxshow) and the [mesh study](https://github.com/revivission/flux-community/releases/download/library-4/study-mesh.flux). [Verify the three downloads](https://github.com/revivission/flux-community/releases/download/library-4/SHA256SUMS).
 
 [Community Library 3](https://github.com/revivission/flux-community/releases/tag/library-3) includes the corrected **Second Rain**, individual examples and shows, character patches, skills and both downloadable **Callback** screenings. [Watch Giving Everything a Voice on YouTube](https://www.youtube.com/watch?v=YJUxYV_qMG8).
 

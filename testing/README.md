@@ -1,5 +1,9 @@
 # Help test Flux on a Mac
 
+**Using Flux 1.8.0 (35)?** Try [Compare in the Edit Viewer](#build-35-checks) with the two pictures included in Chrysalis. [Record what you see](report.md#build-35-observations). For playback, mesh, Sideband and the command line, repeat the [Build 34 checks](#build-34-checks) with the new apps.
+
+**Using Flux 1.8.0 (34)?** Check [which kit you opened](maestro.md#prepare-a-folder) in both apps. If you have the earlier kit, [install Build 35](../README.md#flux-18-beta-9--build-35-for-mac) before trying the revised commands. Try the [Build 34 checks](#build-34-checks) and [record each result](report.md#build-34-observations).
+
 **Using Flux 1.8.0 (32)?** [Compare shown and sent frames](https://revivission.github.io/flux-community/release/#read-the-frame-counter) on the same display in Editor and Player, one app at a time. [Record the results](report.md#build-32-observations) alongside what you saw and heard.
 
 **Using Flux 1.8.0 (31)?** Try [The Callback](https://revivission.github.io/flux-community/library/the-callback/) and [Could You Hold This End?](https://revivission.github.io/flux-community/library/could-you-hold-this-end/). Both contain bright changes in light. [Compare playback](https://revivission.github.io/flux-community/release/#compare-playback-in-editor-and-player) at the same output width in both apps, then [record the results](report.md#build-31-observations). Keep the previous apps and original projects separate.
@@ -50,6 +54,30 @@ A test result belongs to a particular app, build and setup. Keep a [copy of the 
 - [Save, recover and keep working during export](saving.md) · 5–15 minutes per case.
 - [Recover a recording after sound stops](rehearsal.md#show-04--interrupted-stereo-recording) · 10 minutes in Editor.
 - [Repeat a long render](build-25.md#repeat-a-long-render) · Optional if you have a suitable scene.
+
+## Build 35 checks
+
+Read [Before you start](#before-you-start). Use Flux Editor for [Compare](https://revivission.github.io/flux-community/generated/classic-effects/#compare-with-the-original). Player can play Chrysalis. It has no Edit Viewer.
+
+**B35-01 · Original and Output.** Press **⇧⌘B**, search for **Chrysalis** and choose **Play**. Keep the bundled pictures. Switch to **Edit** with **⌘E**.
+
+1. Click **Compare** in the Viewer. If the Viewer says **Live**, press **⌘P** to pause. Note the picture under **Output** on the right.
+2. Use **Original** below the left pane to switch between **Lotus** and **Morpho**. Only the left picture should change. Press **⌘Return** to expand both panes, then press it again to return.
+3. Press **⌘P** to resume. The original should stay still as the output moves. Click **Compare** again to see the output alone.
+
+**B35-02 · Detached output.** Turn **Compare** back on. Press **⇧⌘D** to detach the Viewer. Expect only the rendered picture in the separate window. Press **⇧⌘D** again to dock it. Check that the two panes return. Reopen Chrysalis from Examples and switch to **Edit**. Expect a single output again.
+
+[Record the two results](report.md#build-35-observations). If Compare is unavailable in your own piece, check that an **Image Loader** contains a picture. The **Original** menu appears when there is more than one loaded picture to choose from.
+
+## Build 34 checks
+
+Read [Before you start](#before-you-start). Use disposable examples and a fresh folder. Choose the cases relevant to your setup.
+
+- **B34-01 · Playback.** Open Afterglow in Play in each app, one at a time. Click the FPS reading for **Playback Health**. Compare **shown** and **sent** during the same passage. Keep Adaptive resolution and the display fixed. In the resolution menu turn **Match display refresh** off to request 60 fps, then restore the original choice. Did the motion or sound change?
+- **B34-02 · Mesh handoff.** In Editor open the [mesh study](https://revivission.github.io/flux-community/mesh/). Set Mesh Focus **Radius** to 0, restore 10 and move **Focus** from 3.2 to 4. Look for a change in sharpness between the globe and ring. Choose **File → Export Flux Pack…**. In Player use **File → Open Pack or Loop…** to compare the same view.
+- **B34-03 · Sideband.** In Editor start [Sideband](https://revivission.github.io/flux-community/sideband/) with an example you can share. Rehearse Host and Demo without devices. With permission, share only the numbered demo. Keep Host live until B follows a visible edit. Take B live. Return to Host and check that sharing remains active. Choose **Stop sharing**. Did the window feed end?
+- **B34-04 · Optional recording.** Read [what can be recorded](https://revivission.github.io/flux-community/privacy/). Wear headphones and get permission before recording. Use only test material. Application audio can include other windows of the selected app on macOS 15.2 or later. In the studio, set Master low and enable Sound to make Mute available. Record a short narration with **Include microphone audio**. Say a test phrase during **Mute**. Choose **Stop recording** and review the local movie. Your voice should continue through Mute. Turn off **Levels** and disconnect any camera or shared window separately. Check both Editors.
+- **B34-05 · Command line.** [Check the saved mix](maestro.md#check-the-saved-mix) and inspect a pack using the command from each app. Keep playback off until you’ve checked the show’s master level.
 
 ## Before you start
 
