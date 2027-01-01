@@ -1,0 +1,35 @@
+{
+  "title": "Steamboat",
+  "edition": "At the wheel and on deck",
+  "scene": "steamboat.flux",
+  "pack": "steamboat.fluxpack",
+  "sha256": {
+    "steamboat.flux": "7db9d5e0fe191aa4930431a7e3e4731160aeccf36217731664b2a65391ceadca",
+    "steamboat.fluxpack": "3eb135e373ca06969ba02086c75edc7facd172235e09e5e45efc043ac20c6ef7"
+  },
+  "reference": {
+    "tool": "Flux Editor CLI",
+    "version": "1.8 beta 8",
+    "build": 34,
+    "width": 640,
+    "height": 360,
+    "fps": 24,
+    "start_seconds": 0,
+    "duration_seconds": 18,
+    "frames": 432,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 864000,
+    "patches": 831,
+    "links": 1258
+  },
+  "change": {
+    "control": "Music",
+    "from": 0.8,
+    "to": 0,
+    "observe_seconds": 12.5,
+    "expect": "The band falls silent in both scenes, from the opening at the wheel through the scattered bones on deck.",
+    "keep": "The two whistles, wheel creak, cap pop, sputter, blast and clattering bones keep their timing. The picture stays the same across the cut at eight seconds.",
+    "unchanged_decoded_track": "video",
+    "restore": 0.8
+  }
+}

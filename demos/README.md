@@ -76,17 +76,17 @@ Tested with Flux Player and the Flux Editor CLI on 1.8 beta 3 (build 29), then o
 
 [Play or remix the lesson →](come-on-in/README.md) · [Watch the 5:10 film on YouTube](https://youtu.be/bGuSYp3YaRM)
 
-## [Willie at the Wheel](willie-at-the-wheel/README.md)
+## [Steamboat](steamboat/README.md)
 
-[![Willie winks at us with both hands on a steamboat wheel.](willie-at-the-wheel/preview.jpg)](willie-at-the-wheel/README.md)
+[![Willie winks at the wheel. On deck, a puff of steam sends Bones flying.](steamboat/preview.jpg)](steamboat/README.md)
 
-The wheel sticks. Willie’s cap goes flying. Take the band out for a turn and see if his glance at the audience still makes you laugh.
+Willie whistles as he steers. Little Whistle wants a turn. Watch what happens to Bones on the second pull, then hold him in midair and move the painted glass.
 
-**Animated short** · 8 seconds · Stereo · Offline on Mac · No input required for playback
+**Animated short** · 18 seconds · Stereo · Offline on Mac · No input required for playback
 
-Start at low volume for the whistles and pop. Tested in Flux Player and Editor and with the Editor command line on 1.8 beta 8 (build 34). Other builds are untested.
+Start at low volume for the whistle blast. Tested in Flux Player and Flux Editor 1.8 beta 8 (build 34). Other builds are untested.
 
-[Play the scene or try the painted glass experiment →](willie-at-the-wheel/README.md)
+[Play Steamboat or try the glass experiment →](steamboat/README.md)
 
 ## [I Brought You the Moon](i-brought-you-the-moon/README.md)
 
