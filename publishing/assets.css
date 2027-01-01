@@ -339,3 +339,19 @@ footer{margin-top:26px}
 footer{flex-wrap:wrap;gap:18px}
 dialog li,.recipe details p{overflow-wrap:anywhere}
 @media(max-width:760px){.bundle{margin-left:auto}.brand{font-size:1.1rem}header{flex-wrap:wrap;padding-block:9px}}
+
+.withdrawn{font-size:.9rem;color:var(--muted);overflow-wrap:anywhere;display:block}
+.withdrawn strong{color:var(--accent);display:block}
+header .withdrawn{max-width:32em}
+.recipe .actions:has(.withdrawn){align-items:start;flex-wrap:wrap;gap:12px}
+.recipe .actions>div:has(.withdrawn){width:100%;text-align:left}
+.recipe .actions>div:has(.withdrawn) small{text-align:left}
+@media(max-width:925px){header:has(.withdrawn){flex-wrap:wrap;padding-block:10px}}
+
+.recipe .choose{margin:10px 0 18px;font-size:.96rem}
+.recipe .alternate{border-top:1px solid var(--line);margin:0;padding:0}
+.recipe .alternate summary{font-weight:670;color:var(--ink);padding:15px 0;font-size:1.04rem}
+.recipe .alternate[open] summary{color:var(--accent);padding-bottom:0}
+.recipe .alternate ol{margin-bottom:20px}
+.recipe .alternate li p,.recipe .hint{overflow-wrap:anywhere}
+.recipe .credits{border-top:1px solid var(--line);padding-top:16px}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "steamboat",
-  "edition": "1",
+  "edition": "2",
   "name": "Steamboat",
   "summary": "Meet the cast, dress the deck and cue the sound effects.",
   "cover": "steamboat/depth-1-0.webp",
@@ -58,12 +58,12 @@
   ],
   "bundle": {
     "role": "collection",
-    "bytes": 63004778,
-    "size": "63.00 MB",
-    "sha256": "1dd6a01bc12d2b6940ec9417b106d44230d5b7c7116495ac383a016ffa00e3ae",
+    "bytes": 63013420,
+    "size": "63.01 MB",
+    "sha256": "87bf970d13977d390074fe910b5e0f163cf0e18921021d4de6f7cfee3f1c07f1",
     "format": "ZIP",
     "members": {
-      "steamboat/README.md": "ce8e1173a4c19182016e18f01abcccea123e94cdc01b680ca8cc635e550a1017",
+      "steamboat/README.md": "037e430b399900fbfb78d6f749073ed3087740e90c46a4c2b719d7bf7e71a281",
       "steamboat/cast/bones-apart/bones-apart-practice.flux": "d7c96900e4e31b9b901c556ec974010fad1d6c7de5749afa8ca7fcd7a857a811",
       "steamboat/cast/bones-apart/bones-apart-practice.fluxpack": "ef2d4ccdc14e2f0aa2061a24f9480de9ea201f750a2cb69e12ca96fe2ad7e92c",
       "steamboat/cast/bones-apart/bones-apart.flux": "3d883b5e57c63bb12560a8b00cf4d9bbaddc3f369184fdc51e97f25020993b1f",
@@ -98,9 +98,9 @@
       "steamboat/glass/print-grain.png": "109395e9b7e33ce0406dfa8aa4cacf38eaa8594964b5e90ceaea10213cf93cfa",
       "steamboat/glass/riverbank.png": "03bc104ea720486a8ed4ba051111be1aa3f618cba4b11c4959f08dce48c37758",
       "steamboat/glass/wheel-support.png": "24f0f6c23a9c02a3a8945aad5f3533adad7a4fc9a5e2fb628005ce3e7271f5aa",
-      "steamboat/index.html": "3b9e43a5d74a503a317fba05659c2caace14c19e32903992a1667b778b27a760",
-      "steamboat/sha256.txt": "87ed1126071242b7d04992e408fd7a21a78f5ff77b5a578b62b3fd9658ec8aef"
+      "steamboat/index.html": "41ec633c1287f1c3a767785b79712b787ba442e5c117650c6ec6654046c8d6dc",
+      "steamboat/sha256.txt": "8aad69f58e93a85fa871f10261195f6e218dd642e63066ee68cdd3151c9c4226"
     },
-    "name": "steamboat-v1-collection.zip"
+    "name": "steamboat-v2-collection.zip"
   }
 }

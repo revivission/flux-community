@@ -48,23 +48,31 @@
       ],
       "steps": [
         [
-          "Choose your starting point",
-          "Use Stage for your own scene. To try the controls first, open the editable rehearsal in Editor or the loop in Flux Player."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Stage and press Return."
         ],
         [
-          "Place the actor",
-          "In Flux Editor press ⌘F, add a Stage and choose Load .flux… in the Inspector. Choose steamboat-v1-willie.flux. Connect Art to a normal Blend’s Layer above your background."
+          "Load the Stage",
+          "Select Stage. In the Inspector choose Load .flux… and open steamboat-v1-willie.flux. Find Render on the canvas (⌘0 fits the graph)."
         ],
         [
-          "Take over the rehearsal",
-          "Leave playback running. Below Media Inputs set Perform to 0. Move the gesture controls between 0 and 1."
+          "Show the character",
+          "Drag from Stage’s Art output to Render’s Image input. Willie holds the wheel. If paused, press ⌘P to resume."
         ],
         [
-          "Try a pose",
-          "Turn Helm slowly. Raise Cap to toss the hat, then move Face to 0.75 for a wink."
+          "Connect a control",
+          "Press ⌘F, search for Number and click the row named Number. Select that patch and set Value to 0.5 in the Inspector. Drag its Value output to the Helm input on Stage."
+        ],
+        [
+          "Try a gesture",
+          "Select the Number patch to change its Value. Move Value from 0 to 1 to turn the wheel. For a second control, connect another Number to Cap. Raise its Value to 1 to lift the hat."
+        ],
+        [
+          "Reset",
+          "Return Helm’s Number to 0.5. If you connected Cap, return its Number to 0.5 too."
         ]
       ],
-      "hint": "Set Perform to 1 to resume the rehearsal. The Stage embeds a snapshot. Reload it to pick up later edits.",
+      "hint": "Use Art for transparency. To add scenery, connect it to Base on a normal Blend, Art to Layer and the Blend’s Image output to Render. Reload the Stage to pick up later file edits.",
       "id": "steamboat-willie",
       "version": 1,
       "title": "Willie at the Wheel",
@@ -76,7 +84,8 @@
           "sha256": "e9c2f94a0f122a58cf8fe3cc1f34d06d72e439316037935faeedf934d36efbd3",
           "format": "FLUX",
           "member": "steamboat/cast/willie/willie.flux",
-          "name": "steamboat-v1-willie.flux"
+          "name": "steamboat-v1-willie.flux",
+          "embeds": []
         },
         {
           "role": "rehearsal",
@@ -85,7 +94,29 @@
           "sha256": "9e867cab0f701a7963bb2782763812fbf1ed5a8d9dad3d9bfceff36ddd6681a0",
           "format": "FLUX",
           "member": "steamboat/cast/willie/willie-practice.flux",
-          "name": "steamboat-v1-willie-practice.flux"
+          "name": "steamboat-v1-willie-practice.flux",
+          "embeds": [
+            "steamboat-willie@1/stage",
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original",
+            "steamboat-wheel-support@1/original",
+            "steamboat-canopy@1/original"
+          ],
+          "guide": [
+            [
+              "Start the loop",
+              "Open steamboat-v1-willie-practice.flux in Flux Editor. If you see the patch canvas, press ⌘E for Play. You should see a silent six-second performance on deck. Press ⌘P if paused."
+            ],
+            [
+              "Try a gesture",
+              "Leave playback running. Below Media Inputs set Perform to 0. Turn Helm slowly to move both hands with the wheel. Raise Cap to 1 and set Face to 0.75 for a wink."
+            ],
+            [
+              "Reset",
+              "Set Perform to 1 to resume the automatic performance."
+            ]
+          ]
         },
         {
           "role": "player",
@@ -94,7 +125,29 @@
           "sha256": "2edf27226df55d26bbfdbd116f07380f9b667393c48a068e56db17d192687b64",
           "format": "FLUXPACK",
           "member": "steamboat/cast/willie/willie-practice.fluxpack",
-          "name": "steamboat-v1-willie-practice.fluxpack"
+          "name": "steamboat-v1-willie-practice.fluxpack",
+          "embeds": [
+            "steamboat-willie@1/stage",
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original",
+            "steamboat-wheel-support@1/original",
+            "steamboat-canopy@1/original"
+          ],
+          "guide": [
+            [
+              "Start the loop",
+              "Open steamboat-v1-willie-practice.fluxpack in Flux Player. You should see a silent six-second performance on deck. Press ⌘P if paused."
+            ],
+            [
+              "Try a gesture",
+              "Leave playback running. Below Media Inputs set Perform to 0. Turn Helm slowly to move both hands with the wheel. Raise Cap to 1 and set Face to 0.75 for a wink."
+            ],
+            [
+              "Reset",
+              "Set Perform to 1 to resume the automatic performance."
+            ]
+          ]
         }
       ],
       "preview": "steamboat/willie.webp",
@@ -151,23 +204,31 @@
       ],
       "steps": [
         [
-          "Choose your starting point",
-          "Use Stage for your own scene. To try the controls first, open the editable rehearsal in Editor or the loop in Flux Player."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Stage and press Return."
         ],
         [
-          "Place the actor",
-          "In Flux Editor press ⌘F, add a Stage and choose Load .flux… in the Inspector. Choose steamboat-v1-little-whistle.flux. Connect Art to a normal Blend’s Layer above your background."
+          "Load the Stage",
+          "Select Stage. In the Inspector choose Load .flux… and open steamboat-v1-little-whistle.flux. Find Render on the canvas (⌘0 fits the graph)."
         ],
         [
-          "Take over the rehearsal",
-          "Leave playback running. Below Media Inputs set Perform to 0. Move the gesture controls between 0 and 1."
+          "Show the character",
+          "Drag from Stage’s Art output to Render’s Image input. The whistle stands upright. If paused, press ⌘P to resume."
         ],
         [
-          "Try a pose",
-          "Start with Puff at 0. Raise Pull and Squash together. Release them and raise Puff."
+          "Connect a control",
+          "Press ⌘F, search for Number and click the row named Number. Select that patch and set Value to 0 in the Inspector. Drag its Value output to the Pull input on Stage."
+        ],
+        [
+          "Try a gesture",
+          "Select the Number patch to change its Value. Raise Value to 1 to tug the ring. For steam, connect another Number to Puff. Release Pull to 0 and raise Puff to 1."
+        ],
+        [
+          "Reset",
+          "Set both connected Numbers back to 0."
         ]
       ],
-      "hint": "Set Perform to 1 to resume the rehearsal. The Stage embeds a snapshot. Reload it to pick up later edits.",
+      "hint": "Use Art for transparency. To add scenery, connect it to Base on a normal Blend, Art to Layer and the Blend’s Image output to Render. Reload the Stage to pick up later file edits.",
       "id": "steamboat-little-whistle",
       "version": 1,
       "title": "Little Whistle",
@@ -179,7 +240,8 @@
           "sha256": "8a28b37f1cf2ef4194f2a7a81233763f6b441c20e01b55a22ad30967c151c7cc",
           "format": "FLUX",
           "member": "steamboat/cast/little-whistle/little-whistle.flux",
-          "name": "steamboat-v1-little-whistle.flux"
+          "name": "steamboat-v1-little-whistle.flux",
+          "embeds": []
         },
         {
           "role": "rehearsal",
@@ -188,7 +250,27 @@
           "sha256": "46b34ca2e3873d344a78ef70b54e11a99bd3e5694b3e6247299e0571801f22ee",
           "format": "FLUX",
           "member": "steamboat/cast/little-whistle/little-whistle-practice.flux",
-          "name": "steamboat-v1-little-whistle-practice.flux"
+          "name": "steamboat-v1-little-whistle-practice.flux",
+          "embeds": [
+            "steamboat-little-whistle@1/stage",
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original"
+          ],
+          "guide": [
+            [
+              "Start the loop",
+              "Open steamboat-v1-little-whistle-practice.flux in Flux Editor. If you see the patch canvas, press ⌘E for Play. You should see a silent six-second performance on deck. Press ⌘P if paused."
+            ],
+            [
+              "Try a gesture",
+              "Leave playback running. Below Media Inputs set Perform to 0. Keep Puff at 0. Raise Pull and Squash to 1 together. Release them and raise Puff to see the steam."
+            ],
+            [
+              "Reset",
+              "Set Perform to 1 to resume the automatic performance."
+            ]
+          ]
         },
         {
           "role": "player",
@@ -197,7 +279,27 @@
           "sha256": "51d909002aa05eb55d2c56d270bec5d1afa06cbc132baf9d15cd0173da52e8c2",
           "format": "FLUXPACK",
           "member": "steamboat/cast/little-whistle/little-whistle-practice.fluxpack",
-          "name": "steamboat-v1-little-whistle-practice.fluxpack"
+          "name": "steamboat-v1-little-whistle-practice.fluxpack",
+          "embeds": [
+            "steamboat-little-whistle@1/stage",
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original"
+          ],
+          "guide": [
+            [
+              "Start the loop",
+              "Open steamboat-v1-little-whistle-practice.fluxpack in Flux Player. You should see a silent six-second performance on deck. Press ⌘P if paused."
+            ],
+            [
+              "Try a gesture",
+              "Leave playback running. Below Media Inputs set Perform to 0. Keep Puff at 0. Raise Pull and Squash to 1 together. Release them and raise Puff to see the steam."
+            ],
+            [
+              "Reset",
+              "Set Perform to 1 to resume the automatic performance."
+            ]
+          ]
         }
       ],
       "preview": "steamboat/little-whistle.webp",
@@ -255,23 +357,31 @@
       ],
       "steps": [
         [
-          "Choose your starting point",
-          "Use Stage for your own scene. To try the controls first, open the editable rehearsal in Editor or the loop in Flux Player."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Stage and press Return."
         ],
         [
-          "Place the actor",
-          "In Flux Editor press ⌘F, add a Stage and choose Load .flux… in the Inspector. Choose steamboat-v1-bones.flux. Connect Art to a normal Blend’s Layer above your background."
+          "Load the Stage",
+          "Select Stage. In the Inspector choose Load .flux… and open steamboat-v1-bones.flux. Find Render on the canvas (⌘0 fits the graph)."
         ],
         [
-          "Take over the rehearsal",
-          "Leave playback running. Below Media Inputs set Perform to 0. Move the gesture controls between 0 and 1."
+          "Show the character",
+          "Drag from Stage’s Art output to Render’s Image input. Bones stands with both feet down. If paused, press ⌘P to resume."
         ],
         [
-          "Try a pose",
-          "Set Step to 0.5 to tuck the leg, then 1 for the kick. Add Rock for balance and a little Nod."
+          "Connect a control",
+          "Press ⌘F, search for Number and click the row named Number. Select that patch and set Value to 0 in the Inspector. Drag its Value output to the Step input on Stage."
+        ],
+        [
+          "Try a gesture",
+          "Select the Number patch to change its Value. Move Value to 0.5 to tuck the leg, then to 1 for the kick. Connect a second Number’s Value output to Nod. Set it to 0.4 to tip the skull."
+        ],
+        [
+          "Reset",
+          "Set both Numbers to 0. The leg drops and the head returns to its resting position."
         ]
       ],
-      "hint": "Set Perform to 1 to resume the rehearsal. The Stage embeds a snapshot. Reload it to pick up later edits.",
+      "hint": "Use Art for transparency. To add scenery, connect it to Base on a normal Blend, Art to Layer and the Blend’s Image output to Render. Reload the Stage to pick up later file edits.",
       "id": "steamboat-bones",
       "version": 1,
       "title": "Bones",
@@ -283,7 +393,8 @@
           "sha256": "b0a5ac14f7b3a8f035c39bc5dabace57ae7693c8d1bba36ce987a240cc7ebcbc",
           "format": "FLUX",
           "member": "steamboat/cast/bones/bones.flux",
-          "name": "steamboat-v1-bones.flux"
+          "name": "steamboat-v1-bones.flux",
+          "embeds": []
         },
         {
           "role": "rehearsal",
@@ -292,7 +403,27 @@
           "sha256": "15a5c047329199f9ac3d311be21d1f3b6f7bd356919063fe7fcee15ff7679d1e",
           "format": "FLUX",
           "member": "steamboat/cast/bones/bones-practice.flux",
-          "name": "steamboat-v1-bones-practice.flux"
+          "name": "steamboat-v1-bones-practice.flux",
+          "embeds": [
+            "steamboat-bones@1/stage",
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original"
+          ],
+          "guide": [
+            [
+              "Start the loop",
+              "Open steamboat-v1-bones-practice.flux in Flux Editor. If you see the patch canvas, press ⌘E for Play. You should see a silent six-second performance on deck. Press ⌘P if paused."
+            ],
+            [
+              "Try a gesture",
+              "Leave playback running. Below Media Inputs set Perform to 0. Move Step to 0.5 to tuck one leg, then to 1 to kick. Raise Nod a little to tip the skull."
+            ],
+            [
+              "Reset",
+              "Set Perform to 1 to resume the automatic performance."
+            ]
+          ]
         },
         {
           "role": "player",
@@ -301,7 +432,27 @@
           "sha256": "0f1ae1b6b6248aed8b2ddc640d5d08604b78c6844c1ec92234d6dfb86ad9fe05",
           "format": "FLUXPACK",
           "member": "steamboat/cast/bones/bones-practice.fluxpack",
-          "name": "steamboat-v1-bones-practice.fluxpack"
+          "name": "steamboat-v1-bones-practice.fluxpack",
+          "embeds": [
+            "steamboat-bones@1/stage",
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original"
+          ],
+          "guide": [
+            [
+              "Start the loop",
+              "Open steamboat-v1-bones-practice.fluxpack in Flux Player. You should see a silent six-second performance on deck. Press ⌘P if paused."
+            ],
+            [
+              "Try a gesture",
+              "Leave playback running. Below Media Inputs set Perform to 0. Move Step to 0.5 to tuck one leg, then to 1 to kick. Raise Nod a little to tip the skull."
+            ],
+            [
+              "Reset",
+              "Set Perform to 1 to resume the automatic performance."
+            ]
+          ]
         }
       ],
       "preview": "steamboat/bones.webp",
@@ -360,23 +511,31 @@
       ],
       "steps": [
         [
-          "Choose your starting point",
-          "Use Stage for your own scene. To try the controls first, open the editable rehearsal in Editor or the loop in Flux Player."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Stage and press Return."
         ],
         [
-          "Place the actor",
-          "In Flux Editor press ⌘F, add a Stage and choose Load .flux… in the Inspector. Choose steamboat-v1-bones-apart.flux. Connect Art to a normal Blend’s Layer above your background."
+          "Load the Stage",
+          "Select Stage. In the Inspector choose Load .flux… and open steamboat-v1-bones-apart.flux. Find Render on the canvas (⌘0 fits the graph)."
         ],
         [
-          "Take over the rehearsal",
-          "Leave playback running. Below Media Inputs set Perform to 0. Move the gesture controls between 0 and 1."
+          "Show the character",
+          "Drag from Stage’s Art output to Render’s Image input. The skeleton is in one piece. If paused, press ⌘P to resume."
         ],
         [
-          "Try a pose",
-          "Try Action at 0.45, then at 0.63. Move Track and watch the skull ride the post. At 1 the bones reunite."
+          "Connect a control",
+          "Press ⌘F, search for Number and click the row named Number. Select that patch and set Value to 0 in the Inspector. Drag its Value output to the Action input on Stage."
+        ],
+        [
+          "Try a gesture",
+          "Select the Number patch to change its Value. Set Value to 0.45 to scatter the bones. At 0.63 connect another Number to Track and sweep it from 0 to 1 to slide the skull across the frame. Set Action to 1 to bring the pieces back."
+        ],
+        [
+          "Reset",
+          "Return the Number driving Action to 0. If connected, return Track’s Number to 0.5."
         ]
       ],
-      "hint": "For the split gag use Body behind the rope and Head above it. Disconnect Art so the performer only appears once.",
+      "hint": "To put the post between the pieces, use Body behind the rope and Head above it in separate Blends. Disconnect Art so the actor appears only once.",
       "id": "steamboat-bones-apart",
       "version": 1,
       "title": "Bones Apart",
@@ -388,7 +547,8 @@
           "sha256": "3d883b5e57c63bb12560a8b00cf4d9bbaddc3f369184fdc51e97f25020993b1f",
           "format": "FLUX",
           "member": "steamboat/cast/bones-apart/bones-apart.flux",
-          "name": "steamboat-v1-bones-apart.flux"
+          "name": "steamboat-v1-bones-apart.flux",
+          "embeds": []
         },
         {
           "role": "rehearsal",
@@ -397,7 +557,27 @@
           "sha256": "d7c96900e4e31b9b901c556ec974010fad1d6c7de5749afa8ca7fcd7a857a811",
           "format": "FLUX",
           "member": "steamboat/cast/bones-apart/bones-apart-practice.flux",
-          "name": "steamboat-v1-bones-apart-practice.flux"
+          "name": "steamboat-v1-bones-apart-practice.flux",
+          "embeds": [
+            "steamboat-bones-apart@1/stage",
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original"
+          ],
+          "guide": [
+            [
+              "Start the loop",
+              "Open steamboat-v1-bones-apart-practice.flux in Flux Editor. If you see the patch canvas, press ⌘E for Play. You should see a silent six-second performance on deck. Press ⌘P if paused."
+            ],
+            [
+              "Try a gesture",
+              "Leave playback running. Below Media Inputs set Perform to 0. Set Action to 0.45 to scatter the bones. At 0.63 move Track to slide the skull along the post. At 1 the bones reunite."
+            ],
+            [
+              "Reset",
+              "Set Perform to 1 to resume the automatic performance."
+            ]
+          ]
         },
         {
           "role": "player",
@@ -406,7 +586,27 @@
           "sha256": "ef2d4ccdc14e2f0aa2061a24f9480de9ea201f750a2cb69e12ca96fe2ad7e92c",
           "format": "FLUXPACK",
           "member": "steamboat/cast/bones-apart/bones-apart-practice.fluxpack",
-          "name": "steamboat-v1-bones-apart-practice.fluxpack"
+          "name": "steamboat-v1-bones-apart-practice.fluxpack",
+          "embeds": [
+            "steamboat-bones-apart@1/stage",
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original"
+          ],
+          "guide": [
+            [
+              "Start the loop",
+              "Open steamboat-v1-bones-apart-practice.fluxpack in Flux Player. You should see a silent six-second performance on deck. Press ⌘P if paused."
+            ],
+            [
+              "Try a gesture",
+              "Leave playback running. Below Media Inputs set Perform to 0. Set Action to 0.45 to scatter the bones. At 0.63 move Track to slide the skull along the post. At 1 the bones reunite."
+            ],
+            [
+              "Reset",
+              "Set Perform to 1 to resume the automatic performance."
+            ]
+          ]
         }
       ],
       "preview": "steamboat/bones-apart.webp",
@@ -452,19 +652,31 @@
       "scene": "glass-deck",
       "steps": [
         [
-          "Import the drawing",
-          "Choose Media → Import Media in Flux Editor and select steamboat-v1-riverbank.png. You can also load it in an Image Loader."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit."
         ],
         [
-          "Set the layer order",
-          "Put the bank on Base of a normal Blend. Put Deck on Layer. The riverbank fills the entire frame."
+          "Load the drawing",
+          "Choose File → Import Media… and select steamboat-v1-riverbank.png. Click its thumbnail or drag it onto the canvas to create an Image Loader."
         ],
         [
-          "Check the shot",
-          "Pan the bank a little behind the rail. Scale it to 1.06 first so the edges stay covered."
+          "Make a background",
+          "Press ⌘F, type Gradient and press Return. This gives you a background for the drawing."
+        ],
+        [
+          "Show the layer",
+          "Press ⌘F, type Blend and press Return. Find Render on the canvas (⌘0 fits the graph). Connect Gradient’s Image to Blend → Base and the Image Loader’s Image to Blend → Layer. Connect Blend → Image to Render → Image. Set Blend to Normal and Opacity to 1. The opaque bank, sky and water tower fill the viewer."
+        ],
+        [
+          "Try a fade",
+          "Lower Blend’s Opacity to 0. Watch the water tower disappear as you fade the bank."
+        ],
+        [
+          "Reset",
+          "Return Blend’s Opacity to 1."
         ]
       ],
-      "hint": "All the drawings share a 1600 × 900 frame. Keep the canvas intact so the pieces line up.",
+      "hint": "Use the bank behind everything else. For a pan, scale it to 1.06 first to cover the edges. Keep the full 1600 × 900 drawing area so the pieces line up.",
       "id": "steamboat-riverbank",
       "version": 1,
       "title": "Riverbank",
@@ -483,7 +695,8 @@
             255
           ],
           "member": "steamboat/glass/riverbank.png",
-          "name": "steamboat-v1-riverbank.png"
+          "name": "steamboat-v1-riverbank.png",
+          "embeds": []
         }
       ],
       "preview": "steamboat/riverbank.webp",
@@ -524,19 +737,31 @@
       "scene": "glass-deck",
       "steps": [
         [
-          "Import the drawing",
-          "Choose Media → Import Media in Flux Editor and select steamboat-v1-deck.png. You can also load it in an Image Loader."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit."
         ],
         [
-          "Set the layer order",
-          "Plug the riverbank into Blend → Base and the deck into Layer. Select Normal and set Opacity to 1."
+          "Load the drawing",
+          "Choose File → Import Media… and select steamboat-v1-deck.png. Click its thumbnail or drag it onto the canvas to create an Image Loader."
         ],
         [
-          "Check the shot",
-          "Look over the rail to see the river. Blend the performer above the planks so their feet stay visible."
+          "Make a background",
+          "Press ⌘F, type Gradient and press Return. This gives you a background for the drawing."
+        ],
+        [
+          "Show the layer",
+          "Press ⌘F, type Blend and press Return. Find Render on the canvas (⌘0 fits the graph). Connect Gradient’s Image to Blend → Base and the Image Loader’s Image to Blend → Layer. Connect Blend → Image to Render → Image. Set Blend to Normal and Opacity to 1. The planks and rail fill the lower frame. The space above the rail is clear."
+        ],
+        [
+          "Try a fade",
+          "Lower Blend’s Opacity to 0. Fade the rail and planks together."
+        ],
+        [
+          "Reset",
+          "Return Blend’s Opacity to 1."
         ]
       ],
-      "hint": "All the drawings share a 1600 × 900 frame. Keep the canvas intact so the pieces line up.",
+      "hint": "Connect Riverbank to Base and Deck to Layer to see the shore through the rail. Put the actor above both. Keep the full 1600 × 900 drawing area so the pieces line up.",
       "id": "steamboat-deck",
       "version": 1,
       "title": "Deck & rail",
@@ -555,7 +780,8 @@
             255
           ],
           "member": "steamboat/glass/deck.png",
-          "name": "steamboat-v1-deck.png"
+          "name": "steamboat-v1-deck.png",
+          "embeds": []
         }
       ],
       "preview": "steamboat/deck.webp",
@@ -597,19 +823,31 @@
       "scene": "willie",
       "steps": [
         [
-          "Import the drawing",
-          "Choose Media → Import Media in Flux Editor and select steamboat-v1-wheel-support.png. You can also load it in an Image Loader."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit."
         ],
         [
-          "Set the layer order",
-          "Blend the support over the deck. In a second Blend, connect that result to Base and Willie’s Art to Layer."
+          "Load the drawing",
+          "Choose File → Import Media… and select steamboat-v1-wheel-support.png. Click its thumbnail or drag it onto the canvas to create an Image Loader."
         ],
         [
-          "Check the shot",
-          "Try Helm. The pedestal should stay still as the wheel turns with Willie’s hands."
+          "Make a background",
+          "Press ⌘F, type Gradient and press Return. This gives you a background for the drawing."
+        ],
+        [
+          "Show the layer",
+          "Press ⌘F, type Blend and press Return. Find Render on the canvas (⌘0 fits the graph). Connect Gradient’s Image to Blend → Base and the Image Loader’s Image to Blend → Layer. Connect Blend → Image to Render → Image. Set Blend to Normal and Opacity to 1. A pedestal and life ring appear with an open area for the wheel."
+        ],
+        [
+          "Try a fade",
+          "Lower Blend’s Opacity to 0. Fade the pedestal and ring together."
+        ],
+        [
+          "Reset",
+          "Return Blend’s Opacity to 1."
         ]
       ],
-      "hint": "All the drawings share a 1600 × 900 frame. Keep the canvas intact so the pieces line up.",
+      "hint": "Place the support above the deck and below Willie. Turn Helm on Willie and check that the pedestal stays still. Keep the full 1600 × 900 drawing area so the pieces line up.",
       "id": "steamboat-wheel-support",
       "version": 1,
       "title": "Wheel support",
@@ -628,7 +866,8 @@
             255
           ],
           "member": "steamboat/glass/wheel-support.png",
-          "name": "steamboat-v1-wheel-support.png"
+          "name": "steamboat-v1-wheel-support.png",
+          "embeds": []
         }
       ],
       "preview": "steamboat/wheel-support.webp",
@@ -669,19 +908,31 @@
       "scene": "willie",
       "steps": [
         [
-          "Import the drawing",
-          "Choose Media → Import Media in Flux Editor and select steamboat-v1-canopy.png. You can also load it in an Image Loader."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit."
         ],
         [
-          "Set the layer order",
-          "Put the scene on Blend → Base and steamboat-v1-canopy.png on Layer. Use Normal mode and Opacity 1."
+          "Load the drawing",
+          "Choose File → Import Media… and select steamboat-v1-canopy.png. Click its thumbnail or drag it onto the canvas to create an Image Loader."
         ],
         [
-          "Check the shot",
-          "Check the bell against the sky. The bell, supports and roof share one drawing. Move them together."
+          "Make a background",
+          "Press ⌘F, type Gradient and press Return. This gives you a background for the drawing."
+        ],
+        [
+          "Show the layer",
+          "Press ⌘F, type Blend and press Return. Find Render on the canvas (⌘0 fits the graph). Connect Gradient’s Image to Blend → Base and the Image Loader’s Image to Blend → Layer. Connect Blend → Image to Render → Image. Set Blend to Normal and Opacity to 1. The roof, bell and supports frame the shot."
+        ],
+        [
+          "Try a fade",
+          "Lower Blend’s Opacity to 0. Fade the roof and bell together."
+        ],
+        [
+          "Reset",
+          "Return Blend’s Opacity to 1."
         ]
       ],
-      "hint": "All the drawings share a 1600 × 900 frame. Keep the canvas intact so the pieces line up.",
+      "hint": "Place this layer in front of the finished scene. The bell and roof move together. Keep the full 1600 × 900 drawing area so the pieces line up.",
       "id": "steamboat-canopy",
       "version": 1,
       "title": "Canopy & bell",
@@ -700,7 +951,8 @@
             255
           ],
           "member": "steamboat/glass/canopy.png",
-          "name": "steamboat-v1-canopy.png"
+          "name": "steamboat-v1-canopy.png",
+          "embeds": []
         }
       ],
       "preview": "steamboat/canopy.webp",
@@ -740,23 +992,31 @@
       "previewText": "Two rope-wrapped posts sit at the lower edge of a transparent drawing. The middle is open.",
       "steps": [
         [
+          "Open the shot",
+          "In Flux Editor open a copy of steamboat-v1-glass-deck.flux. You should see Bones behind the rope. If you see the patch canvas, press ⌘E for Play. Below Media Inputs set Perform to 0 and Depth to 1."
+        ],
+        [
           "Make room for the rope",
-          "Open a copy of Glass deck. Find the Blend named Near glass 014 layer. Set its Opacity to 0. Only the posts and rope should disappear."
+          "From Play press ⌘E to switch to Edit. Select the Blend named Near glass 014 layer. Set Opacity to 0. Only the posts and rope should disappear."
         ],
         [
-          "Bring in the PNG",
-          "Choose Media → Import Media and select steamboat-v1-moorings.png. You can also add an Image Loader with ⌘F and load the PNG in its Inspector."
+          "Import the replacement",
+          "Choose File → Import Media… and select steamboat-v1-moorings.png. Click its thumbnail or drag it onto the canvas to create an Image Loader."
         ],
         [
-          "Use the existing motion",
-          "Find the Transform called Near glass 012 place. Connect the imported Image to its Image input, replacing the cable from Mooring lines. Keep the Transform’s output connected."
+          "Replace the artwork",
+          "Drag the new Image Loader’s Image output to the Image input of the Transform named Near glass 012 place. This replaces the cable from Mooring lines. Leave the Transform’s output connected."
         ],
         [
-          "Bring the rope back",
-          "Set Opacity on Near glass 014 layer to 1. The posts should sit in front of Bones with the deck visible between them. Try Travel with Perform at 0 and Depth at 1."
+          "Try the movement",
+          "Set Opacity on Near glass 014 layer back to 1. The posts should reappear in front of Bones. Switch to Play with ⌘E. Sweep Travel with Perform at 0 and Depth at 1. The posts move against the bank."
+        ],
+        [
+          "Reset",
+          "Reopen the original Glass deck without saving the edited copy. The original cable and moving shot return."
         ]
       ],
-      "hint": "In a new scene, connect your background to Blend → Base and the PNG to Layer. Use Normal mode and Opacity 1. Keep the full 16:9 canvas to line it up.",
+      "hint": "Replacing a drawing at the Transform input keeps its motion. In a new scene, use a normal Blend with the scene on Base and the rope on Layer.",
       "related": [
         "steamboat-glass-deck",
         "steamboat-bones-apart",
@@ -778,7 +1038,8 @@
             255
           ],
           "member": "steamboat/glass/moorings.png",
-          "name": "steamboat-v1-moorings.png"
+          "name": "steamboat-v1-moorings.png",
+          "embeds": []
         }
       ],
       "preview": "steamboat/moorings.webp",
@@ -821,19 +1082,31 @@
       "scene": "glass-deck",
       "steps": [
         [
-          "Import the drawing",
-          "Choose Media → Import Media in Flux Editor and select steamboat-v1-print-grain.png. You can also load it in an Image Loader."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit."
         ],
         [
-          "Set the layer order",
-          "Put the finished shot on Blend → Base. Connect the grain to Layer. Use Normal mode and start at Opacity 0.5."
+          "Load the drawing",
+          "Choose File → Import Media… and select steamboat-v1-print-grain.png. Click its thumbnail or drag it onto the canvas to create an Image Loader."
         ],
         [
-          "Check the shot",
-          "Try 0, then 1. Check the sky and the white ribs. Back off the opacity if the texture competes with the outlines."
+          "Make a background",
+          "Choose File → Import Media… and select steamboat-v1-riverbank.png. Click its thumbnail or drag it onto the canvas to create an Image Loader."
+        ],
+        [
+          "Show the layer",
+          "Press ⌘F, type Blend and press Return. Find Render on the canvas (⌘0 fits the graph). Connect the riverbank Image Loader’s Image to Blend → Base and the grain Image Loader’s Image to Blend → Layer. Connect Blend → Image to Render → Image. Set Blend to Normal and Opacity to 0.5. A fine pattern appears over the bank. Look at the sky above the water tower."
+        ],
+        [
+          "Try a fade",
+          "Compare Opacity 0 and 1 on the sky."
+        ],
+        [
+          "Reset",
+          "Return Blend’s Opacity to 0.5."
         ]
       ],
-      "hint": "All the drawings share a 1600 × 900 frame. Keep the canvas intact so the pieces line up.",
+      "hint": "Keep the grain above the finished shot. Reduce Opacity if it competes with the outlines. Keep the full 1600 × 900 drawing area so the pieces line up.",
       "id": "steamboat-print-grain",
       "version": 1,
       "title": "Print grain",
@@ -852,7 +1125,8 @@
             71
           ],
           "member": "steamboat/glass/print-grain.png",
-          "name": "steamboat-v1-print-grain.png"
+          "name": "steamboat-v1-print-grain.png",
+          "embeds": []
         }
       ],
       "preview": "steamboat/print-grain.webp",
@@ -894,23 +1168,27 @@
       "previewText": "Bones stands on deck. Compare the water tower at the back with the posts at the front.",
       "steps": [
         [
-          "Open the scene",
-          "In Flux Editor, open a copy of steamboat-v1-glass-deck.flux. Bones, the deck, the riverbank and the moorings are embedded. You can use this file on its own."
+          "Open the shot",
+          "In Flux Editor open a copy of steamboat-v1-glass-deck.flux. Bones, the riverbank, deck and rope are embedded. You should see a silent moving shot. Press ⌘P if paused."
         ],
         [
-          "Take the controls",
-          "Keep playback running. Find the published controls below Media Inputs and set Perform to 0. This hands you control of the shot."
+          "Take control",
+          "If you see the patch canvas, press ⌘E for Play. Below Media Inputs set Perform to 0. Leave playback running."
         ],
         [
           "Try a flat shot",
-          "Set Depth to 0 and slide Travel from 0 to 1. Watch the water tower and the two posts. They hold their positions."
+          "Set Depth to 0. Move Travel from 0 to 1. The water tower and posts hold their positions."
         ],
         [
-          "Separate the glass panels",
-          "Set Depth to 1 and sweep Travel again. The bank shifts slowly and the foreground rope moves faster in the opposite direction. Bones and the deck stay put."
+          "Separate the panels",
+          "Set Depth to 1 and sweep Travel again. The bank moves slowly in one direction and the nearer rope moves faster in the other. Bones and the deck stay put."
+        ],
+        [
+          "Reset",
+          "Set Perform back to 1 to resume the automatic shot."
         ]
       ],
-      "hint": "Set Perform back to 1 to resume the demonstration. The scene is silent. Use the whistle guide to give it a sound.",
+      "hint": "To edit a patch or cable, switch from Play to Edit with ⌘E. To replace the artwork while keeping its movement, follow the Moorings guide.",
       "related": [
         "steamboat-riverbank",
         "steamboat-deck",
@@ -924,7 +1202,13 @@
           "sha256": "5859ff8cd9b0d89eb77f72189d11ab50d21079d5b44d9274d197d399ecfa5a02",
           "format": "FLUX",
           "member": "steamboat/glass/glass-deck.flux",
-          "name": "steamboat-v1-glass-deck.flux"
+          "name": "steamboat-v1-glass-deck.flux",
+          "embeds": [
+            "steamboat-riverbank@1/original",
+            "steamboat-deck@1/original",
+            "steamboat-moorings@1/original",
+            "steamboat-bones@1/stage"
+          ]
         }
       ],
       "preview": "steamboat/depth-1-0.webp",
@@ -967,23 +1251,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-valve-sputter.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-valve-sputter.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.3."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Try this on the first tug. Leave a beat before the blast."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A hesitant sputter on the first pull."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.3. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Try this on the first tug. Leave a beat before the blast. The browser preview is quieter than the original WAV.",
       "warning": false,
       "scene": "little-whistle",
       "previewText": "A hesitant sputter on the first pull.",
@@ -1007,7 +1299,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 1333,
           "member": "steamboat/effects/valve-sputter.wav",
-          "name": "steamboat-v1-valve-sputter.wav"
+          "name": "steamboat-v1-valve-sputter.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/valve-sputter.mp3",
@@ -1043,23 +1336,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-steam-intake.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-steam-intake.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.3."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Start the intake while the ring is moving down."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A rushing breath before the whistle blows."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.3. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Start the intake while the ring is moving down. The browser preview is quieter than the original WAV.",
       "warning": false,
       "scene": "little-whistle",
       "previewText": "A rushing breath before the whistle blows.",
@@ -1083,7 +1384,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 1083,
           "member": "steamboat/effects/steam-intake.wav",
-          "name": "steamboat-v1-steam-intake.wav"
+          "name": "steamboat-v1-steam-intake.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/steam-intake.mp3",
@@ -1120,23 +1422,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-whistle-peep.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-whistle-peep.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.3."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Leave a little air after the blast, then let this peep answer it."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A short, high peep after the big blast."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.3. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Leave a little air after the blast, then let this peep answer it. The browser preview is quieter than the original WAV.",
       "warning": false,
       "scene": "little-whistle",
       "previewText": "A short, high peep after the big blast.",
@@ -1160,7 +1470,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 583,
           "member": "steamboat/effects/whistle-peep.wav",
-          "name": "steamboat-v1-whistle-peep.wav"
+          "name": "steamboat-v1-whistle-peep.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/whistle-peep.mp3",
@@ -1198,23 +1509,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-whistle-blast.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-whistle-blast.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.1."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Drop the level before trying it. Cue it at the release of the ring."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A loud, sustained steam whistle."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.1. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Drop the level before trying it. Cue it at the release of the ring. The browser preview is quieter than the original WAV.",
       "warning": true,
       "scene": "little-whistle",
       "previewText": "A loud, sustained steam whistle.",
@@ -1238,7 +1557,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 1250,
           "member": "steamboat/effects/whistle-blast.wav",
-          "name": "steamboat-v1-whistle-blast.wav"
+          "name": "steamboat-v1-whistle-blast.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/whistle-blast.mp3",
@@ -1272,23 +1592,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-wheel-easy.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-wheel-easy.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.3."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Start it as Willie leans into the turn."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A gentle wooden creak as the wheel turns."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.3. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Start it as Willie leans into the turn. The browser preview is quieter than the original WAV.",
       "warning": false,
       "scene": "willie",
       "previewText": "A gentle wooden creak as the wheel turns.",
@@ -1312,7 +1640,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 1833,
           "member": "steamboat/effects/wheel-easy.wav",
-          "name": "steamboat-v1-wheel-easy.wav"
+          "name": "steamboat-v1-wheel-easy.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/wheel-easy.mp3",
@@ -1346,23 +1675,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-wheel-tight.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-wheel-tight.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.3."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Catch the point where the hands pull hardest."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A strained squeak as the wheel resists."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.3. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Catch the point where the hands pull hardest. The browser preview is quieter than the original WAV.",
       "warning": false,
       "scene": "willie",
       "previewText": "A strained squeak as the wheel resists.",
@@ -1386,7 +1723,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 2000,
           "member": "steamboat/effects/wheel-tight.wav",
-          "name": "steamboat-v1-wheel-tight.wav"
+          "name": "steamboat-v1-wheel-tight.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/wheel-tight.mp3",
@@ -1420,23 +1758,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-wheel-back.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-wheel-back.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.3."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Trigger on the first frame of the return swing."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. The wheel creaks in the opposite direction."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.3. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Trigger on the first frame of the return swing. The browser preview is quieter than the original WAV.",
       "warning": false,
       "scene": "willie",
       "previewText": "The wheel creaks in the opposite direction.",
@@ -1460,7 +1806,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 1333,
           "member": "steamboat/effects/wheel-back.wav",
-          "name": "steamboat-v1-wheel-back.wav"
+          "name": "steamboat-v1-wheel-back.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/wheel-back.mp3",
@@ -1495,23 +1842,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-wheel-stop.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-wheel-stop.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.3."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Land it when the spokes stop moving."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A short knock as the wheel comes to rest."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.3. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Land it when the spokes stop moving. The browser preview is quieter than the original WAV.",
       "warning": false,
       "scene": "willie",
       "previewText": "A short knock as the wheel comes to rest.",
@@ -1535,7 +1890,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 1333,
           "member": "steamboat/effects/wheel-stop.wav",
-          "name": "steamboat-v1-wheel-stop.wav"
+          "name": "steamboat-v1-wheel-stop.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/wheel-stop.mp3",
@@ -1569,23 +1925,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-cap-pop.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-cap-pop.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.3."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Cue it when the cap clears Willie’s head."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A little pop as Willie loses his cap."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.3. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Cue it when the cap clears Willie’s head. The browser preview is quieter than the original WAV.",
       "warning": false,
       "scene": "willie",
       "previewText": "A little pop as Willie loses his cap.",
@@ -1609,7 +1973,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 417,
           "member": "steamboat/effects/cap-pop.wav",
-          "name": "steamboat-v1-cap-pop.wav"
+          "name": "steamboat-v1-cap-pop.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/cap-pop.mp3",
@@ -1645,23 +2010,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-bones-scatter.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-bones-scatter.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.1."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Trigger as the rib cage starts to separate."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A clattering tumble as the skeleton flies apart."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.1. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Trigger as the rib cage starts to separate. The browser preview is quieter than the original WAV.",
       "warning": true,
       "scene": "bones-apart",
       "previewText": "A clattering tumble as the skeleton flies apart.",
@@ -1684,7 +2057,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 2917,
           "member": "steamboat/effects/bones-scatter.wav",
-          "name": "steamboat-v1-bones-scatter.wav"
+          "name": "steamboat-v1-bones-scatter.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/bones-scatter.mp3",
@@ -1720,23 +2094,31 @@
       ],
       "steps": [
         [
-          "Set up a blank scene",
-          "In Flux Editor, press ⌘F, find Sample Player and press Return. Add Button and Audio Output the same way."
+          "Start a composition",
+          "In Flux Editor choose File → New Composition (⌘N). If you see Play, press ⌘E for Edit. Press ⌘F, type Sample Player and press Return. Add Button and Audio Output the same way."
         ],
         [
           "Load the sound",
-          "Select Sample Player. In the Inspector, use Load audio… to choose steamboat-v1-bones-rejoin.wav. Set Player to Event, Repeat to 0 and Level to 0.3."
+          "Select Sample Player. In the Inspector choose Load audio… and open steamboat-v1-bones-rejoin.wav. Set Player to Event, Repeat to 0, Rate to 1 and Level to 0.1."
         ],
         [
           "Wire the button and speaker",
-          "Connect Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
+          "Drag Button → Pulse to Sample Player → Trigger. Connect Sample Player → Audio to Audio Output → Audio."
         ],
         [
           "Play once",
-          "Start playback, enable Sound at low volume and click Fire once. Start the sound before the feet land and let the last click follow the head."
+          "Start playback with ⌘P if paused. Enable Sound at low volume. Click Fire on Button once. You should hear the effect once. A string of rattles as the pieces snap together."
+        ],
+        [
+          "Try a lower pitch",
+          "Set Rate to 0.75 and click Fire again. Listen for a slower, lower sound."
+        ],
+        [
+          "Reset",
+          "Return Rate to 1 and Level to 0.1. Leave Repeat at 0. Click Fire to hear the original timing again."
         ]
       ],
-      "hint": "If the sound repeats, check that Repeat is 0 and Player is set to Event. The browser preview is quieter than the original WAV.",
+      "hint": "Start the sound before the feet land and let the last click follow the head. The browser preview is quieter than the original WAV.",
       "warning": true,
       "scene": "bones-apart",
       "previewText": "A string of rattles as the pieces snap together.",
@@ -1759,7 +2141,8 @@
           "encoding": "pcm_f32le",
           "durationMs": 3833,
           "member": "steamboat/effects/bones-rejoin.wav",
-          "name": "steamboat-v1-bones-rejoin.wav"
+          "name": "steamboat-v1-bones-rejoin.wav",
+          "embeds": []
         }
       ],
       "audio": "steamboat/bones-rejoin.mp3",
@@ -1777,5 +2160,59 @@
     "steamboat"
   ],
   "license": "sample-license",
-  "terms": "See Help → Sample License in Flux for remix and sharing terms. Keep the credits with the files."
+  "terms": "See Help → Sample License in Flux for remix and sharing terms. Keep the credits with the files.",
+  "demos": [
+    {
+      "path": "projects/steamboat/steamboat.flux",
+      "sha256": "92d7068525be9f33c5af296b9c3a4b47b8592b9f31d58b636d034a602fef81b0",
+      "embeds": [
+        "steamboat-willie@1/stage",
+        "steamboat-little-whistle@1/stage",
+        "steamboat-bones-apart@1/stage",
+        "steamboat-riverbank@1/original",
+        "steamboat-deck@1/original",
+        "steamboat-wheel-support@1/original",
+        "steamboat-canopy@1/original",
+        "steamboat-moorings@1/original",
+        "steamboat-print-grain@1/original",
+        "steamboat-valve-sputter@1/original",
+        "steamboat-steam-intake@1/original",
+        "steamboat-whistle-peep@1/original",
+        "steamboat-whistle-blast@1/original",
+        "steamboat-wheel-easy@1/original",
+        "steamboat-wheel-tight@1/original",
+        "steamboat-wheel-back@1/original",
+        "steamboat-wheel-stop@1/original",
+        "steamboat-cap-pop@1/original",
+        "steamboat-bones-scatter@1/original",
+        "steamboat-bones-rejoin@1/original"
+      ]
+    },
+    {
+      "path": "projects/steamboat/steamboat.fluxpack",
+      "sha256": "8dcb3014b1ed88e25c20b246fb75e537b72715cf6ecd0c9afff4f901ff2de34b",
+      "embeds": [
+        "steamboat-willie@1/stage",
+        "steamboat-little-whistle@1/stage",
+        "steamboat-bones-apart@1/stage",
+        "steamboat-riverbank@1/original",
+        "steamboat-deck@1/original",
+        "steamboat-wheel-support@1/original",
+        "steamboat-canopy@1/original",
+        "steamboat-moorings@1/original",
+        "steamboat-print-grain@1/original",
+        "steamboat-valve-sputter@1/original",
+        "steamboat-steam-intake@1/original",
+        "steamboat-whistle-peep@1/original",
+        "steamboat-whistle-blast@1/original",
+        "steamboat-wheel-easy@1/original",
+        "steamboat-wheel-tight@1/original",
+        "steamboat-wheel-back@1/original",
+        "steamboat-wheel-stop@1/original",
+        "steamboat-cap-pop@1/original",
+        "steamboat-bones-scatter@1/original",
+        "steamboat-bones-rejoin@1/original"
+      ]
+    }
+  ]
 }

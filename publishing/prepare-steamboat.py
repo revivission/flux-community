@@ -2,7 +2,9 @@
 import argparse
 import base64
 from hashlib import sha256
+from html import escape
 import json
+import plistlib
 from pathlib import Path
 import struct
 from tempfile import TemporaryDirectory
@@ -46,11 +48,51 @@ def wav(data):
             struct.pack("<I", len(pcm)) + pcm)
 
 
+def offline_guides(items):
+    """Use the site instructions in both offline guides, with archive-relative filenames."""
+    paths = {f["name"]: f["member"].removeprefix("steamboat/") for item in items for f in item["files"]}
+
+    def local(text):
+        for name, path in paths.items():
+            text = text.replace(name, path)
+        return text
+
+    labels = {"stage": "Manual Stage · Flux Editor", "rehearsal": "Editable rehearsal · Flux Editor",
+              "player": "Player loop · Flux Player", "original": "Flux Editor"}
+    html = ['<section id="guides"><h2>Use in Flux</h2>']
+    md = ["## Use in Flux", ""]
+    for item in items:
+        title = item["name"]
+        html.append(f'<article id="guide-{escape(item["id"])}"><h3>{escape(title)}</h3>')
+        md.extend(["### " + title, ""])
+        for file in item["files"]:
+            label = labels[file["role"]]
+            path = paths[file["name"]]
+            html.append(f'<h4>{label}</h4><a href="{escape(path)}">{escape(path)}</a><ol>')
+            md.extend([f'#### {label}', "", f'[{path}]({path})', ""])
+            for n, (heading, text) in enumerate(file.get("guide", item["steps"]), 1):
+                line = local(text)
+                html.append(f'<li><strong>{escape(heading)}</strong> · {escape(line)}</li>')
+                md.append(f'{n}. **{heading}** · {line}')
+            html.append("</ol>")
+            md.append("")
+            if "guide" not in file:
+                html.append(f'<p>{escape(local(item["hint"]))}</p>')
+                md.extend([local(item["hint"]), ""])
+        html.append('<a href="#top">Back to collection ↑</a></article>')
+    html.append("</section>")
+    template = read(RECIPE, "index.html").decode()
+    if template.count("<!-- GUIDES -->") != 1:
+        raise ValueError("Missing offline guide location")
+    return {"index.html": template.replace("<!-- GUIDES -->", "\n".join(html)).encode(),
+            "README.md": read(RECIPE, "README.md") + b"\n" + "\n".join(md).encode()}
+
+
 def originals(cast):
     film = json.loads(read(ROOT, "demos/steamboat/steamboat.flux"))
     scene = {p["title"]: p for p in film["patches"]}
     art = {p["title"]: p for p in scene["Willie at the Wheel"]["scene"]["patches"]}
-    parts = {name: read(RECIPE, name) for name in ("README.md", "index.html")}
+    parts = offline_guides(json.loads(read(CATALOG, "assets/steamboat.json"))["items"])
     for role in ("bones", "bones-apart", "little-whistle", "willie"):
         for name in (role+".flux", role+"-practice.flux", role+"-practice.fluxpack", "preview.jpg"):
             parts[f"cast/{role}/{name}"] = read(cast, f"{role}/{name}")
@@ -69,10 +111,69 @@ def originals(cast):
     return parts
 
 
+def check_embeds(parts, source):
+    """Verify the declared edges, including the two original library downloads."""
+    records = [(f"{r['id']}@{r['version']}/{f['role']}", f)
+               for r in source["items"] for f in r["files"]]
+    hashes = {f["sha256"]: pin for pin, f in records}
+    # The Bones and Little Whistle rehearsal decks include painted ground shadows.
+    for digest in ("f4cf2f2b0da698162d8167073831fb3923b91433a5c5028d47997467a45fb60b",
+                   "01319ba4a5dfa37f9c61e80dfdcecfeca1ea5e4bd1b6a1fac00757fbf02146ca"):
+        hashes[digest] = "steamboat-deck@1/original"
+
+    def payload(patch):
+        data = patch["asset"]
+        return data if isinstance(data, bytes) else base64.b64decode(data, validate=True)
+
+    def signature(graph):
+        # Player packs round colors and store bytes directly. Identify a Stage
+        # by its interface and ordered painted layers in either encoding.
+        return (tuple((p["direction"], p["label"]) for p in graph["ports"]),
+                tuple(sha256(payload(p)).digest() for p in graph["patches"] if p["kind"] == "Image Loader"))
+
+    stages = {signature(json.loads(parts[f["member"].split("/", 1)[1]])): pin
+              for pin, f in records if f["role"] == "stage"}
+
+    def walk(graph):
+        for p in graph["patches"]:
+            if p["kind"] == "Stage":
+                stage = stages.get(signature(p["scene"]))
+                if stage:
+                    yield stage
+                else:
+                    yield from walk(p["scene"])
+            elif p["kind"] == "Image Loader":
+                pin = hashes.get(sha256(payload(p)).hexdigest())
+                if pin:
+                    yield pin
+            elif p["kind"] == "Sample Player" and p["title"] in SOUNDS.values():
+                yield hashes[sha256(wav(payload(p))).hexdigest()]
+
+    def verify(name, data, record):
+        if sha256(data).hexdigest() != record["sha256"]:
+            raise ValueError("Changed source " + name)
+        graph = plistlib.loads(data)["graph"] if name.endswith(".fluxpack") else json.loads(data)
+        actual = set(walk(graph))
+        expected = set(record["embeds"])
+        if actual != expected or len(expected) != len(record["embeds"]):
+            raise ValueError(f"Check embedded assets in {name}: {sorted(actual ^ expected)}")
+
+    for _, f in records:
+        if f["format"] in ("FLUX", "FLUXPACK"):
+            name = f["member"].split("/", 1)[1]
+            verify(name, parts[name], f)
+    demos = {d["path"]: d for d in source["demos"]}
+    for ext in ("flux", "fluxpack"):
+        name = "steamboat/steamboat." + ext
+        verify(name, read(ROOT, "demos/"+name), demos["projects/"+name])
+
+
 def prepare(cast, output):
     parts = originals(cast)
     bundle = json.loads(read(CATALOG, "collections/steamboat.json"))["bundle"]
-    items = json.loads(read(CATALOG, "assets/steamboat.json"))["items"]
+    source = json.loads(read(CATALOG, "assets/steamboat.json"))
+    check_embeds(parts, source)
+    items = source["items"]
     files = [f for item in items for f in item["files"]]
     members = {"steamboat/"+k: sha256(v).hexdigest() for k, v in parts.items()}
     if members != bundle["members"]:
@@ -95,7 +196,7 @@ def prepare(cast, output):
     for f in files + [bundle]:
         name = f["name"]
         data = payloads[name]
-        if "/" in name or "\\" in name or not name.startswith("steamboat-v1-"):
+        if "/" in name or "\\" in name or not name.startswith(("steamboat-v1-", "steamboat-v2-")):
             raise ValueError(name)
         if len(data) != f["bytes"] or sha256(data).hexdigest() != f["sha256"]:
             raise ValueError(f"Release mismatch for {name}. Check sources and zlib before continuing.")

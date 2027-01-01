@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { lstatSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
+import {filePin,resolveDependencies} from './asset-dependencies.mjs'
 
 export const base = '/flux-community/assets/'
 export const types = {
@@ -19,6 +20,7 @@ const id = value => text(value) && slug.test(value)
 const positive = value => Number.isSafeInteger(value) && value > 0
 const list = (value, check) => Array.isArray(value) && value.length && value.every(check)
 const unique = array => new Set(array).size === array.length
+const steps = value => list(value, pair => list(pair,text) && pair.length === 2)
 const check = (ok, key) => { if (!ok) throw Error('Invalid catalog ' + key) }
 function fields(record, keys, key) {
   const allowed = keys.split(' ')
@@ -63,7 +65,7 @@ export function catalog(input, projects, prior = []) {
     return base + 'previews/' + name
   }
   function bind(f, type, key) {
-    fields(f,'role bytes size sha256 format member name width height alpha alphaRange channels sampleRate encoding durationMs members',key)
+    fields(f,'role bytes size sha256 format member name width height alpha alphaRange channels sampleRate encoding durationMs members' + (type === 'collection' ? '' : ' embeds guide'),key)
     const format = (formats[type] || {original:'PNG'})[f.role]
     check(typeof format === 'string' && format === f.format && /^[a-z0-9-]+\.[a-z]+$/.test(f.name) &&
       f.name.endsWith('.' + format.toLowerCase()) && !names.has(f.name), key + ' filename or role ' + f.name)
@@ -75,6 +77,8 @@ export function catalog(input, projects, prior = []) {
       typeof f.alpha === 'boolean', key + ' PNG metadata')
     if (format === 'WAV') check(positive(f.channels) && positive(f.durationMs) &&
       positive(f.sampleRate) && text(f.encoding), key + ' WAV metadata')
+    if (['rehearsal','player'].includes(f.role)) check(steps(f.guide), key + ' ' + f.role + ' guide')
+    else check(!('guide' in f), key + ' unexpected guide')
     const receipt = receipts[f.name]
     f.url = null
     f.status = 'pending'
@@ -82,7 +86,7 @@ export function catalog(input, projects, prior = []) {
     check(receipt && receipt.bytes === f.bytes && receipt.sha256 === f.sha256, key + ' receipt mismatch')
     const { tag, withdrawn } = receipt
     if (withdrawn !== undefined) {
-      check(text(withdrawn) && !tag, key + ' withdrawal')
+      check(text(withdrawn) && Object.keys(receipt).sort().join() === 'bytes,sha256,withdrawn', key + ' withdrawal')
       f.status = 'withdrawn'
       f.reason = withdrawn
       return
@@ -95,8 +99,12 @@ export function catalog(input, projects, prior = []) {
     f.status = 'released'
   }
 
+  const demos = []
   for (const source of sources) {
-    fields(source,'schemaVersion credit tools origin items projects license terms','source')
+    fields(source,'schemaVersion credit tools origin items projects license terms demos','source')
+    check(Array.isArray(source.demos) && source.projects.every(project =>
+      source.demos.some(d => d.path?.startsWith('projects/'+project+'/'))), 'original demo projects')
+    demos.push(...source.demos)
     const { projects, tools, credit, origin, terms, license } = source
     check(source.schemaVersion === 1 && checkProjects(projects) && license === 'sample-license' &&
       [tools, credit, origin, terms].every(text), 'source schema, projects or credits')
@@ -111,7 +119,7 @@ export function catalog(input, projects, prior = []) {
       check(id(key) && !index.has(key) && positive(r.version) && Object.hasOwn(types,r.type), key + ' ID, version or type')
       check([r.name,r.title,r.label,r.description,r.hint,r.previewText].every(text) && list(r.facts,text) &&
         list(r.tags,id) && unique(r.tags) && list(r.aliases,text) &&
-        list(r.steps,s => list(s,text) && s.length === 2), key + ' metadata, tags or steps')
+        steps(r.steps), key + ' metadata, tags or steps')
       check(list(r.files,f => f && f.role) && unique(r.files.map(f => f.role)) &&
         r.files[0].role === (r.type === 'character' ? 'stage' : 'original'), key + ' file roles')
       for (const f of r.files) bind(f,r.type,key)
@@ -136,6 +144,7 @@ export function catalog(input, projects, prior = []) {
       index.set(key,r)
     }
   }
+  const checkBundle = resolveDependencies([...index.values()],demos,projects,prior)
   const keys = new Set()
   for (const c of collections) {
     const key = c.id
@@ -153,6 +162,7 @@ export function catalog(input, projects, prior = []) {
       /^(?:[a-z0-9-]+\/)+[a-zA-Z0-9-]+\.(?:md|html|txt|jpg|wav|png|flux|fluxpack)$/.test(k) &&
       hash.test(v)) && unique(entries.map(([k]) => k.toLowerCase())), key + ' unsafe or duplicate ZIP path')
     const extras = new Set(Object.keys(zip.members))
+    const members = []
     check(list(c.groups,g => Object.hasOwn(groups,g.id) && text(g.label) && list(g.items,text)) &&
       unique(c.groups.map(g => g.id)), key + ' groups')
     for (const g of c.groups) for (const pin of g.items) {
@@ -163,17 +173,18 @@ export function catalog(input, projects, prior = []) {
       pinned.add(r.id)
       for (const f of r.files) {
         check(extras.delete(f.member) && zip.members[f.member] === f.sha256, key + ' member ' + f.member)
-        if (f.status === 'withdrawn') Object.assign(zip, {url:null,status:'withdrawn',reason:'Includes a withdrawn asset.'})
+        members.push(filePin(r,f))
       }
     }
     check([...extras].every(k => /\/(?:README\.md|index\.html|sha256\.txt|preview\.jpg)$/.test(k)), key + ' undeclared member')
+    checkBundle(zip,members)
   }
   for (const r of index.values()) {
     check(pinned.has(r.id) && Array.isArray(r.related) && r.related.every(k => index.has(k)), r.id + ' collection or related item')
   }
   check(keys.size && Object.keys(receipts).every(k => names.has(k)), 'collections or unused receipt')
   check(Object.keys(previews).length === used.size, 'unused previews')
-  return {schemaVersion:1,types,collections,items:[...index.values()],previews}
+  return {schemaVersion:1,types,demos,collections,items:[...index.values()],previews}
 }
 
 export function checkPreview(path, name, expected) {

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 import {join} from 'node:path'
 import {tmpdir} from 'node:os'
-import {mkdirSync,mkdtempSync,rmSync,symlinkSync,writeFileSync} from 'node:fs'
+import {mkdirSync,readFileSync,mkdtempSync,rmSync,symlinkSync,writeFileSync} from 'node:fs'
 import {base,catalog,checkPreview,readCatalog} from './asset-catalog.mjs'
 import {render} from './asset-pages.mjs'
 import {checkSize} from './check-size.mjs'
@@ -133,4 +133,127 @@ test('Pages fails closed on unbound downloads, symlinks, disguised media, oversi
   rmSync(path)
   writeFileSync(join(site,'assets/original.png'),bytes)
   assert.throws(()=>checkSize(site),/Unexpected files/)
+})
+
+const item = (data,id) => data.items.find(r=>r.id === 'steamboat-'+id)
+const file = (data,id,role = 'original') => item(data,id).files.find(f=>f.role === role)
+function withdraw(input, f, reason = 'Under review.') {
+  const before = input.receipts[f.name]
+  input.receipts[f.name] = {bytes:f.bytes,sha256:f.sha256,withdrawn:reason}
+  return () => { input.receipts[f.name] = before }
+}
+
+test('withdrawal follows embedded copies, nested files, two ZIPs and the original demo pair', () => {
+  const input = fixture()
+  const source = input.sources.find(s=>s.projects.includes('steamboat'))
+  // An additional bundle includes only the template, not the withdrawn file.
+  const glass = file(source,'glass-deck')
+  const extra = structuredClone(input.collections.find(c=>c.id==='steamboat'))
+  extra.id = 'templates'
+  extra.groups = [{id:'glass',label:'Templates',items:['steamboat-glass-deck@1']}]
+  extra.bundle = {...extra.bundle,name:'templates.zip',sha256:'a'.repeat(64),members:{[glass.member]:glass.sha256}}
+  input.collections.push(extra)
+  bind(input)
+  const initial = stage(input)
+  const restoreRope = withdraw(input,file(initial,'moorings'),'Moorings review.')
+  const held = stage(input)
+  const pages = render(held)
+  const html = [...pages.values()].join('')
+  const affected = downloads(held).filter(f=>f.status==='withdrawn')
+  const expected = [file(initial,'moorings'),file(initial,'glass-deck'),
+    ...['willie','little-whistle','bones','bones-apart'].flatMap(id=>['rehearsal','player'].map(role=>file(initial,id,role))),
+    ...initial.collections.filter(c=>['steamboat','templates'].includes(c.id)).map(c=>c.bundle)]
+  assert.deepEqual(new Set(affected.map(f=>f.name)),new Set(expected.map(f=>f.name)))
+  for (const f of expected) {
+    assert.equal(affected.find(v=>v.name===f.name).url,null)
+    assert.ok(!html.includes(f.url) && !JSON.stringify(held).includes(f.url))
+  }
+  for (const demo of held.demos.filter(d=>d.path.startsWith('projects/steamboat/'))) {
+    assert.equal(demo.reviewRequired,true)
+    assert.deepEqual(demo.withdrawnBy,['steamboat-moorings@1/original'])
+  }
+  assert.equal(held.demos.filter(d=>d.reviewRequired).length,2)
+  assert.match(pages.get(item(held,'glass-deck').page),/unavailable<\/strong> Contains withdrawn material from Moorings/)
+  assert.ok(html.includes(file(initial,'bones','stage').url))
+  assert.ok(html.includes(file(initial,'whistle-peep').url))
+
+  const restoreBones = withdraw(input,file(initial,'bones','stage'))
+  const restoreLoop = withdraw(input,file(initial,'bones','player'),'Separate loop review.')
+  restoreRope()
+  const partial = stage(input)
+  assert.equal(file(partial,'moorings').status,'released')
+  assert.equal(file(partial,'glass-deck').status,'withdrawn')
+  assert.equal(file(partial,'willie','player').status,'released')
+  assert.ok(partial.collections.filter(c=>['steamboat','templates'].includes(c.id)).every(c=>c.bundle.url===null))
+  // The original film uses Bones Apart. It doesn't use the manual Bones Stage.
+  assert.ok(partial.demos.every(d=>!d.reviewRequired))
+  restoreBones()
+  const onlyLoop = stage(input)
+  assert.equal(file(onlyLoop,'bones','player').reason,'Separate loop review.')
+  assert.ok(file(onlyLoop,'glass-deck').url)
+  assert.ok(onlyLoop.collections.find(c=>c.id==='templates').bundle.url)
+  assert.equal(onlyLoop.collections.find(c=>c.id==='steamboat').bundle.url,null)
+  restoreLoop()
+  assert.deepEqual(stage(input),initial)
+})
+
+test('dependencies resolve across roles in any order and reject missing pins, cycles and stale demos', () => {
+  const input = bind(fixture())
+  const source = input.sources.find(s=>s.projects.includes('steamboat'))
+  const stageFile = file(source,'bones','stage')
+  stageFile.embeds = ['steamboat-whistle-peep@1/original']
+  const restore = withdraw(input,file(source,'whistle-peep'))
+  const data = stage(input)
+  assert.equal(file(data,'bones','player').url,null)
+  assert.deepEqual(file(data,'glass-deck').withdrawnBy,['steamboat-whistle-peep@1/original'])
+  restore()
+  for (const pin of ['steamboat-deck@2/original','steamboat-deck@1/stage','missing@1/original']) {
+    stageFile.embeds = [pin]
+    assert.throws(()=>stage(input),/Unknown embedded file/)
+  }
+  stageFile.embeds = ['steamboat-glass-deck@1/original']
+  assert.throws(()=>stage(input),/dependency cycle/)
+  stageFile.embeds = []
+  const prior = JSON.parse(readFileSync(join(root,'publishing/release-assets.json')))
+  assert.doesNotThrow(()=>catalog(input,projects,prior))
+  const removed = source.demos.pop()
+  assert.throws(()=>catalog(input,projects,prior),/Missing original demo binding/)
+  source.demos.push(removed)
+  source.demos[0].sha256 = '0'.repeat(64)
+  assert.throws(()=>catalog(input,projects,prior),/demo binding/)
+})
+
+test('Steamboat guides start from named files, match app modes and separate character controls', () => {
+  const data = stage(bind(fixture()))
+  const pages = render(data)
+  for (const r of data.items.filter(r=>r.collections.includes('steamboat'))) {
+    const main = r.steps.flat().join(' ')
+    const guide = pages.get(r.page)
+    for (const f of r.files) {
+      const steps = f.guide ?? r.steps
+      const text = steps.flat().join(' ')
+      assert.ok(text.includes(f.name), f.name)
+      assert.equal(steps.at(-1)[0],'Reset')
+      assert.match(text,/Try |Fire |Raise |Move /)
+    }
+    if (r.type === 'sound-effect') {
+      assert.ok(main.indexOf('File → New Composition (⌘N)') >= 0 && main.indexOf('⌘N') < main.indexOf('⌘F'))
+      assert.match(main,/Button → Pulse to Sample Player → Trigger/)
+      assert.match(main,/Click Fire/)
+    }
+    if (r.files[0].format === 'PNG')
+      assert.match(main,/File → Import Media….*thumbnail.*drag.*Image Loader.*Image/)
+    if (r.type === 'character') {
+      assert.doesNotMatch(main,/Perform/)
+      assert.match(main,/Art output to Render/)
+      assert.match(main,/Number.*Value output to the .* input on Stage/)
+      assert.match(guide,/Manual Stage · Flux Editor/)
+      for (const f of r.files.slice(1)) {
+        const text = f.guide.flat().join(' ')
+        assert.match(text,/Perform to 0.*Perform to 1/)
+        assert.ok(text.includes(f.role==='player' ? 'Flux Player' : 'Flux Editor'))
+      }
+    }
+    if (r.stills || r.withoutProp) assert.match(guide,/Play.*Edit.*⌘E|Play.*⌘E.*Edit/)
+  }
 })

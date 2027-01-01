@@ -31,7 +31,8 @@ const project = id => `/flux-community/library/${id}/`
 const label = r => `<div class="label">${icon(r.type)}${e(r.label)}<span>${e(r.files[0].size)}</span></div>`
 
 function download(f, title, name, style = 'download') {
-  if (!f.url) return `<span class="pending" title="${e(f.reason || 'Awaiting Studio release')}">${f.reason ? 'Withdrawn' : 'Release pending'}</span>`
+  if (f.reason) return `<span class="withdrawn"><strong>${e(title)} unavailable</strong> ${e(f.reason)}</span>`
+  if (!f.url) return '<span class="pending">Release pending</span>'
   return `<a class="${style}" href="${f.url}" download="${f.name}" aria-label="Download ${e(name)} · ${e(title)} · ${e(f.size)}">
     ${icon('download')}<span>${e(title)}</span></a>`
 }
@@ -153,7 +154,11 @@ function browse(data, collection, index) {
 }
 
 function detail(r, index, collections, actors) {
-  const steps = r.steps.map(([k,v]) => `<li><h3>${e(k)}</h3><p>${e(v)}</p></li>`).join('')
+  const instructions = steps => `<ol>${steps.map(([k,v]) =>
+    `<li><h3>${e(k)}</h3><p>${e(v)}</p></li>`).join('')}</ol>`
+  const alternatives = r.files.filter(f=>f.guide).map(f =>
+    `<details class="alternate"><summary>${f.role === 'player' ? 'Player loop · Flux Player' : 'Editable rehearsal · Flux Editor'}</summary>
+      ${instructions(f.guide)}</details>`).join('')
   const tags = r.tags.map(t => `<a href="${base}#tag=${t}">${t}</a>`).join('')
   const related = r.related.map(k => index.get(k)).map(v =>
     `<a href="${v.page}">${icon(v.type)}${e(v.name)} ${icon('arrow')}</a>`).join('')
@@ -167,10 +172,14 @@ function detail(r, index, collections, actors) {
     <div class="detail"><section class="spec">${sample(r,true)}<div class="facts">${r.facts.map(e).join(' · ')}</div>
     <div class="tags" aria-label="Find similar assets">${tags}</div></section>
     <section class="recipe">${label(r)}<h1>${e(r.title)}</h1><p class="desc">${e(r.description)}</p>
-    <div class="actions">${rows}</div><h2>${icon('book')} Use in Flux</h2><ol>${steps}</ol>
+    <div class="actions">${rows}</div><h2>${icon('book')} Use in Flux</h2>
+    ${alternatives ? '<p class="choose">Choose one starting file. Each path works on its own.</p>' : ''}
+    ${alternatives ? '<details open class="alternate"><summary>Manual Stage · Flux Editor</summary>' : ''}
+    ${instructions(r.steps)}
     <p class="hint">${e(r.hint)}</p>
+    ${alternatives ? '</details>'+alternatives : ''}
     <p class="collections">${links(collections)} · <a href="${project(r.projects[0])}">Source project</a>${role}</p>
-    <details><summary>File details and credits</summary><p>${e(r.credit)} · Version ${r.version}<br>${e(r.tools)}</p>
+    <details class="credits"><summary>File details and credits</summary><p>${e(r.credit)} · Version ${r.version}<br>${e(r.tools)}</p>
     ${facts}<p>${e(r.origin)}</p><p>${e(r.terms)} ${license}</p></details></section></div>
     <nav class="related" aria-label="Related assets">Related assets ${related}</nav>`
 }
@@ -179,6 +188,7 @@ function pack(c) {
   const f = c.bundle
   const files = Object.keys(f.members).sort().map(k => `<li>${k}</li>`).join('')
   const save = download(f,'Download ZIP · '+f.size,c.name)
+  if (f.reason) return `<span class="withdrawn"><strong>Collection ZIP unavailable</strong> ${e(f.reason)}</span>`
   return `<button class="bundle enhance" aria-haspopup="dialog">${icon('zip')} Collection ZIP <span>· ${e(f.size)}</span></button>
     <dialog aria-labelledby="pack-title"><form method="dialog"><button aria-label="Close">${icon('reset')}</button></form>
     <h2 id="pack-title">${e(c.name)} collection</h2><p>Edition ${c.edition} · ${e(f.size)}</p>

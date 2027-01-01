@@ -34,6 +34,10 @@ export function stageAssets(root, output, prior) {
   const projects = new Set(readdirSync(join(output,'library')).filter(id =>
     existsSync(join(output,'library',id,'index.html'))))
   const data = catalog(input,projects,prior)
+  for (const demo of data.demos) {
+    if (demo.reviewRequired) console.warn('Studio review required for original demo, previews and hosted files:',
+      demo.path, demo.sha256, demo.withdrawnBy.join(', '))
+  }
   const actors = new Set([...read(join(output,'characters/index.html')).matchAll(/<article id="actor-([a-z0-9-]+)"/g)]
     .map(m => m[1]).filter(id => prior.some(f => f.path === `characters/${id}/${id}.flux`)))
   const pages = render(data,actors)

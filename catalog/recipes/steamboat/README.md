@@ -2,11 +2,11 @@
 
 Revivission Studio · A painted-glass cast for Flux
 
-Extract the folder, then open **index.html** to browse the collection offline. Choose **Player** for a silent six-second loop. Leave playback running, scroll below Media Inputs and set **Perform** to **0** to take over the gestures. Set it back to **1** or press **⌘R** to start over. **⌘P** pauses playback.
+Extract the folder, then open **index.html**. Each asset links to its **Use in Flux** guide. The same instructions appear below, with paths relative to the extracted folder. Work on copies to keep the originals intact.
 
 ## Cast
 
-Each folder contains a transparent manual Stage, an editable rehearsal, its matching Player pack and a preview. In Flux Editor, add a Stage patch, choose **Load .flux…** and load the short filename. Connect **Art** through Transform Image to a normal Blend over the set. Use the output named **Art** for transparency. Give the controls values from 0 to 1. The host embeds a snapshot, so reload the Stage to pick up later drawing changes.
+Choose one path. For a manual Stage, create a composition in Flux Editor, load the Stage and connect Number patches to its gesture inputs. To take over a silent six-second rehearsal in Editor or a loop in Player, keep playback running and set **Perform** to **0**. Restore **Perform** to **1** to resume. Only these two practice files have that control. See each character’s instructions below for exact settings.
 
 - [Little Whistle](cast/little-whistle/little-whistle.flux) · Set Puff to 0. Try Pull and Squash at 1 together, then release them and raise Puff. Bow pivots at the pipe’s foot.
 - [Bones](cast/bones/bones.flux) · Set Step to 0.5 for the tuck, then 1 for the kick. Rock the torso to balance. Let Nod trail a little and open Jaw on the beat.
@@ -15,7 +15,7 @@ Each folder contains a transparent manual Stage, an editable rehearsal, its matc
 
 ## Build a different shot
 
-Open [Glass deck](glass/glass-deck.flux) in Editor. Set Perform to 0, Depth to 0 and move Travel. Repeat at Depth 1. The distant bank slides slowly in one direction. The foreground rope moves faster in the other. The deck and the actor hold their marks.
+Open a copy of [Glass deck](glass/glass-deck.flux) in Editor. Use Play for the controls. From Play switch to Edit with ⌘E before changing patches or cables. Set Perform to 0, Depth to 0 and move Travel. Repeat at Depth 1. The distant bank slides slowly in one direction. The foreground rope moves faster in the other. The deck and the actor hold their marks.
 
 All PNGs use a common 1600 × 900 drawing area. The riverbank is opaque. The deck and props have clear areas. Print grain is translucent. The template shows how the bank and ropes extend beyond the frame. For a new actor, replace the Bones Stage and reconnect Art and the new controls. Keep the background on the Blend base. These are separate flat drawings, with no meshes.
 
