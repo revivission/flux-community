@@ -6,13 +6,13 @@ Willie whistles as he steers. Down on deck, Little Whistle tries to answer. Bone
 
 ![Willie winks at the wheel. On deck, Little Whistle lets out a cloud of steam and Bones starts to come apart.](preview.jpg)
 
-Start at low volume for a sharp pop and a loud whistle blast. The scene plays offline on a Mac with Flux. All media are embedded. Tested in Flux Player, Flux Editor and the Editor command line on one Mac with 1.8 beta 8 (build 34). Other builds are untested.
+Start at low volume for a sharp pop and a loud whistle blast. The scene plays offline on a Mac with Flux. All media are embedded. Tested in Flux Player, Flux Editor and the Editor command line on one Mac with 1.8 beta 8 (build 34).
 
-[Player pack · 28.2 MiB](steamboat.fluxpack) · [Editable scene · 44.3 MiB](steamboat.flux)
+[Player pack · 28.2 MiB](https://github.com/revivission/flux-community/releases/download/library-4/steamboat.fluxpack) · [Editable scene · 44.3 MiB](https://github.com/revivission/flux-community/releases/download/library-4/steamboat.flux)
 
 ## First play
 
-Open either file link on GitHub and choose **Download raw file**. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio**. Press **⌘R** to restart and reset the controls. **⌘P** pauses or resumes the loop.
+Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio**. Press **⌘R** to restart and reset the controls. **⌘P** pauses or resumes the loop.
 
 Watch Willie check for witnesses after his cap pops off. Eight seconds in, the action moves to the deck. Little Whistle sputters on the first pull. On the second, keep an eye on Bones’s skull.
 
