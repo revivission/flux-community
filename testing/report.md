@@ -23,6 +23,17 @@
 
 For first use, include elapsed time, first hesitation and any hint for every case, even a pass. Distinguish independent success from completion after help.
 
+## Build 36 observations
+
+Use one row for each app and each [Build 36 check](README.md#build-36-checks). For a first impression, [send a short note](https://revivission.github.io/flux-community/build-36/#send-feedback) with the first surprise and what you would like to make next.
+
+| Case | Record |
+| --- | --- |
+| B36-01 | Search term, names shown and whether the Julia boundary changed |
+| B36-02 | Example, control tested, visible response and any missing item |
+| B36-03 | Example and patch, return link, download result and match to the built-in version |
+| B36-04 | Saved Fall value, timing after reopening each file and whether the temporary edit cleared |
+
 ## Build 35 observations
 
 For the [Compare checks](README.md#build-35-checks), record the Editor build and display size. Use the names of the bundled pictures. No screenshots or personal photos are needed.

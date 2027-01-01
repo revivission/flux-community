@@ -2,7 +2,7 @@
 
 [Build 29 sessions](build-29.md) · [Build 26 sessions](build-26.md) · [Build 25 sessions](build-25.md) · [Setup and stop conditions](README.md#before-you-start) · [Report](report.md)
 
-**Using Builds 29–32, 34 or 35?** If you are observing a first attempt, start there. For a guided test, [prepare a folder](#prepare-a-folder), [inspect the opening chord](#inspect-a-chord) and [try one proposed edit](#review-one-change). These exercises use the tools already in both apps. No Skill, external agent or additional download is needed.
+**Using Builds 29–32 or 34–36?** If you are observing a first attempt, start there. For a guided test, [prepare a folder](#prepare-a-folder), [inspect the opening chord](#inspect-a-chord) and [try one proposed edit](#review-one-change). These exercises use the tools already in both apps. No Skill, external agent or additional download is needed.
 
 ## First attempt
 
@@ -18,9 +18,9 @@ Try Editor and Player separately. A second try by the same person measures learn
 
 **MAE-02 · Editor and Player.** In each app open **Help → Create with an Agent → Prepare Maestro Folder…**. Choose an empty test location. Use a separate folder for each role. Can you locate both in Finder and explain which files came from Flux? Expect two editable examples, a guide, a handoff and a sample license in each. No open personal document should be included. Stop if you see personal material.
 
-Use **Copy Command**, review it and run it in Terminal. Match the release in the output to About. For example, expect **Build 35** for 1.8.0 (35), **Build 34** for 1.8.0 (34) or **Build 32** for 1.8.0 (32). For earlier versions, match the number in parentheses the same way. Stop if they differ. Did the path point to the copy you launched? Can you find the exercise with the Mac offline?
+Use **Copy Command**, review it and run it in Terminal. Match the release in the output to About. For example, expect **Build 36** for 1.8.0 (36), **Build 35** for 1.8.0 (35), **Build 34** for 1.8.0 (34) or **Build 32** for 1.8.0 (32). For earlier versions, match the number in parentheses the same way. Stop if they differ. Did the path point to the copy you launched? Can you find the exercise with the Mac offline?
 
-**Build 35 and revised Build 34** · In the output of **Copy Command**, look for `patches` in `commands` and both `inspect copy.fluxpack` and **cue 1’s stored mix** in `usage`. Two kits share the Build 34 number. If any entries are missing on Build 34, [install Build 35](../README.md#flux-18-beta-9--build-35-for-mac) before trying the revised commands. With the older tool, inspect the editable source and use **View → Make Show** in Editor. The older `show` command can make a scene saved at zero audible.
+**Builds 35, 36 and revised Build 34** · In the output of **Copy Command**, look for `patches` in `commands` and both `inspect copy.fluxpack` and **cue 1’s stored mix** in `usage`. Two kits share the Build 34 number. If any entries are missing on Build 34, [install Build 36](../README.md#flux-18-beta-10--build-36-for-mac) before trying the revised commands. With the older tool, inspect the editable source and use **View → Make Show** in Editor. The older `show` command can make a scene saved at zero audible.
 
 For the next cases, open Terminal **in one prepared folder**. Follow the opening of `FluxMaestro.md`. Set `flux_cli` to the quoted executable path from **Copy Command**, omitting the trailing `maestro --json`. Define the helper from the guide in the same window. Check `"$flux_cli" --help` for the build. Use fresh output names. Skip the example-copy commands when the two files already exist.
 
@@ -42,7 +42,7 @@ In Editor choose **File → Open…** for the revised `.flux`. Confirm the alter
 
 ## MAE-05 · Compare an excerpt by ear and eye
 
-**Builds 26, 29–32, 34 or 35 · Either installed app · 10–15 minutes.** Work offline in a [fresh prepared folder](#prepare-a-folder). No agent is needed. Confirm the tool matches About and lists `--review` in its help. Read **Compare a stereo excerpt** in the bundled guide. The road scene can be silent. For a visible event with sound, try Piano Rain below.
+**Builds 26, 29–32 or 34–36 · Either installed app · 10–15 minutes.** Work offline in a [fresh prepared folder](#prepare-a-folder). No agent is needed. Confirm the tool matches About and lists `--review` in its help. Read **Compare a stereo excerpt** in the bundled guide. The road scene can be silent. For a visible event with sound, try Piano Rain below.
 
 Check that none of the five filenames already exist. Terminal’s `>` can overwrite a report. Use a new empty subfolder if needed, keeping the same Terminal window and absolute `flux_cli` path. These commands create a local example copy, two movies and two reports.
 
@@ -62,7 +62,7 @@ If available, repeat with a copy of a familiar non-flashing piece that has a del
 
 ## Inspect a chord
 
-**MAE-06 · Builds 29–32, 34 or 35 · 5 minutes.** Follow [Prepare a folder](#prepare-a-folder) with either app. In the same Terminal window, check that `"$flux_cli" --help` matches the build in About. Use a new working folder or make sure the names below are unused. This creates one editable copy. The three inspections leave it alone.
+**MAE-06 · Builds 29–32 or 34–36 · 5 minutes.** Follow [Prepare a folder](#prepare-a-folder) with either app. In the same Terminal window, check that `"$flux_cli" --help` matches the build in About. Use a new working folder or make sure the names below are unused. This creates one editable copy. The three inspections leave it alone.
 
 ```sh
 "$flux_cli" example piano-rain --output rain.flux
@@ -83,7 +83,7 @@ The first sound in Piano Rain comes later, when the drops land. To follow a whol
 
 ## Review one change
 
-**MAE-07 · Builds 29–32, 34 or 35 · 10 minutes.** Use `rain.flux` from MAE-06 and either app’s command. In Editor you will decide whether to accept a shorter fall. Only the bundled Piano Rain copy is used here.
+**MAE-07 · Builds 29–32 or 34–36 · 10 minutes.** Use `rain.flux` from MAE-06 and either app’s command. In Editor you will decide whether to accept a shorter fall. Only the bundled Piano Rain copy is used here.
 
 1. Run `"$flux_cli" inspect rain.flux --graph`. Under `graph.nodes`, find **Note Rain** and check that its `id` matches the patch ID below. If it differs, check the example and build before continuing.
 2. Save this single request as a new plain-text file named `changes.json` in the same folder. Keep the straight quotation marks.
@@ -106,7 +106,7 @@ The first sound in Piano Rain comes later, when the drops land. To follow a whol
 
 ## Check the saved mix
 
-**MAE-08 · Build 35 or revised Build 34 · 10 minutes.** [Prepare a folder](#prepare-a-folder) for each app and verify the three entries above. Use that app’s `flux_cli` in its own folder. Keep Sound off. In Editor open the supplied `night-drive.flux`, set **Sound → Master** to 0%, choose **Store mix in document** and save a separate copy as `quiet.flux` in the test folder.
+**MAE-08 · Build 36, Build 35 or revised Build 34 · 10 minutes.** [Prepare a folder](#prepare-a-folder) for each app and verify the three entries above. Use that app’s `flux_cli` in its own folder. Keep Sound off. In Editor open the supplied `night-drive.flux`, set **Sound → Master** to 0%, choose **Store mix in document** and save a separate copy as `quiet.flux` in the test folder.
 
 Confirm that `quiet.fluxpack` and `pair.fluxshow` are unused names. Run these commands in that folder.
 
