@@ -1,0 +1,1402 @@
+{
+  "version": 10,
+  "fadeSeconds": 0,
+  "library": [],
+  "links": [
+    {
+      "source": {
+        "id": "8B795B0C-A076-56A5-B2F6-2D977092D6BE",
+        "name": "Seconds"
+      },
+      "target": {
+        "id": "89680C4F-6F8E-5F21-9D60-BEE8B7130BFA",
+        "name": "tick"
+      }
+    },
+    {
+      "source": {
+        "id": "89680C4F-6F8E-5F21-9D60-BEE8B7130BFA",
+        "name": "Value"
+      },
+      "target": {
+        "id": "35A90B1B-99E9-5FD2-AE0F-9F69BCBCDB92",
+        "name": "p"
+      }
+    },
+    {
+      "source": {
+        "id": "E1D34B82-67DD-50D1-8EF4-7CAD1E40FB32",
+        "name": "Value"
+      },
+      "target": {
+        "id": "35A90B1B-99E9-5FD2-AE0F-9F69BCBCDB92",
+        "name": "live"
+      }
+    },
+    {
+      "source": {
+        "id": "E1D34B82-67DD-50D1-8EF4-7CAD1E40FB32",
+        "name": "Value"
+      },
+      "target": {
+        "id": "E6210040-17EE-5898-AF19-AD2723F344F8",
+        "name": "live"
+      }
+    },
+    {
+      "source": {
+        "id": "89680C4F-6F8E-5F21-9D60-BEE8B7130BFA",
+        "name": "Value"
+      },
+      "target": {
+        "id": "E6210040-17EE-5898-AF19-AD2723F344F8",
+        "name": "p"
+      }
+    },
+    {
+      "source": {
+        "id": "0F6074A1-DBC0-5461-9154-075E0347A409",
+        "name": "Value"
+      },
+      "target": {
+        "id": "E6210040-17EE-5898-AF19-AD2723F344F8",
+        "name": "slide"
+      }
+    },
+    {
+      "source": {
+        "id": "EB90DEBF-6FC7-540D-A5B3-9393A905A376",
+        "name": "Value"
+      },
+      "target": {
+        "id": "E6210040-17EE-5898-AF19-AD2723F344F8",
+        "name": "d"
+      }
+    },
+    {
+      "source": {
+        "id": "89680C4F-6F8E-5F21-9D60-BEE8B7130BFA",
+        "name": "Value"
+      },
+      "target": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "p"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "A5AB1383-70F4-54F3-A440-02D1FC877270",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "8A3FC346-CBDA-5E9B-8B4B-E2BB59745D1E",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "A5AB1383-70F4-54F3-A440-02D1FC877270",
+        "name": "Value"
+      },
+      "target": {
+        "id": "8A3FC346-CBDA-5E9B-8B4B-E2BB59745D1E",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "B9C41D5E-2827-5E3C-AD3A-0054C2F4F365",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "8A3FC346-CBDA-5E9B-8B4B-E2BB59745D1E",
+        "name": "Value"
+      },
+      "target": {
+        "id": "B9C41D5E-2827-5E3C-AD3A-0054C2F4F365",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "6D4D18EF-6E4B-5D6D-B55F-0DA91120DF76",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "B9C41D5E-2827-5E3C-AD3A-0054C2F4F365",
+        "name": "Value"
+      },
+      "target": {
+        "id": "6D4D18EF-6E4B-5D6D-B55F-0DA91120DF76",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "FB5530CA-1850-534D-A733-214FEF825A04",
+        "name": "Value"
+      },
+      "target": {
+        "id": "258E802E-D734-5FA8-A6CB-00376B7A213A",
+        "name": "a"
+      }
+    },
+    {
+      "source": {
+        "id": "6D4D18EF-6E4B-5D6D-B55F-0DA91120DF76",
+        "name": "Value"
+      },
+      "target": {
+        "id": "258E802E-D734-5FA8-A6CB-00376B7A213A",
+        "name": "b"
+      }
+    },
+    {
+      "source": {
+        "id": "E1D34B82-67DD-50D1-8EF4-7CAD1E40FB32",
+        "name": "Value"
+      },
+      "target": {
+        "id": "258E802E-D734-5FA8-A6CB-00376B7A213A",
+        "name": "p"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "BAF8738D-61EA-555F-A248-C720B5307079",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "36BB0973-B2F9-5F98-B10E-D2EC90FDA33E",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "BAF8738D-61EA-555F-A248-C720B5307079",
+        "name": "Value"
+      },
+      "target": {
+        "id": "36BB0973-B2F9-5F98-B10E-D2EC90FDA33E",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "2FA8B568-08A5-569F-852D-D9FEA4219BEA",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "36BB0973-B2F9-5F98-B10E-D2EC90FDA33E",
+        "name": "Value"
+      },
+      "target": {
+        "id": "2FA8B568-08A5-569F-852D-D9FEA4219BEA",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "E4259EB0-0315-5225-BD14-DA1C96A6590C",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "2FA8B568-08A5-569F-852D-D9FEA4219BEA",
+        "name": "Value"
+      },
+      "target": {
+        "id": "E4259EB0-0315-5225-BD14-DA1C96A6590C",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "FE6E2016-3054-593C-9B4B-6DE03ABC280C",
+        "name": "Value"
+      },
+      "target": {
+        "id": "FE5C50E3-9A40-5759-BB7A-0F702DA87D69",
+        "name": "a"
+      }
+    },
+    {
+      "source": {
+        "id": "E4259EB0-0315-5225-BD14-DA1C96A6590C",
+        "name": "Value"
+      },
+      "target": {
+        "id": "FE5C50E3-9A40-5759-BB7A-0F702DA87D69",
+        "name": "b"
+      }
+    },
+    {
+      "source": {
+        "id": "E1D34B82-67DD-50D1-8EF4-7CAD1E40FB32",
+        "name": "Value"
+      },
+      "target": {
+        "id": "FE5C50E3-9A40-5759-BB7A-0F702DA87D69",
+        "name": "p"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "BA405258-80B6-587F-908A-102E8F97FE0C",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "74C46E6B-B3C2-5DF7-98DE-BAECBE6B163C",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "BA405258-80B6-587F-908A-102E8F97FE0C",
+        "name": "Value"
+      },
+      "target": {
+        "id": "74C46E6B-B3C2-5DF7-98DE-BAECBE6B163C",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "94FA42C1-8DC6-58B1-8709-4A4F0ECEC9C1",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "74C46E6B-B3C2-5DF7-98DE-BAECBE6B163C",
+        "name": "Value"
+      },
+      "target": {
+        "id": "94FA42C1-8DC6-58B1-8709-4A4F0ECEC9C1",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "22007CC6-31DC-573C-82B5-588E59B8BAC2",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "94FA42C1-8DC6-58B1-8709-4A4F0ECEC9C1",
+        "name": "Value"
+      },
+      "target": {
+        "id": "22007CC6-31DC-573C-82B5-588E59B8BAC2",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "8CD92DBE-6954-5203-914C-87D2F2A42D97",
+        "name": "Value"
+      },
+      "target": {
+        "id": "579B7AEC-7586-5106-9009-C8257888FDDF",
+        "name": "a"
+      }
+    },
+    {
+      "source": {
+        "id": "22007CC6-31DC-573C-82B5-588E59B8BAC2",
+        "name": "Value"
+      },
+      "target": {
+        "id": "579B7AEC-7586-5106-9009-C8257888FDDF",
+        "name": "b"
+      }
+    },
+    {
+      "source": {
+        "id": "E1D34B82-67DD-50D1-8EF4-7CAD1E40FB32",
+        "name": "Value"
+      },
+      "target": {
+        "id": "579B7AEC-7586-5106-9009-C8257888FDDF",
+        "name": "p"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "ABB8DE1E-2D58-58C8-9AA3-9DC2A8205917",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "46DE0913-4D27-5338-B23E-E81B603F515F",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "ABB8DE1E-2D58-58C8-9AA3-9DC2A8205917",
+        "name": "Value"
+      },
+      "target": {
+        "id": "46DE0913-4D27-5338-B23E-E81B603F515F",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "856B17A8-020B-5195-AA13-51D40460B2AF",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "46DE0913-4D27-5338-B23E-E81B603F515F",
+        "name": "Value"
+      },
+      "target": {
+        "id": "856B17A8-020B-5195-AA13-51D40460B2AF",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+        "name": "Value"
+      },
+      "target": {
+        "id": "2818401E-0AA3-53FF-A06E-B3F10584A981",
+        "name": "f"
+      }
+    },
+    {
+      "source": {
+        "id": "856B17A8-020B-5195-AA13-51D40460B2AF",
+        "name": "Value"
+      },
+      "target": {
+        "id": "2818401E-0AA3-53FF-A06E-B3F10584A981",
+        "name": "later"
+      }
+    },
+    {
+      "source": {
+        "id": "5037FFC0-1860-5FAF-83FC-0CA605E477C4",
+        "name": "Value"
+      },
+      "target": {
+        "id": "CA4EB741-68EB-519B-9F40-E11C1ED0F2FC",
+        "name": "a"
+      }
+    },
+    {
+      "source": {
+        "id": "2818401E-0AA3-53FF-A06E-B3F10584A981",
+        "name": "Value"
+      },
+      "target": {
+        "id": "CA4EB741-68EB-519B-9F40-E11C1ED0F2FC",
+        "name": "b"
+      }
+    },
+    {
+      "source": {
+        "id": "E1D34B82-67DD-50D1-8EF4-7CAD1E40FB32",
+        "name": "Value"
+      },
+      "target": {
+        "id": "CA4EB741-68EB-519B-9F40-E11C1ED0F2FC",
+        "name": "p"
+      }
+    },
+    {
+      "source": {
+        "id": "E6210040-17EE-5898-AF19-AD2723F344F8",
+        "name": "Value"
+      },
+      "target": {
+        "id": "8CA57565-3897-549D-A670-77F4F4476611",
+        "name": "t"
+      }
+    },
+    {
+      "source": {
+        "id": "1ED1B03D-3126-551E-925A-51C978E84188",
+        "name": "Image"
+      },
+      "target": {
+        "id": "F3317955-7609-5516-A019-400E5D73FA70",
+        "name": "Image"
+      }
+    },
+    {
+      "source": {
+        "id": "8CA57565-3897-549D-A670-77F4F4476611",
+        "name": "Value"
+      },
+      "target": {
+        "id": "F3317955-7609-5516-A019-400E5D73FA70",
+        "name": "X"
+      }
+    },
+    {
+      "source": {
+        "id": "258E802E-D734-5FA8-A6CB-00376B7A213A",
+        "name": "Value"
+      },
+      "target": {
+        "id": "9DD9227E-6861-5F1F-8E01-5BD498C93764",
+        "name": "@60619A52-0E43-5FF4-9161-CAF18EFFB3DA"
+      }
+    },
+    {
+      "source": {
+        "id": "FE5C50E3-9A40-5759-BB7A-0F702DA87D69",
+        "name": "Value"
+      },
+      "target": {
+        "id": "9DD9227E-6861-5F1F-8E01-5BD498C93764",
+        "name": "@DB106244-00EB-5270-ACA7-61A0FBCC4DBC"
+      }
+    },
+    {
+      "source": {
+        "id": "579B7AEC-7586-5106-9009-C8257888FDDF",
+        "name": "Value"
+      },
+      "target": {
+        "id": "9DD9227E-6861-5F1F-8E01-5BD498C93764",
+        "name": "@CA2C97B4-E414-52D7-9455-220B485C6B74"
+      }
+    },
+    {
+      "source": {
+        "id": "CA4EB741-68EB-519B-9F40-E11C1ED0F2FC",
+        "name": "Value"
+      },
+      "target": {
+        "id": "9DD9227E-6861-5F1F-8E01-5BD498C93764",
+        "name": "@357598E1-0C05-53E5-9848-C7B9219633A3"
+      }
+    },
+    {
+      "source": {
+        "id": "9DD9227E-6861-5F1F-8E01-5BD498C93764",
+        "name": "@EE60C84D-78D5-554F-AE3A-0F6E27D2C9A8"
+      },
+      "target": {
+        "id": "DE032844-5F78-542F-B409-721AAA587596",
+        "name": "Image"
+      }
+    },
+    {
+      "source": {
+        "id": "E6210040-17EE-5898-AF19-AD2723F344F8",
+        "name": "Value"
+      },
+      "target": {
+        "id": "B5A97FF4-5CBE-5B6F-82C3-3A13334875D5",
+        "name": "t"
+      }
+    },
+    {
+      "source": {
+        "id": "7CEC76EB-2ABC-525F-8017-6E9A69C2B44A",
+        "name": "Image"
+      },
+      "target": {
+        "id": "339BFFCD-28EC-5551-90D4-2933AF4C87C8",
+        "name": "Image"
+      }
+    },
+    {
+      "source": {
+        "id": "B5A97FF4-5CBE-5B6F-82C3-3A13334875D5",
+        "name": "Value"
+      },
+      "target": {
+        "id": "339BFFCD-28EC-5551-90D4-2933AF4C87C8",
+        "name": "X"
+      }
+    },
+    {
+      "source": {
+        "id": "F3317955-7609-5516-A019-400E5D73FA70",
+        "name": "Image"
+      },
+      "target": {
+        "id": "154D013D-2A57-55DB-8A0D-5DF711E98178",
+        "name": "Base"
+      }
+    },
+    {
+      "source": {
+        "id": "7D533FD0-ADA8-560A-BDE1-3F9AD0D5018D",
+        "name": "Image"
+      },
+      "target": {
+        "id": "154D013D-2A57-55DB-8A0D-5DF711E98178",
+        "name": "Layer"
+      }
+    },
+    {
+      "source": {
+        "id": "DE032844-5F78-542F-B409-721AAA587596",
+        "name": "Image"
+      },
+      "target": {
+        "id": "38BBB36F-3FF0-55A7-AD88-2875B8A49BD7",
+        "name": "Base"
+      }
+    },
+    {
+      "source": {
+        "id": "339BFFCD-28EC-5551-90D4-2933AF4C87C8",
+        "name": "Image"
+      },
+      "target": {
+        "id": "38BBB36F-3FF0-55A7-AD88-2875B8A49BD7",
+        "name": "Layer"
+      }
+    },
+    {
+      "source": {
+        "id": "154D013D-2A57-55DB-8A0D-5DF711E98178",
+        "name": "Image"
+      },
+      "target": {
+        "id": "7AD4454B-7811-582B-AFA0-EDC87DB917D2",
+        "name": "Base"
+      }
+    },
+    {
+      "source": {
+        "id": "38BBB36F-3FF0-55A7-AD88-2875B8A49BD7",
+        "name": "Image"
+      },
+      "target": {
+        "id": "7AD4454B-7811-582B-AFA0-EDC87DB917D2",
+        "name": "Layer"
+      }
+    },
+    {
+      "source": {
+        "id": "7AD4454B-7811-582B-AFA0-EDC87DB917D2",
+        "name": "Image"
+      },
+      "target": {
+        "id": "8F03C790-6877-56B8-B477-322C9E1DEB91",
+        "name": "Image"
+      }
+    }
+  ],
+  "mappings": [],
+  "patches": [
+    {
+      "kind": "Time",
+      "title": "Time",
+      "id": "8B795B0C-A076-56A5-B2F6-2D977092D6BE",
+      "position": [
+        0,
+        0
+      ],
+      "colors": {},
+      "numbers": {}
+    },
+    {
+      "kind": "Interpolation",
+      "title": "Perform",
+      "id": "E1D34B82-67DD-50D1-8EF4-7CAD1E40FB32",
+      "position": [
+        0,
+        440
+      ],
+      "colors": {},
+      "numbers": {
+        "A": 0,
+        "B": 1,
+        "Mix": 1
+      }
+    },
+    {
+      "kind": "Expression",
+      "title": "Direction 001 motion",
+      "id": "89680C4F-6F8E-5F21-9D60-BEE8B7130BFA",
+      "position": [
+        0,
+        880
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "tick/6-floor(tick/6)"
+    },
+    {
+      "kind": "Expression",
+      "title": "Direction 002 motion",
+      "id": "35A90B1B-99E9-5FD2-AE0F-9F69BCBCDB92",
+      "position": [
+        0,
+        1320
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": ".8*sin(6.28318530718*p)*live"
+    },
+    {
+      "kind": "Interpolation",
+      "title": "Travel",
+      "id": "0F6074A1-DBC0-5461-9154-075E0347A409",
+      "position": [
+        0,
+        1760
+      ],
+      "colors": {},
+      "numbers": {
+        "A": 0,
+        "B": 1,
+        "Mix": 0.5
+      }
+    },
+    {
+      "kind": "Interpolation",
+      "title": "Depth",
+      "id": "EB90DEBF-6FC7-540D-A5B3-9393A905A376",
+      "position": [
+        0,
+        2200
+      ],
+      "colors": {},
+      "numbers": {
+        "A": 0,
+        "B": 1,
+        "Mix": 0.8
+      }
+    },
+    {
+      "kind": "Expression",
+      "title": "Direction 003 motion",
+      "id": "E6210040-17EE-5898-AF19-AD2723F344F8",
+      "position": [
+        0,
+        2640
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "d*((1-live)*(2*slide-1)+live*sin(6.28318530718*p))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Direction 004 motion",
+      "id": "7F722CAF-B8ED-58EE-92DC-D8F3877688DE",
+      "position": [
+        0,
+        3080
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "floor(p*72+.0001)"
+    },
+    {
+      "kind": "Interpolation",
+      "title": "Step",
+      "id": "FB5530CA-1850-534D-A733-214FEF825A04",
+      "position": [
+        370,
+        0
+      ],
+      "colors": {},
+      "numbers": {
+        "A": 0,
+        "B": 1,
+        "Mix": 0
+      }
+    },
+    {
+      "kind": "Expression",
+      "title": "Step • from (50, 1)",
+      "id": "A5AB1383-70F4-54F3-A440-02D1FC877270",
+      "position": [
+        370,
+        440
+      ],
+      "colors": {},
+      "numbers": {
+        "later": 0
+      },
+      "text": "if(f<53,1+(-0.180000)*(f-50)/3,if(f<56,0.82+(-0.370000)*(f-53)/3,if(f<60,0.45+(0.050000)*(f-56)/4,if(f<65,0.5+(-0.500000)*(f-60)/5,if(f<72,0,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Step • from (30, 0)",
+      "id": "8A3FC346-CBDA-5E9B-8B4B-E2BB59745D1E",
+      "position": [
+        370,
+        880
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<34,0+(0.460000)*(f-30)/4,if(f<40,0.46+(0.090000)*(f-34)/6,if(f<43,0.55+(-0.090000)*(f-40)/3,if(f<47,0.46+(0.540000)*(f-43)/4,if(f<50,1,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Step • from (12, 0.46)",
+      "id": "B9C41D5E-2827-5E3C-AD3A-0054C2F4F365",
+      "position": [
+        370,
+        1320
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<15,0.46+(0.040000)*(f-12)/3,if(f<20,0.5,if(f<23,0.5+(-0.090000)*(f-20)/3,if(f<27,0.41+(-0.410000)*(f-23)/4,if(f<30,0,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Step • from (0, 0)",
+      "id": "6D4D18EF-6E4B-5D6D-B55F-0DA91120DF76",
+      "position": [
+        370,
+        1760
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<6,0,if(f<12,0+(0.460000)*(f-6)/6,later))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Step 005 motion",
+      "id": "258E802E-D734-5FA8-A6CB-00376B7A213A",
+      "position": [
+        370,
+        2200
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "min(1,max(0,a+(b-a)*p))"
+    },
+    {
+      "kind": "Interpolation",
+      "title": "Rock",
+      "id": "FE6E2016-3054-593C-9B4B-6DE03ABC280C",
+      "position": [
+        740,
+        0
+      ],
+      "colors": {},
+      "numbers": {
+        "A": 0,
+        "B": 1,
+        "Mix": 0.4
+      }
+    },
+    {
+      "kind": "Expression",
+      "title": "Rock • from (51, 0.84)",
+      "id": "BAF8738D-61EA-555F-A248-C720B5307079",
+      "position": [
+        740,
+        440
+      ],
+      "colors": {},
+      "numbers": {
+        "later": 0.4
+      },
+      "text": "if(f<56,0.84+(-0.750000)*(f-51)/5,if(f<61,0.09+(0.040000)*(f-56)/5,if(f<66,0.13+(0.500000)*(f-61)/5,if(f<70,0.63+(-0.230000)*(f-66)/4,if(f<72,0.4,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Rock • from (31, 0.92)",
+      "id": "36BB0973-B2F9-5F98-B10E-D2EC90FDA33E",
+      "position": [
+        740,
+        880
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<35,0.92+(-0.670000)*(f-31)/4,if(f<39,0.25+(-0.190000)*(f-35)/4,if(f<44,0.06+(0.590000)*(f-39)/5,if(f<47,0.65+(0.350000)*(f-44)/3,if(f<51,1+(-0.160000)*(f-47)/4,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Rock • from (5, 0.4)",
+      "id": "2FA8B568-08A5-569F-852D-D9FEA4219BEA",
+      "position": [
+        740,
+        1320
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<11,0.4+(-0.400000)*(f-5)/6,if(f<16,0+(0.060000)*(f-11)/5,if(f<23,0.06+(0.030000)*(f-16)/7,if(f<27,0.09+(0.680000)*(f-23)/4,if(f<31,0.77+(0.150000)*(f-27)/4,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Rock • from (0, 0.4)",
+      "id": "E4259EB0-0315-5225-BD14-DA1C96A6590C",
+      "position": [
+        740,
+        1760
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<5,0.4,later)"
+    },
+    {
+      "kind": "Expression",
+      "title": "Rock 006 motion",
+      "id": "FE5C50E3-9A40-5759-BB7A-0F702DA87D69",
+      "position": [
+        740,
+        2200
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "min(1,max(0,a+(b-a)*p))"
+    },
+    {
+      "kind": "Interpolation",
+      "title": "Nod",
+      "id": "8CD92DBE-6954-5203-914C-87D2F2A42D97",
+      "position": [
+        1110,
+        0
+      ],
+      "colors": {},
+      "numbers": {
+        "A": 0,
+        "B": 1,
+        "Mix": 0.25
+      }
+    },
+    {
+      "kind": "Expression",
+      "title": "Nod • from (50, 0.06)",
+      "id": "BA405258-80B6-587F-908A-102E8F97FE0C",
+      "position": [
+        1110,
+        440
+      ],
+      "colors": {},
+      "numbers": {
+        "later": 0.25
+      },
+      "text": "if(f<55,0.06+(0.760000)*(f-50)/5,if(f<58,0.82+(-0.760000)*(f-55)/3,if(f<63,0.06+(0.460000)*(f-58)/5,if(f<68,0.52+(-0.270000)*(f-63)/5,if(f<72,0.25,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Nod • from (29, 0.2)",
+      "id": "74C46E6B-B3C2-5DF7-98DE-BAECBE6B163C",
+      "position": [
+        1110,
+        880
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<31,0.2+(0.700000)*(f-29)/2,if(f<35,0.9+(-0.700000)*(f-31)/4,if(f<42,0.2+(-0.130000)*(f-35)/7,if(f<47,0.07+(0.620000)*(f-42)/5,if(f<50,0.69+(-0.630000)*(f-47)/3,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Nod • from (9, 0.91)",
+      "id": "94FA42C1-8DC6-58B1-8709-4A4F0ECEC9C1",
+      "position": [
+        1110,
+        1320
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<13,0.91+(-0.590000)*(f-9)/4,if(f<18,0.32+(-0.320000)*(f-13)/5,if(f<21,0+(0.500000)*(f-18)/3,if(f<24,0.5+(-0.430000)*(f-21)/3,if(f<29,0.07+(0.130000)*(f-24)/5,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Nod • from (0, 0.25)",
+      "id": "22007CC6-31DC-573C-82B5-588E59B8BAC2",
+      "position": [
+        1110,
+        1760
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<6,0.25,if(f<9,0.25+(0.660000)*(f-6)/3,later))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Nod 007 motion",
+      "id": "579B7AEC-7586-5106-9009-C8257888FDDF",
+      "position": [
+        1110,
+        2200
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "min(1,max(0,a+(b-a)*p))"
+    },
+    {
+      "kind": "Interpolation",
+      "title": "Jaw",
+      "id": "5037FFC0-1860-5FAF-83FC-0CA605E477C4",
+      "position": [
+        1480,
+        0
+      ],
+      "colors": {},
+      "numbers": {
+        "A": 0,
+        "B": 1,
+        "Mix": 0
+      }
+    },
+    {
+      "kind": "Expression",
+      "title": "Jaw • from (51, 1)",
+      "id": "ABB8DE1E-2D58-58C8-9AA3-9DC2A8205917",
+      "position": [
+        1480,
+        440
+      ],
+      "colors": {},
+      "numbers": {
+        "later": 0
+      },
+      "text": "if(f<54,1+(-1.000000)*(f-51)/3,if(f<64,0,if(f<66,0+(0.670000)*(f-64)/2,if(f<68,0.67+(-0.670000)*(f-66)/2,if(f<72,0,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Jaw • from (36, 0)",
+      "id": "46DE0913-4D27-5338-B23E-E81B603F515F",
+      "position": [
+        1480,
+        880
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<38,0+(0.330000)*(f-36)/2,if(f<39,0.33+(-0.330000)*(f-38)/1,if(f<46,0,if(f<48,0+(1.000000)*(f-46)/2,if(f<51,1,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Jaw • from (16, 0)",
+      "id": "856B17A8-020B-5195-AA13-51D40460B2AF",
+      "position": [
+        1480,
+        1320
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<18,0+(1.000000)*(f-16)/2,if(f<21,1+(-1.000000)*(f-18)/3,if(f<22,0+(0.670000)*(f-21)/1,if(f<23,0.67+(-0.670000)*(f-22)/1,if(f<36,0,later)))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Jaw • from (0, 0)",
+      "id": "2818401E-0AA3-53FF-A06E-B3F10584A981",
+      "position": [
+        1480,
+        1760
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "if(f<7,0,if(f<9,0+(0.670000)*(f-7)/2,if(f<11,0.67+(-0.670000)*(f-9)/2,if(f<16,0,later))))"
+    },
+    {
+      "kind": "Expression",
+      "title": "Jaw 008 motion",
+      "id": "CA4EB741-68EB-519B-9F40-E11C1ED0F2FC",
+      "position": [
+        1480,
+        2200
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "min(1,max(0,a+(b-a)*p))"
+    },
+    {
+      "kind": "Image Loader",
+      "title": "Riverbank",
+      "id": "1ED1B03D-3126-551E-925A-51C978E84188",
+      "position": [
+        1850,
+        0
+      ],
+      "colors": {},
+      "numbers": {},
+      "asset": "glass/riverbank.png"
+    },
+    {
+      "kind": "Expression",
+      "title": "Far glass 009 motion",
+      "id": "8CA57565-3897-549D-A670-77F4F4476611",
+      "position": [
+        1850,
+        440
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": ".0225*t"
+    },
+    {
+      "kind": "Transform",
+      "title": "Far glass 010 place",
+      "id": "F3317955-7609-5516-A019-400E5D73FA70",
+      "position": [
+        1850,
+        880
+      ],
+      "colors": {},
+      "numbers": {
+        "Y": 0.0,
+        "Angle": 0,
+        "Scale": 1.06
+      }
+    },
+    {
+      "kind": "Image Loader",
+      "title": "Deck",
+      "id": "7D533FD0-ADA8-560A-BDE1-3F9AD0D5018D",
+      "position": [
+        2220,
+        0
+      ],
+      "colors": {},
+      "numbers": {},
+      "asset": "glass/deck.png"
+    },
+    {
+      "kind": "Stage",
+      "title": "Bones",
+      "id": "9DD9227E-6861-5F1F-8E01-5BD498C93764",
+      "position": [
+        2220,
+        440
+      ],
+      "colors": {},
+      "numbers": {},
+      "scene": "cast/bones/bones.flux"
+    },
+    {
+      "kind": "Transform",
+      "title": "Bones • placement",
+      "id": "DE032844-5F78-542F-B409-721AAA587596",
+      "position": [
+        2220,
+        880
+      ],
+      "colors": {},
+      "numbers": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Scale": 1,
+        "Angle": 0
+      }
+    },
+    {
+      "kind": "Image Loader",
+      "title": "Mooring lines",
+      "id": "7CEC76EB-2ABC-525F-8017-6E9A69C2B44A",
+      "position": [
+        2590,
+        0
+      ],
+      "colors": {},
+      "numbers": {},
+      "asset": "glass/moorings.png"
+    },
+    {
+      "kind": "Expression",
+      "title": "Near glass 011 motion",
+      "id": "B5A97FF4-5CBE-5B6F-82C3-3A13334875D5",
+      "position": [
+        2590,
+        440
+      ],
+      "colors": {},
+      "numbers": {},
+      "text": "-.07875*t"
+    },
+    {
+      "kind": "Transform",
+      "title": "Near glass 012 place",
+      "id": "339BFFCD-28EC-5551-90D4-2933AF4C87C8",
+      "position": [
+        2590,
+        880
+      ],
+      "colors": {},
+      "numbers": {
+        "Y": -0.06,
+        "Angle": 0,
+        "Scale": 1.18
+      }
+    },
+    {
+      "kind": "Blend",
+      "title": "Near glass 013 layer",
+      "id": "154D013D-2A57-55DB-8A0D-5DF711E98178",
+      "position": [
+        2590,
+        1320
+      ],
+      "colors": {},
+      "numbers": {
+        "Mode": 0,
+        "Opacity": 1
+      }
+    },
+    {
+      "kind": "Blend",
+      "title": "Near glass 014 layer",
+      "id": "38BBB36F-3FF0-55A7-AD88-2875B8A49BD7",
+      "position": [
+        2590,
+        1760
+      ],
+      "colors": {},
+      "numbers": {
+        "Mode": 0,
+        "Opacity": 1
+      }
+    },
+    {
+      "kind": "Blend",
+      "title": "Near glass 015 layer",
+      "id": "7AD4454B-7811-582B-AFA0-EDC87DB917D2",
+      "position": [
+        2590,
+        2200
+      ],
+      "colors": {},
+      "numbers": {
+        "Mode": 0,
+        "Opacity": 1
+      }
+    },
+    {
+      "kind": "Render",
+      "title": "Preview",
+      "id": "8F03C790-6877-56B8-B477-322C9E1DEB91",
+      "position": [
+        2960,
+        0
+      ],
+      "colors": {
+        "Backdrop": {
+          "r": 0.06274509803921569,
+          "g": 0.13725490196078433,
+          "b": 0.19215686274509805,
+          "a": 1
+        }
+      },
+      "numbers": {
+        "Glow": 0
+      }
+    }
+  ],
+  "ports": [
+    {
+      "id": "BC5735A9-E65E-552E-81BB-D137FC5C8741",
+      "label": "Perform",
+      "direction": "input",
+      "signal": "number",
+      "socket": {
+        "id": "E1D34B82-67DD-50D1-8EF4-7CAD1E40FB32",
+        "name": "Mix"
+      }
+    },
+    {
+      "id": "13F68CE9-44A7-5605-B84C-FDCF6D556435",
+      "label": "Travel",
+      "direction": "input",
+      "signal": "number",
+      "socket": {
+        "id": "0F6074A1-DBC0-5461-9154-075E0347A409",
+        "name": "Mix"
+      }
+    },
+    {
+      "id": "92C7BDA1-6077-5B82-B8D0-C068A02E72B3",
+      "label": "Depth",
+      "direction": "input",
+      "signal": "number",
+      "socket": {
+        "id": "EB90DEBF-6FC7-540D-A5B3-9393A905A376",
+        "name": "Mix"
+      }
+    },
+    {
+      "id": "60619A52-0E43-5FF4-9161-CAF18EFFB3DA",
+      "label": "Step",
+      "direction": "input",
+      "signal": "number",
+      "socket": {
+        "id": "FB5530CA-1850-534D-A733-214FEF825A04",
+        "name": "Mix"
+      }
+    },
+    {
+      "id": "DB106244-00EB-5270-ACA7-61A0FBCC4DBC",
+      "label": "Rock",
+      "direction": "input",
+      "signal": "number",
+      "socket": {
+        "id": "FE6E2016-3054-593C-9B4B-6DE03ABC280C",
+        "name": "Mix"
+      }
+    },
+    {
+      "id": "CA2C97B4-E414-52D7-9455-220B485C6B74",
+      "label": "Nod",
+      "direction": "input",
+      "signal": "number",
+      "socket": {
+        "id": "8CD92DBE-6954-5203-914C-87D2F2A42D97",
+        "name": "Mix"
+      }
+    },
+    {
+      "id": "357598E1-0C05-53E5-9848-C7B9219633A3",
+      "label": "Jaw",
+      "direction": "input",
+      "signal": "number",
+      "socket": {
+        "id": "5037FFC0-1860-5FAF-83FC-0CA605E477C4",
+        "name": "Mix"
+      }
+    }
+  ],
+  "presets": [],
+  "surface": {
+    "title": "Glass deck",
+    "autoPlay": true,
+    "automation": [],
+    "background": {
+      "r": 0.14901960784313725,
+      "g": 0.14901960784313725,
+      "b": 0.1607843137254902,
+      "a": 1
+    },
+    "color": {
+      "r": 0.9176470588235294,
+      "g": 0.8627450980392157,
+      "b": 0.7411764705882353,
+      "a": 1
+    },
+    "duration": 6,
+    "installation": false,
+    "loop": true,
+    "saveState": false,
+    "typography": "Rounded",
+    "widgets": [
+      {
+        "kind": "Slider",
+        "id": "C6EFB09B-B95F-5B78-B96E-039BE70758BF",
+        "name": "Perform",
+        "port": "BC5735A9-E65E-552E-81BB-D137FC5C8741"
+      },
+      {
+        "kind": "Slider",
+        "id": "01E02682-8554-5A25-B4C2-582F06C723A2",
+        "name": "Travel",
+        "port": "13F68CE9-44A7-5605-B84C-FDCF6D556435"
+      },
+      {
+        "kind": "Slider",
+        "id": "1B18EE9D-7DF5-5DDD-BF79-16E4C5F8B7F2",
+        "name": "Depth",
+        "port": "92C7BDA1-6077-5B82-B8D0-C068A02E72B3"
+      },
+      {
+        "kind": "Slider",
+        "id": "F413EA8E-C86D-5ACB-ABC3-37FB84B570F4",
+        "name": "Step",
+        "port": "60619A52-0E43-5FF4-9161-CAF18EFFB3DA"
+      },
+      {
+        "kind": "Slider",
+        "id": "D1799691-B1C6-5365-9007-8882F965C6D5",
+        "name": "Rock",
+        "port": "DB106244-00EB-5270-ACA7-61A0FBCC4DBC"
+      },
+      {
+        "kind": "Slider",
+        "id": "E87960E6-1686-518B-B7AA-BE0CCCCC6008",
+        "name": "Nod",
+        "port": "CA2C97B4-E414-52D7-9455-220B485C6B74"
+      },
+      {
+        "kind": "Slider",
+        "id": "AEB75F64-4A54-57BE-9103-C5C5283BAC33",
+        "name": "Jaw",
+        "port": "357598E1-0C05-53E5-9848-C7B9219633A3"
+      }
+    ],
+    "instructions": "Keep playback running. Set Perform to 0 to pose by hand. Move Travel at Depth 0, then at 1. Replace the Stage to cast your own character."
+  }
+}

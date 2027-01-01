@@ -38,6 +38,7 @@ The same release includes the updated [examples archive](https://github.com/revi
 - [Follow a note through Build 29](https://revivission.github.io/flux-community/build-29/) and [try an edit you can undo](testing/maestro.md#review-one-change).
 - [Play a demo or try an experiment](https://revivission.github.io/flux-community/library/). Start with a [Piano Rain timing experiment](https://revivission.github.io/flux-community/experiments/) or change the fine print in [Billboard Marketing](demos/billboard-marketing/).
 - [Meet the cast in the Character library](https://revivission.github.io/flux-community/characters/). Try a gesture, download a character patch and connect a voice in Flux.
+- [Browse the Asset catalog](https://revivission.github.io/flux-community/assets/). Start with [Steamboat](https://revivission.github.io/flux-community/assets/collections/steamboat/), try a gesture, listen to a whistle or take the glass deck apart in Editor. Each asset includes instructions for using it in Flux.
 - [Download a skill](https://revivission.github.io/flux-community/skills/) to animate a picture, make objects speak or let the viewer take a turn.
 
 ## Community

@@ -7,6 +7,7 @@ import { stageReleaseAssets } from './release-assets.mjs'
 import { stageViewing } from './viewing.mjs'
 import { stageProjects } from './projects.mjs'
 import { stageCharacters } from './characters.mjs'
+import { stageAssets } from './assets.mjs'
 
 const repo = 'https://github.com/revivission/flux-community'
 const git = (root, ...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' })
@@ -156,6 +157,7 @@ export function build(root, releaseAssets = [], videos = []) {
   stageProjects(root, output, revision)
   if (releaseAssets.length) stageReleaseAssets(output, releaseAssets)
   if (videos.length) stageViewing(output, videos)
+  stageAssets(root, output, releaseAssets)
 }
 
 if (import.meta.main) {

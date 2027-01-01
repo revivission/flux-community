@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "steamboat",
+  "edition": "1",
+  "name": "Steamboat",
+  "summary": "Meet the cast, dress the deck and cue the sound effects.",
+  "cover": "steamboat/depth-1-0.webp",
+  "projects": [
+    "steamboat"
+  ],
+  "groups": [
+    {
+      "id": "cast",
+      "label": "Characters",
+      "items": [
+        "steamboat-willie@1",
+        "steamboat-little-whistle@1",
+        "steamboat-bones@1",
+        "steamboat-bones-apart@1"
+      ]
+    },
+    {
+      "id": "set",
+      "label": "Scenery, props & texture",
+      "items": [
+        "steamboat-riverbank@1",
+        "steamboat-deck@1",
+        "steamboat-wheel-support@1",
+        "steamboat-canopy@1",
+        "steamboat-moorings@1",
+        "steamboat-print-grain@1"
+      ]
+    },
+    {
+      "id": "glass",
+      "label": "Glass panel template",
+      "items": [
+        "steamboat-glass-deck@1"
+      ]
+    },
+    {
+      "id": "sounds",
+      "label": "Sound effects",
+      "items": [
+        "steamboat-valve-sputter@1",
+        "steamboat-steam-intake@1",
+        "steamboat-whistle-peep@1",
+        "steamboat-whistle-blast@1",
+        "steamboat-wheel-easy@1",
+        "steamboat-wheel-tight@1",
+        "steamboat-wheel-back@1",
+        "steamboat-wheel-stop@1",
+        "steamboat-cap-pop@1",
+        "steamboat-bones-scatter@1",
+        "steamboat-bones-rejoin@1"
+      ]
+    }
+  ],
+  "bundle": {
+    "role": "collection",
+    "bytes": 63004778,
+    "size": "63.00 MB",
+    "sha256": "1dd6a01bc12d2b6940ec9417b106d44230d5b7c7116495ac383a016ffa00e3ae",
+    "format": "ZIP",
+    "members": {
+      "steamboat/README.md": "ce8e1173a4c19182016e18f01abcccea123e94cdc01b680ca8cc635e550a1017",
+      "steamboat/cast/bones-apart/bones-apart-practice.flux": "d7c96900e4e31b9b901c556ec974010fad1d6c7de5749afa8ca7fcd7a857a811",
+      "steamboat/cast/bones-apart/bones-apart-practice.fluxpack": "ef2d4ccdc14e2f0aa2061a24f9480de9ea201f750a2cb69e12ca96fe2ad7e92c",
+      "steamboat/cast/bones-apart/bones-apart.flux": "3d883b5e57c63bb12560a8b00cf4d9bbaddc3f369184fdc51e97f25020993b1f",
+      "steamboat/cast/bones-apart/preview.jpg": "b264f96ad979ffbc4be7567f19306f987d717dbd05e25340c3591387efded70b",
+      "steamboat/cast/bones/bones-practice.flux": "15a5c047329199f9ac3d311be21d1f3b6f7bd356919063fe7fcee15ff7679d1e",
+      "steamboat/cast/bones/bones-practice.fluxpack": "0f1ae1b6b6248aed8b2ddc640d5d08604b78c6844c1ec92234d6dfb86ad9fe05",
+      "steamboat/cast/bones/bones.flux": "b0a5ac14f7b3a8f035c39bc5dabace57ae7693c8d1bba36ce987a240cc7ebcbc",
+      "steamboat/cast/bones/preview.jpg": "9e46647b9a869a2fd960365078a40533d738dc011057c6097ca7a9118b06b219",
+      "steamboat/cast/little-whistle/little-whistle-practice.flux": "46b34ca2e3873d344a78ef70b54e11a99bd3e5694b3e6247299e0571801f22ee",
+      "steamboat/cast/little-whistle/little-whistle-practice.fluxpack": "51d909002aa05eb55d2c56d270bec5d1afa06cbc132baf9d15cd0173da52e8c2",
+      "steamboat/cast/little-whistle/little-whistle.flux": "8a28b37f1cf2ef4194f2a7a81233763f6b441c20e01b55a22ad30967c151c7cc",
+      "steamboat/cast/little-whistle/preview.jpg": "e08012705cb24dba430d0db9343ae6cae787a9848aee63b189125fdbd2577f38",
+      "steamboat/cast/willie/preview.jpg": "5733df45237973d7964bba0b1962ba05a014a4609d2da140cf6572f515a930a0",
+      "steamboat/cast/willie/willie-practice.flux": "9e867cab0f701a7963bb2782763812fbf1ed5a8d9dad3d9bfceff36ddd6681a0",
+      "steamboat/cast/willie/willie-practice.fluxpack": "2edf27226df55d26bbfdbd116f07380f9b667393c48a068e56db17d192687b64",
+      "steamboat/cast/willie/willie.flux": "e9c2f94a0f122a58cf8fe3cc1f34d06d72e439316037935faeedf934d36efbd3",
+      "steamboat/effects/bones-rejoin.wav": "b3cd7370700be31c957ec38ea22f1833263798d850f3b84c255cf0bfc6ef56f6",
+      "steamboat/effects/bones-scatter.wav": "8122a3c84fb0dbb26f642d06c41b5452b9d90d912c956fcbbcbffe975de8b8b4",
+      "steamboat/effects/cap-pop.wav": "9f910894377b74daa9b39f7b84c76fce6a8f8856cc2280ee1c3b38dc1890a27a",
+      "steamboat/effects/steam-intake.wav": "d9cbfbad3679c421a6fd37bafa1c8039fd36405ccc6eba68f0ceca7cd2b1d92c",
+      "steamboat/effects/valve-sputter.wav": "d9a03588e959245629ebe350fa977a93708ecaa9bdeac43a56469b4e7bbe28c4",
+      "steamboat/effects/wheel-back.wav": "013b7ea422ebaa56f989c2973d43db2b719fc36c264f544e0fde5cf23d20a847",
+      "steamboat/effects/wheel-easy.wav": "5ac424fb4f37115af2e51f7109a5c65639118d1128ddd4902490dc094d435d9f",
+      "steamboat/effects/wheel-stop.wav": "fa50095001dac4aede22e6a638100cb419839aae09693230dbb983fb3b0ccf09",
+      "steamboat/effects/wheel-tight.wav": "79b970b6377e33b63cb5b488c41193feb38a57feeacd11353552090cbcd22868",
+      "steamboat/effects/whistle-blast.wav": "949dc5a404b979cc0f5e765b5b71b2881b88928a58a109a2cd7b377c60cc272e",
+      "steamboat/effects/whistle-peep.wav": "e30bba703c53ac0b335f03bad3412d1d59054549a767e0a38c1a3e1d75154e9c",
+      "steamboat/glass/canopy.png": "f57fbf66ed0a661a5e0acf30b2945d46fca9b379fd71c59701733481a2baaae8",
+      "steamboat/glass/deck.png": "0cbf1880b227ae2edaf8df6a62cdf918adc261efd458dbb5821aceba2a9e1980",
+      "steamboat/glass/glass-deck.flux": "5859ff8cd9b0d89eb77f72189d11ab50d21079d5b44d9274d197d399ecfa5a02",
+      "steamboat/glass/moorings.png": "84b3685f754ed47045af0b71a644fdd4459847f03d1e6392db510ac7e5da826c",
+      "steamboat/glass/print-grain.png": "109395e9b7e33ce0406dfa8aa4cacf38eaa8594964b5e90ceaea10213cf93cfa",
+      "steamboat/glass/riverbank.png": "03bc104ea720486a8ed4ba051111be1aa3f618cba4b11c4959f08dce48c37758",
+      "steamboat/glass/wheel-support.png": "24f0f6c23a9c02a3a8945aad5f3533adad7a4fc9a5e2fb628005ce3e7271f5aa",
+      "steamboat/index.html": "3b9e43a5d74a503a317fba05659c2caace14c19e32903992a1667b778b27a760",
+      "steamboat/sha256.txt": "87ed1126071242b7d04992e408fd7a21a78f5ff77b5a578b62b3fd9658ec8aef"
+    },
+    "name": "steamboat-v1-collection.zip"
+  }
+}
