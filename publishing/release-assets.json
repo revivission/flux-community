@@ -1492,6 +1492,16 @@
     "sha256": "28f87d8d29aacf813451ef73549ca1d985346dbd52df89e9eaeeed469452ed1a"
   },
   {
+    "path": "projects/war-of-the-worlds-2027/war-of-the-worlds-2027.flux.zip",
+    "tag": "library-4",
+    "sha256": "8fe6c5f4c233111412bdf82f09b3507e666dfc413e4e32d8d26ec348e9026334"
+  },
+  {
+    "path": "projects/war-of-the-worlds-2027/war-of-the-worlds-2027.fluxpack",
+    "tag": "library-4",
+    "sha256": "1744a421c545adbc1fba9ca7661830df23b7cfd865e1c01f76865e63a2a880a1"
+  },
+  {
     "path": "skills/flux-living-picture/flux-living-picture.flux",
     "tag": "library-3",
     "sha256": "638e7c730b6bf90e54bda2646decd59e361f43ab8db48942abd5dc5742ddac5f"

@@ -6,9 +6,9 @@ Dot is always first in the chat. Tonight two talking sweaters let her pick the t
 
 ![A blue sweater and a gold sweater sit at their microphones as Dot posts a message about Mars.](preview.jpg)
 
-This fictional livestream includes brief flashes, knocks and a sudden crash. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. We opened the pack in Flux Player 1.8 beta 8 (build 34) and checked the edit with the Player and Editor command-line tools from that build. Other releases are untested. The chat, bots and audience are scripted. No camera, microphone, account or AI service is needed.
+This fictional livestream includes brief flashes, knocks and a sudden crash. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. We opened the pack in Flux Player 1.8 beta 8 (build 34) and checked the edit with the Player and Editor command-line tools from that build. The chat, bots and audience are scripted. No camera, microphone, account or AI service is needed.
 
-[Player pack · 94.2 MiB](war-of-the-worlds-2027.fluxpack) · [Editable scene · 92.6 MiB ZIP](war-of-the-worlds-2027.flux.zip)
+[Player pack · 94.2 MiB](https://github.com/revivission/flux-community/releases/download/library-4/war-of-the-worlds-2027.fluxpack) · [Editable scene · 92.6 MiB ZIP](https://github.com/revivission/flux-community/releases/download/library-4/war-of-the-worlds-2027.flux.zip)
 
 ## First play
 
