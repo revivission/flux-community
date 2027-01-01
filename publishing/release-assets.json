@@ -132,12 +132,12 @@
   {
     "path": "projects/the-quiet-year/the-quiet-year.flux",
     "tag": "library-2",
-    "sha256": "8c715efb3a17523d2c34015a07eef89e9bc1717b5de9472f6308a35de663aaef"
+    "sha256": "2ac5579602af685aaa1aeee1e22439b5ec1214bec679be80f08495209c188918"
   },
   {
     "path": "projects/the-quiet-year/the-quiet-year.fluxpack",
     "tag": "library-2",
-    "sha256": "5933448786acd2a00635914bc3285e8d7cbfbe19244d373fa7843c94549874b1"
+    "sha256": "1ecccbc74bafd40105cddd3e78e28407bd228151398c32f3b6b15dca308eb3ba"
   },
   {
     "path": "projects/the-raven/the-raven.flux",

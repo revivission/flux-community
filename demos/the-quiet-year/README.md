@@ -6,7 +6,7 @@ Two rings in this tree are barely a pencil tip apart. That was a whole year, too
 
 ![A point of light travels along a gold growth ring surrounding a smaller gold circle in blue-green wood.](preview.jpg)
 
-Playback can start as soon as you open the file. The light pulses at 6 Hz. Presets change the rate from 2 to 8 Hz. Two optional views move through a tunnel and a staircase. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. Tested with Flux 1.8 beta 3 (build 29). On beta 5 (build 31), both packs matched their editable scenes and the first 30 seconds of each passed the offline render check. A full real-time listening test is still pending.
+Playback can start as soon as you open the file. The light pulses at 6 Hz. Presets change the rate from 2 to 8 Hz. Two optional views move through a tunnel and a staircase. Start at low volume. The scene plays offline on a Mac with Flux. All media are embedded. We tested both editions on one Mac with Flux 1.8 beta 6 (build 32). Each pack matched its editable scene. Automated checks covered the first 30 seconds of picture and sound and the full length of both audio mixes. A full real-time listening test is still pending.
 
 **30 seconds** · [Player pack · 8.6 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-quiet-year.fluxpack) · [Editable scene · 11.9 MiB](https://github.com/revivission/flux-community/releases/download/library-2/the-quiet-year.flux)
 
@@ -15,6 +15,8 @@ Playback can start as soon as you open the file. The light pulses at 6 Hz. Prese
 ## First play
 
 To start paused, turn on **Privacy & Connections → Reduce motion and start pieces paused** in Flux before opening either file. Open the pack in Flux Player or a copy of the scene in Flux Editor’s **Play** mode. Choose **Sound → Enable audio**. Press **⌘P** to pause or resume. **⌘R** rewinds and restores the opening mix.
+
+**Updated audio timing.** If you have an earlier copy, download your edition again. The background sounds now start on the first frame after zero even at 2 fps. Pause during a spoken line, rewind and resume. The opening level should match a fresh start.
 
 Listen for “Let me show you something” at **0:12**. Follow the point of gold until the voice draws your attention to the little circle in the middle.
 

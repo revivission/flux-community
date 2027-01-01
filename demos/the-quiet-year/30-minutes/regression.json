@@ -4,13 +4,13 @@
   "scene": "the-quiet-year.flux",
   "pack": "the-quiet-year.fluxpack",
   "sha256": {
-    "the-quiet-year.flux": "531b7e00e8e8104241e3399799e931ad5fda83748169142939626e6b4b923a6f",
-    "the-quiet-year.fluxpack": "070ae192ea90a279adfc278216f9e7f2a462a7fb7d33baf862e3a9c5c1931b44"
+    "the-quiet-year.flux": "aecbade497d2eabddb7268fa98ae72d8ff8f4d156fe258332cfdb55132a0f1d9",
+    "the-quiet-year.fluxpack": "24f070fcd875e35f1e2c42f7c8009addcb34b9e5a26459a9e866ef2b69a9ec8b"
   },
   "reference": {
     "tool": "Flux Editor CLI",
-    "version": "1.8 beta 3",
-    "build": 29,
+    "version": "1.8 beta 6",
+    "build": 32,
     "width": 640,
     "height": 360,
     "fps": 30,
@@ -19,8 +19,8 @@
     "frames": 900,
     "stereo_sample_rate_hz": 48000,
     "stereo_sample_frames": 1440000,
-    "patches": 2010,
-    "links": 4070
+    "patches": 2011,
+    "links": 4072
   },
   "change": {
     "control": "Pulse depth",
