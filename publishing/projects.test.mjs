@@ -123,7 +123,7 @@ function lesson(dir, id, title, extraFile = false) {
   data.pack = id + '.fluxpack'
   cpSync(join(dir, scene), join(folder, data.scene))
   cpSync(join(dir, pack), join(folder, data.pack))
-  if (id === 'next-word') {
+  if (id === 'next-word' || id === 'two-qubits') {
     execFileSync('zip', ['-q', data.scene + '.zip', data.scene, ...(extraFile ? ['preview.jpg'] : [])], { cwd: folder })
     rmSync(join(folder, data.scene))
     data.scene += '.zip'
@@ -135,8 +135,9 @@ function lesson(dir, id, title, extraFile = false) {
   return data
 }
 
-test('features Inside the Machine once in lesson order with filters, navigation and a verified ZIP', t => {
+test('features all four Inside the Machine lessons in order with filters, navigation and verified ZIPs', t => {
   const { dir, stage, output } = fixture(t)
+  const qubits = lesson(dir, 'two-qubits', 'Two qubits · How quantum computers work')
   const next = lesson(dir, 'next-word', 'The Next Word · How an LLM works')
   lesson(dir, 'turing-machine', 'One More · The Turing Machine')
   lesson(dir, 'exactly-one', 'Exactly One · The neural network')
@@ -146,8 +147,8 @@ test('features Inside the Machine once in lesson order with filters, navigation 
   assert.match(index, /id="inside-the-machine"/)
   assert.match(index, /inside-the-machine\.css/)
   assert.ok(read('inside-the-machine.css').includes('@container'))
-  assert.equal(index.match(/<article\b/g).length, 5)
-  const ids = ['turing-machine', 'exactly-one', 'next-word']
+  assert.equal(index.match(/<article\b/g).length, 6)
+  const ids = ['turing-machine', 'exactly-one', 'next-word', 'two-qubits']
   const links = ids.map(id => `href="/flux-community/library/${id}/"`)
   for (const [i, id] of ids.entries()) {
     const entries = index.match(/<article\b[\s\S]*?<\/article>/g)
@@ -166,8 +167,15 @@ test('features Inside the Machine once in lesson order with filters, navigation 
   assert.match(page, /download="next-word\.flux\.zip"/)
   assert.match(page, /Unzip the scene/)
   assert.doesNotMatch(page, /next-word\.flux"/)
-  stageReleaseAssets(output, [{ path: 'projects/next-word/' + next.scene, tag: 'library-2', sha256: next.sha256[next.scene] }])
+  assert.match(read('two-qubits/index.html'), /download="two-qubits\.flux\.zip"/)
+  stageReleaseAssets(output, [
+    { path: 'projects/next-word/' + next.scene, tag: 'library-2', sha256: next.sha256[next.scene] },
+    { path: 'projects/two-qubits/' + qubits.scene, tag: 'library-4', sha256: qubits.sha256[qubits.scene] },
+    { path: 'projects/two-qubits/' + qubits.pack, tag: 'library-4', sha256: qubits.sha256[qubits.pack] },
+  ])
   assert.ok(read('next-word/index.html').includes('/releases/download/library-2/next-word.flux.zip'))
+  for (const file of [qubits.scene, qubits.pack])
+    assert.ok(read('two-qubits/index.html').includes('/releases/download/library-4/' + file))
 })
 
 test('publishes only available lessons and keeps YouTube links clickable', t => {

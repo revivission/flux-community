@@ -20,7 +20,7 @@ For an offline stereo project with a scene and a Player pack, use [The Callback]
 
 For an editable scene too large for a single Git file, use a ZIP like [The Next Word](../demos/next-word/). Put only the matching `<slug>.flux` at the archive root. Use `<slug>.flux.zip` for the scene name and hash the ZIP itself in `regression.json`. The timing checker reads a regular, unencrypted scene of at most 256 MiB, stored or deflated. The Player pack still opens directly. Compare the extracted scene with the decoded pack in Flux before publishing.
 
-[Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) groups the Turing machine, neural network and language model lessons in that order. Each lesson keeps its own page and both filter descriptions. The series navigation appears once all three projects are present.
+[Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) groups the Turing machine, neural network, language model and two-qubit lessons in that order. Each lesson keeps its own page and both filter descriptions. The series navigation appears once all four projects are present.
 
 The exported library and One More Touch page provide the HTML templates. Include both on a full documentation refresh. Check the staged site size as more projects are added.
 

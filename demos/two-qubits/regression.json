@@ -1,0 +1,36 @@
+{
+  "title": "Two qubits · How quantum computers work",
+  "edition": "Inside the Machine · 04",
+  "scene": "two-qubits.flux.zip",
+  "pack": "two-qubits.fluxpack",
+  "sha256": {
+    "two-qubits.flux.zip": "c52acc43566ad6238318db630a6163f827f57ab93305f63dfb3f71177ff320fa",
+    "two-qubits.fluxpack": "a0a0c74d16ee559da5580550cd18e8fb7ef7c61182815f618e3bb14663a09161"
+  },
+  "reference": {
+    "tool": "Flux Editor and Player CLIs",
+    "version": "1.8 beta 6",
+    "build": 32,
+    "width": 960,
+    "height": 540,
+    "fps": 13,
+    "start_seconds": 1,
+    "duration_seconds": 245,
+    "frames": 3185,
+    "stereo_sample_rate_hz": 48000,
+    "stereo_sample_frames": 11760000,
+    "patches": 1553,
+    "links": 2138,
+    "input": "Press Play the lesson at 1 second. Compare the next 245 seconds through the lab handoff. Opening the lab directly starts with zero runs and no narration."
+  },
+  "change": {
+    "control": "Narration",
+    "from": 1,
+    "to": 0,
+    "observe_seconds": 3,
+    "expect": "The opening narration is silent.",
+    "keep": "The same two wires and readout appear.",
+    "unchanged_decoded_track": "picture",
+    "restore": 1
+  }
+}

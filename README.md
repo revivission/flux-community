@@ -22,9 +22,11 @@ Use Editor build 30 or later for automatic show playback. [Check a transition](t
 
 ## In the studio
 
+[Community Library 4](https://github.com/revivission/flux-community/releases/tag/library-4) adds three offline projects. Build a circuit in **Two qubits**, tune the hosts’ reactions in **War of the Worlds 2027** or separate music from sound effects in **Steamboat**. Each comes with a Player pack and an editable scene.
+
 [Community Library 3](https://github.com/revivission/flux-community/releases/tag/library-3) includes the corrected **Second Rain**, individual examples and shows, character patches, skills and both downloadable **Callback** screenings. [Watch Giving Everything a Voice on YouTube](https://www.youtube.com/watch?v=YJUxYV_qMG8).
 
-- [Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) takes you from a programmable tape to a neural network and a tiny language model. Each lesson ends with a lab you can run yourself.
+- [Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) takes you from a programmable tape to a neural network, a tiny language model and a two-qubit circuit. Each lesson ends with a lab you can run yourself.
 - [Come On In](https://revivission.github.io/flux-community/library/come-on-in/) puts you in charge of a pull request. In [The Second Rain](https://revivission.github.io/flux-community/library/the-second-rain/), you decide when to turn off the mirrors over a young planet.
 - [Meet Pico Farad](https://revivission.github.io/flux-community/characters/#actor-pico) and try to save every clap for the curtain call.
 - [Follow a note through Build 29](https://revivission.github.io/flux-community/build-29/) and [try an edit you can undo](testing/maestro.md#review-one-change).
