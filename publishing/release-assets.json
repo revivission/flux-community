@@ -16,8 +16,8 @@
   },
   {
     "path": "files/Flux-examples.zip",
-    "tag": "library-4",
-    "sha256": "9d7234a94dc5647e14dffe1552be1dd51e25dcfc51a0ca830379db250d9fc681"
+    "tag": "library-5",
+    "sha256": "dcd96ad38a087158f9ebde38263f60a87265ab6b5aacc11fa7e68a83ab151fcb"
   },
   {
     "path": "files/Sideband.fluxshow",
@@ -1560,5 +1560,113 @@
     "path": "skills/flux-waveform-lip-sync/flux-waveform-lip-sync.zip",
     "tag": "library-3",
     "sha256": "54dd203165b49b287e2ef0aeda4ca45b593c3c4421819f4dfabf1fdd0ad3ffa9"
+  },
+  {
+    "path": "files/Chaos and Bifurcation.flux",
+    "tag": "library-5",
+    "sha256": "5c9c499c5591c5d3582cd22148e9060cd77e4ec0705ace8363ec03899bccf567",
+    "asset": "chaos-and-bifurcation.flux"
+  },
+  {
+    "path": "files/Color Perception.flux",
+    "tag": "library-5",
+    "sha256": "2ef1b9808120d63e88f89562603cef8c2f995f10c8025838937819307e5e063d",
+    "asset": "color-perception.flux"
+  },
+  {
+    "path": "files/Crossing.flux",
+    "tag": "library-5",
+    "sha256": "178f23e41bb43141bf1d8f04e46c25f67a2cc0d4a148d4cbba2369d9e2230f5c",
+    "asset": "crossing.flux"
+  },
+  {
+    "path": "files/Forced Perspective.flux",
+    "tag": "library-5",
+    "sha256": "b64412d905a50e4828d57cbf1634c338ba471d869737787a7fcadce1c0c23c17",
+    "asset": "forced-perspective.flux"
+  },
+  {
+    "path": "files/Fourier Epicycles.flux",
+    "tag": "library-5",
+    "sha256": "419a696faa99d1ff594b70a955d777d01f1a30ba08d16556f9b4bc531dbcb96d",
+    "asset": "fourier-epicycles.flux"
+  },
+  {
+    "path": "files/Gear Train.flux",
+    "tag": "library-5",
+    "sha256": "55307d3c266092d53ad52d756225df5b8ed2ecc77b1a38489829dcb44fb95bf1",
+    "asset": "gear-train.flux"
+  },
+  {
+    "path": "files/Joint Study.flux",
+    "tag": "library-5",
+    "sha256": "21634ac9ebb2269f760e71af3df4e1bd5abd8e4c114a4c5b11b72f181347b753",
+    "asset": "joint-study.flux"
+  },
+  {
+    "path": "files/Live Number List.flux",
+    "tag": "library-5",
+    "sha256": "13e26e47a10b51a316d10c424e1d14290f6e17cb858f2f03733c3e3d135a8de5",
+    "asset": "live-number-list.flux"
+  },
+  {
+    "path": "files/Moon Garden.flux",
+    "tag": "library-5",
+    "sha256": "ee85b1e5bb54ee629e4cf0b105fa138344f4a8bdc107cc00530d5c4c6f6fdcb2",
+    "asset": "moon-garden.flux"
+  },
+  {
+    "path": "files/Morpho Studio.flux",
+    "tag": "library-5",
+    "sha256": "d8ce4b5414d268f6e395699996cc47698576b13a8e6c404b8e1437a6661e35ac",
+    "asset": "morpho-studio.flux"
+  },
+  {
+    "path": "files/Motion Illusion.flux",
+    "tag": "library-5",
+    "sha256": "e518343f6c849d95f2bf9f5d6d1935158757171f5b2536a41724468d3249cb70",
+    "asset": "motion-illusion.flux"
+  },
+  {
+    "path": "files/Orbital Probe.flux",
+    "tag": "library-5",
+    "sha256": "871f79858dfb0401836ef2ae302a1d26b1702cfa61d3c9cdc7bb22f193af2cbf",
+    "asset": "orbital-probe.flux"
+  },
+  {
+    "path": "files/Piston.flux",
+    "tag": "library-5",
+    "sha256": "fa37f5f6b2989186c0904ae231521d14da8d0cad8e903c0107fa1aa3ccba325b",
+    "asset": "piston.flux"
+  },
+  {
+    "path": "files/Pull Focus.flux",
+    "tag": "library-5",
+    "sha256": "fc35163a34085d296ef2e37cf64b1af2f895290063e35dca00ecb9a19ad4b968",
+    "asset": "pull-focus.flux"
+  },
+  {
+    "path": "files/Quicksilver.flux",
+    "tag": "library-5",
+    "sha256": "b93da1fd0c273f5fb5b6c9b11b675aa2b470171d3c2f34655e016accfbb73458",
+    "asset": "quicksilver.flux"
+  },
+  {
+    "path": "files/Spiral Atlas.flux",
+    "tag": "library-5",
+    "sha256": "b22ebc97a703a8dc9e4e67316cb42f5aef1c126a4e3b562489713afddb3b88f2",
+    "asset": "spiral-atlas.flux"
+  },
+  {
+    "path": "files/Tessera.flux",
+    "tag": "library-5",
+    "sha256": "ff4136f3b8efe431135b4a28304bc5d06ccd8c4156197ae6c32e38e6b1b00896",
+    "asset": "tessera.flux"
+  },
+  {
+    "path": "files/Text to Particles.flux",
+    "tag": "library-5",
+    "sha256": "56c140ae0103f9640615e8c4015a134b77c564bbb977e0a57973e8e7ab800dcf",
+    "asset": "text-to-particles.flux"
   }
 ]

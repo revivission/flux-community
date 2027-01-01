@@ -2,13 +2,19 @@
 
 Flux is a visual editor for real-time graphics, sound and interactive performances on macOS. Connect patches, play your compositions and learn from finished examples.
 
-## Flux 1.8 beta 9 · Build 35 for Mac
+## Flux 1.8 beta 10 · Build 36 for Mac
 
-[Download Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.9/Revivission-Flux-1.8.0-beta.9-arm64.zip) · [Download Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.9/Flux-Player-1.8.0-beta.9-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.9/SHA256SUMS) · [Release details](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.9)
+[Download Editor](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.10/Revivission-Flux-1.8.0-beta.10-arm64.zip) · [Download Player](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.10/Flux-Player-1.8.0-beta.10-arm64.zip) · [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/v1.8.0-beta.10/SHA256SUMS) · [Release details](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.10)
 
-Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and builds shows. **Flux Player** performs examples, packs and loops. Use the ZIPs and checksums together when beta 9 is listed on [Releases](https://github.com/revivission/flux-community/releases). If you’re testing a supplied kit, use the files and checksums from that kit.
+Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and builds shows. **Flux Player** performs examples, packs and loops. Use the ZIPs and checksums together when beta 10 is listed on [Releases](https://github.com/revivission/flux-community/releases). If you’re testing a supplied kit, use the files and checksums from that kit.
 
-**Installing Build 35.** Quit both apps and keep earlier copies separate. Verify each ZIP against the matching **SHA256SUMS**. Expand the ZIPs in Finder, open the new copies and check **About** for **1.8.0 (35)**.
+**Installing Build 36.** Quit both apps and keep earlier copies separate. Verify each ZIP against the matching **SHA256SUMS**. Expand the ZIPs in Finder, open the new copies and check **About** for **1.8.0 (36)**.
+
+**First time here?** [Try Flux for five minutes](https://revivission.github.io/flux-community/build-36/) before following a tutorial. [Send a short note](https://revivission.github.io/flux-community/build-36/#send-feedback) about what you tried, where you hesitated and what you’d make next. You can reply privately without a GitHub account.
+
+**[Try the 18 new examples](https://revivission.github.io/flux-community/release/#new-examples-in-build-36).** In either app press **⇧⌘B**. Look for **Morpho Studio** to change the look of a picture, **Spiral Atlas** to zoom through a fractal or **Orbital Probe** to follow a moving model. Choose **Play** to try the controls. Both apps include [94 compositions including three patch lessons](https://revivission.github.io/flux-community/gallery/). Editor also includes [14 shows](https://revivission.github.io/flux-community/generated/shows/).
+
+**[Find a patch](https://revivission.github.io/flux-community/generated/reference/).** In Flux Editor, switch to **Edit**, press **⌘F** and type **Fractals & geometry** or **Image effects**. In Play, the same shortcut searches examples. [Try the Build 36 checks](testing/README.md#build-36-checks).
 
 **[Compare a picture with the output](https://revivission.github.io/flux-community/generated/classic-effects/#compare-with-the-original).** Open Chrysalis in Flux Editor and choose **Edit**. Click **Compare** in the Viewer. Use **Original** to switch between Lotus and Morpho on the left while the live output continues on the right. Press **⌘Return** to expand both pictures. Click **Compare** again to see the output alone. [Try the Build 35 checks](testing/README.md#build-35-checks).
 
@@ -16,7 +22,7 @@ Apple silicon, macOS 14 or later and Metal. **Flux Editor** saves projects and b
 
 Use Editor build 30 or later for automatic show playback. [Check a transition](testing/rehearsal.md#show-05--compare-automatic-and-manual-transitions) with **Run show**, then take the preview by hand. Try the [ten-minute check](testing/README.md#ten-minute-check) and record [results separately for each app](testing/report.md).
 
-**Use Save As…** to keep your originals. Classic image effects and saved patch presets require Build 35. Mesh Studio features require Build 34 in Editor and Player, including inside a pack. MIDI meter recovery requires Build 29. [Check the file requirements](https://revivission.github.io/flux-community/generated/recovery/#reader-compatibility) before sharing. To return to [beta 6](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.6), reopen the original projects with the earlier apps.
+**Use Save As…** to keep your originals. Fractal, Hyperbolic Geometry and Metaballs require Build 36. Classic image effects and saved patch presets require Build 35. Mesh Studio features require Build 34 in Editor and Player, including inside a pack. MIDI meter recovery requires Build 29. [Check the file requirements](https://revivission.github.io/flux-community/generated/recovery/#reader-compatibility) before sharing. To return to [Build 35](https://github.com/revivission/flux-community/releases/tag/v1.8.0-beta.9), reopen your original projects in those apps.
 
 [Create with a GenAI agent](https://revivission.github.io/flux-community/agent/) or open **Help → Create with an Agent** in either app. See **Help → Sample License** for remix and sharing rights and credits for AI-generated material.
 
@@ -26,16 +32,18 @@ Use Editor build 30 or later for automatic show playback. [Check a transition](t
 
 ## In the studio
 
+[Community Library 5](https://github.com/revivission/flux-community/releases/tag/library-5) adds 18 editable scenes. [Get all 108 examples](https://github.com/revivission/flux-community/releases/download/library-5/Flux-examples.zip) or download a single composition from the [gallery](https://revivission.github.io/flux-community/gallery/). Use Build 36 for Spiral Atlas, Tessera and Quicksilver. [Check the downloads](https://github.com/revivission/flux-community/releases/download/library-5/SHA256SUMS).
+
 [Community Library 4](https://github.com/revivission/flux-community/releases/tag/library-4) adds three offline projects. Build a circuit in **Two qubits**, tune the hosts’ reactions in **War of the Worlds 2027** or separate music from sound effects in **Steamboat**. Each comes with a Player pack and an editable scene.
 
-The same release includes the updated [examples archive](https://github.com/revivission/flux-community/releases/download/library-4/Flux-examples.zip), the [Sideband show](https://github.com/revivission/flux-community/releases/download/library-4/Sideband.fluxshow) and the [mesh study](https://github.com/revivission/flux-community/releases/download/library-4/study-mesh.flux). [Verify the three downloads](https://github.com/revivission/flux-community/releases/download/library-4/SHA256SUMS).
+Library 4 retains the earlier [90-example archive](https://github.com/revivission/flux-community/releases/download/library-4/Flux-examples.zip), the [Sideband show](https://github.com/revivission/flux-community/releases/download/library-4/Sideband.fluxshow) and the [mesh study](https://github.com/revivission/flux-community/releases/download/library-4/study-mesh.flux). [Verify the three downloads](https://github.com/revivission/flux-community/releases/download/library-4/SHA256SUMS).
 
 [Community Library 3](https://github.com/revivission/flux-community/releases/tag/library-3) includes the corrected **Second Rain**, individual examples and shows, character patches, skills and both downloadable **Callback** screenings. [Watch Giving Everything a Voice on YouTube](https://www.youtube.com/watch?v=YJUxYV_qMG8).
 
 - [Inside the Machine](https://revivission.github.io/flux-community/library/#inside-the-machine) takes you from a programmable tape to a neural network, a tiny language model and a two-qubit circuit. Each lesson ends with a lab you can run yourself.
 - [Come On In](https://revivission.github.io/flux-community/library/come-on-in/) puts you in charge of a pull request. In [The Second Rain](https://revivission.github.io/flux-community/library/the-second-rain/), you decide when to turn off the mirrors over a young planet.
 - [Meet Pico Farad](https://revivission.github.io/flux-community/characters/#actor-pico) and try to save every clap for the curtain call.
-- [Follow a note through Build 29](https://revivission.github.io/flux-community/build-29/) and [try an edit you can undo](testing/maestro.md#review-one-change).
+- [Follow a note through Piano Rain](https://revivission.github.io/flux-community/generated/examples/piano-rain/) and [try an edit you can undo](testing/maestro.md#review-one-change).
 - [Play a demo or try an experiment](https://revivission.github.io/flux-community/library/). Start with a [Piano Rain timing experiment](https://revivission.github.io/flux-community/experiments/) or change the fine print in [Billboard Marketing](demos/billboard-marketing/).
 - [Meet the cast in the Character library](https://revivission.github.io/flux-community/characters/). Try a gesture, download a character patch and connect a voice in Flux.
 - [Download a skill](https://revivission.github.io/flux-community/skills/) to animate a picture, make objects speak or let the viewer take a turn.

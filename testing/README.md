@@ -1,8 +1,12 @@
 # Help test Flux on a Mac
 
+**New to Flux?** Try the [five-minute Build 36 test](https://revivission.github.io/flux-community/build-36/) before reading any hints. If someone is watching, give them the [observer’s guide](first-use.md) instead. [Share a first impression](https://revivission.github.io/flux-community/build-36/#send-feedback) even if you stopped during installation.
+
+**Using Flux 1.8.0 (36)?** Try [finding examples and adding patches](#build-36-checks). [Record your results](report.md#build-36-observations) and repeat [Compare in the Viewer](#build-35-checks).
+
 **Using Flux 1.8.0 (35)?** Try [Compare in the Edit Viewer](#build-35-checks) with the two pictures included in Chrysalis. [Record what you see](report.md#build-35-observations). For playback, mesh, Sideband and the command line, repeat the [Build 34 checks](#build-34-checks) with the new apps.
 
-**Using Flux 1.8.0 (34)?** Check [which kit you opened](maestro.md#prepare-a-folder) in both apps. If you have the earlier kit, [install Build 35](../README.md#flux-18-beta-9--build-35-for-mac) before trying the revised commands. Try the [Build 34 checks](#build-34-checks) and [record each result](report.md#build-34-observations).
+**Using Flux 1.8.0 (34)?** Check [which kit you opened](maestro.md#prepare-a-folder) in both apps. If you have the earlier kit, [install Build 36](../README.md#flux-18-beta-10--build-36-for-mac) before trying the revised commands. Try the [Build 34 checks](#build-34-checks) and [record each result](report.md#build-34-observations).
 
 **Using Flux 1.8.0 (32)?** [Compare shown and sent frames](https://revivission.github.io/flux-community/release/#read-the-frame-counter) on the same display in Editor and Player, one app at a time. [Record the results](report.md#build-32-observations) alongside what you saw and heard.
 
@@ -12,7 +16,7 @@
 
 **Using Flux 1.8.0 (29)?** Start with the [Build 29 quick check](build-29.md#quick-check). Watch the first notes in Piano Rain, try Stop Everything and record what happened in each app. No concert files, MIDI device or agent needed. [Read the Build 29 guide](https://revivission.github.io/flux-community/build-29/).
 
-For any other version, run the [ten-minute check](#ten-minute-check) below. If this is your first time with Flux, ask someone to run the [first-use session](first-use.md) with you before reading the instructions here.
+For any other version, run the [ten-minute check](#ten-minute-check) below.
 
 **Interested in creative editing?** Try [one reversible change](countdown.md) in your own composition. The same guide includes checks for lighting and sound, proposed changes, title effects and Player handoff. [Read the findings and direction](https://revivission.github.io/flux-community/countdown/).
 
@@ -54,6 +58,20 @@ A test result belongs to a particular app, build and setup. Keep a [copy of the 
 - [Save, recover and keep working during export](saving.md) · 5–15 minutes per case.
 - [Recover a recording after sound stops](rehearsal.md#show-04--interrupted-stereo-recording) · 10 minutes in Editor.
 - [Repeat a long render](build-25.md#repeat-a-long-render) · Optional if you have a suitable scene.
+
+## Build 36 checks
+
+Read [Before you start](#before-you-start). Check **About** for **1.8.0 (36)** in each app you try. Keep edits in a separate copy. If you have only Player, start with **B36-02**.
+
+**B36-01 · Find a patch in Editor.** Choose **File → New Composition**. In **Edit**, press **⌘F** and type **Image effects**. Find Palette & Dither, Trace, Print and Stylize. Replace your search with **Fractals & geometry**. Find Fractal, Hyperbolic Geometry and Metaballs. Search for **Julia**, add Fractal and choose **Julia** in **Family**. Connect Image to Render and change **Julia real**. Watch the boundary move.
+
+**B36-02 · Find an example in either app.** Press **⇧⌘B**. Choose **Morpho Studio** and try two looks under **Controls**. Check that the picture changes. Find **Spiral Atlas** and zoom in. Open **Orbital Probe** and let the probe move behind the globe and back out. Try one of the six **Field Notes** on a 16:9 canvas.
+
+**B36-03 · Match the website in Editor.** Open the [new example list](https://revivission.github.io/flux-community/release/#new-examples-in-build-36). Follow a project link to its page and a patch link to the reference. Check that the project appears under **Example compositions**. Download the project from its page and open it in Editor. Compare the opening picture and controls with the built-in version.
+
+**B36-04 · Reopen your edit in Editor and Player.** Open **Piano Rain** in Editor. Switch to **Edit** and change **Fall** in the **Controls** sidebar. Note the value. Use **File → Save As…** to keep a new `.flux` project and **File → Export Flux Pack…** for a `.fluxpack`. Reopen the project in Editor and use **File → Open Pack or Loop…** in Player. Compare the saved value and the time it takes a note to land. Try a live control in Player, reopen the pack and check that your temporary change is gone.
+
+[Record what you saw](report.md#build-36-observations) or [send a short note](https://revivission.github.io/flux-community/build-36/#send-feedback).
 
 ## Build 35 checks
 

@@ -94,6 +94,8 @@ The build replaces `_site/`. Serve that directory at `/flux-community/` to test 
 
 [Library 4](https://github.com/revivission/flux-community/releases/tag/library-4) supplies the revised `Flux-examples.zip`, `Sideband.fluxshow` and `study-mesh.flux`. Check all three against its [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/library-4/SHA256SUMS). Library 1 keeps the earlier archive with the same filename for existing links.
 
+[Library 5](https://github.com/revivission/flux-community/releases/tag/library-5) adds 18 editable compositions and updates [Flux-examples.zip](https://github.com/revivission/flux-community/releases/download/library-5/Flux-examples.zip) to 108 examples. Verify all 19 files against [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/library-5/SHA256SUMS). Library 4 retains the previous archive, Sideband and the standalone mesh study.
+
 Source files remain in the repository for editing and regression checks. Pages serves the guides, previews and search. The publisher matches staged downloads against [release-assets.json](release-assets.json), rewrites links to the exact release and leaves a small HTML redirect and fallback link at each old path. Scripts and download managers should use the release URL directly.
 
 1. Review and test the contribution before uploading anything. To assemble a new file before it has a release entry, run `node publishing/build.mjs` from the repository root. For a revised file, temporarily omit its old entry on your local branch during staging. Inspect the bytes under `_site/`, especially generated shows, skills and voice-enabled Stages. The full build intentionally rejects unassigned files.
