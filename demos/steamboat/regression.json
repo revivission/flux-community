@@ -4,8 +4,8 @@
   "scene": "steamboat.flux",
   "pack": "steamboat.fluxpack",
   "sha256": {
-    "steamboat.flux": "7db9d5e0fe191aa4930431a7e3e4731160aeccf36217731664b2a65391ceadca",
-    "steamboat.fluxpack": "3eb135e373ca06969ba02086c75edc7facd172235e09e5e45efc043ac20c6ef7"
+    "steamboat.flux": "dac3e47a8940398ffa8bdfb263f3077f0bed43a93a7c9d24fc1a16e753c96544",
+    "steamboat.fluxpack": "1764d57d9013fb610eb39d0ec8a6b875b3fc6d0f939536965a5dc6301614d78a"
   },
   "reference": {
     "tool": "Flux Editor CLI",

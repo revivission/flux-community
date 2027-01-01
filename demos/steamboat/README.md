@@ -24,7 +24,7 @@ Bring **Music** back to **0.80**. Can you hear where the band steps aside for th
 
 ## Make it yours
 
-Leave playback running and set **Run** to **0**. Bones hangs in midair. Set **Depth** to **1** and drag **Travel**. Compare the skull, the mooring post and the far bank. Repeat with **Depth** at **0**, then press **⌘R** to play the cartoon again.
+Leave playback running and set **Run** to **0**. Bones hangs in midair. Set **Depth** to **1** and drag **Travel**. Watch the sky through the gaps between Bones’s ribs. Compare the skull, the mooring post and the far bank. Repeat with **Depth** at **0**, then press **⌘R** to play the cartoon again.
 
 With **Run** at **0**, drag **Moment** back to about **0.21** to catch Willie’s cap in the air. **Pose** at **1** lets you direct Willie with **Helm**, **Nod**, **Face** and **Cap**. Manual posing is silent.
 
