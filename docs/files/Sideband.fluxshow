@@ -1,0 +1,2041 @@
+{
+  "bpm" : 120,
+  "cascade" : true,
+  "cues" : [
+    {
+      "fade" : {
+        "duration" : 0.4,
+        "style" : "Dissolve",
+        "unit" : "Seconds"
+      },
+      "follow" : "Manual",
+      "graph" : {
+        "fadeSeconds" : 0.2,
+        "library" : [
+
+        ],
+        "links" : [
+          {
+            "source" : {
+              "id" : "F4EE4AC3-8618-4C9C-B81B-5578021886F8",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "DFEF8841-F514-4BAD-9426-A600A28DD755",
+              "name" : "A"
+            }
+          },
+          {
+            "source" : {
+              "id" : "8591C511-0DC8-4249-8509-017245204934",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "DFEF8841-F514-4BAD-9426-A600A28DD755",
+              "name" : "B"
+            }
+          },
+          {
+            "source" : {
+              "id" : "8591C511-0DC8-4249-8509-017245204934",
+              "name" : "Active"
+            },
+            "target" : {
+              "id" : "DFEF8841-F514-4BAD-9426-A600A28DD755",
+              "name" : "Mix"
+            }
+          },
+          {
+            "source" : {
+              "id" : "DFEF8841-F514-4BAD-9426-A600A28DD755",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "5213F16D-4ED3-4121-A27B-0ED72ABA6842",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "5213F16D-4ED3-4121-A27B-0ED72ABA6842",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "FA14104A-F962-4ACE-819B-F1202B4C689E",
+              "name" : "Base"
+            }
+          },
+          {
+            "source" : {
+              "id" : "67295941-5845-4972-9593-1BEF043CBEEE",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "FA14104A-F962-4ACE-819B-F1202B4C689E",
+              "name" : "Layer"
+            }
+          },
+          {
+            "source" : {
+              "id" : "DFEF8841-F514-4BAD-9426-A600A28DD755",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "F6F494FC-E429-499A-99AF-F3869C7C3D41",
+              "name" : "Base"
+            }
+          },
+          {
+            "source" : {
+              "id" : "FA14104A-F962-4ACE-819B-F1202B4C689E",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "F6F494FC-E429-499A-99AF-F3869C7C3D41",
+              "name" : "Layer"
+            }
+          },
+          {
+            "source" : {
+              "id" : "F6F494FC-E429-499A-99AF-F3869C7C3D41",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "972558FD-561F-4E83-9844-49729C6E7D65",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "F6F494FC-E429-499A-99AF-F3869C7C3D41",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "D4471D31-BA52-4D2E-94A5-B0E00A03986C",
+              "name" : "A"
+            }
+          },
+          {
+            "source" : {
+              "id" : "972558FD-561F-4E83-9844-49729C6E7D65",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "D4471D31-BA52-4D2E-94A5-B0E00A03986C",
+              "name" : "B"
+            }
+          },
+          {
+            "source" : {
+              "id" : "D4471D31-BA52-4D2E-94A5-B0E00A03986C",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "25071B96-03E0-4E2E-8EEB-6A83C52A5E36",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "D239A401-DC2F-4A9B-8546-3346DDDB22A1",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "D8E481C9-75CF-422A-A380-BE918FF4E946",
+              "name" : "A"
+            }
+          },
+          {
+            "source" : {
+              "id" : "D8E481C9-75CF-422A-A380-BE918FF4E946",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "25071B96-03E0-4E2E-8EEB-6A83C52A5E36",
+              "name" : "Amount"
+            }
+          },
+          {
+            "source" : {
+              "id" : "D239A401-DC2F-4A9B-8546-3346DDDB22A1",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "25071B96-03E0-4E2E-8EEB-6A83C52A5E36",
+              "name" : "Phase"
+            }
+          },
+          {
+            "source" : {
+              "id" : "25071B96-03E0-4E2E-8EEB-6A83C52A5E36",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "07114A4E-55B0-4961-BFCF-15045799E82F",
+              "name" : "Image"
+            }
+          }
+        ],
+        "mappings" : [
+
+        ],
+        "patches" : [
+          {
+            "colors" : {
+
+            },
+            "id" : "F4EE4AC3-8618-4C9C-B81B-5578021886F8",
+            "kind" : "Stage",
+            "numbers" : {
+
+            },
+            "position" : [
+              0,
+              0
+            ],
+            "scene" : {
+              "fadeSeconds" : 0,
+              "library" : [
+
+              ],
+              "links" : [
+                {
+                  "source" : {
+                    "id" : "AAC2A7C6-6B21-4E31-A216-38093217C57A",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "6D167213-BB76-4731-9C5F-C0B7C19BCA37",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "BE070487-7B14-4B81-A96F-46B7E7D9E406",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "6D167213-BB76-4731-9C5F-C0B7C19BCA37",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "AC902775-CF4C-4BB3-A5E7-978B4D56B589",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "534FC0CD-9B10-4CAA-8EEE-4D2A8DCF6633",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "09FC78DF-464D-4B53-8017-F9DE88D21A05",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "534FC0CD-9B10-4CAA-8EEE-4D2A8DCF6633",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "6D167213-BB76-4731-9C5F-C0B7C19BCA37",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "09FC78DF-464D-4B53-8017-F9DE88D21A05",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "313D7802-2DF6-4787-BF0A-1EC1B6A8DA51",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "09FC78DF-464D-4B53-8017-F9DE88D21A05",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "534FC0CD-9B10-4CAA-8EEE-4D2A8DCF6633",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "466BF127-E8B6-498B-8C1A-1F598ED79191",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "A403F2C1-B600-4E99-B5E8-40AF9F6714F8",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "466BF127-E8B6-498B-8C1A-1F598ED79191",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "466BF127-E8B6-498B-8C1A-1F598ED79191",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "48EFFDA6-39DA-407A-83EE-521E2F5DA54E",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "8AD8DD38-359C-4C0C-94A5-DA54FEC5E35B",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "48EFFDA6-39DA-407A-83EE-521E2F5DA54E",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "56C2C4C6-8B3B-46E9-9F78-36EC0DAA8B94",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "8AD8DD38-359C-4C0C-94A5-DA54FEC5E35B",
+                    "name" : "Image"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "48EFFDA6-39DA-407A-83EE-521E2F5DA54E",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "F23CAE14-23D1-402C-81A3-32E091E67D0D",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "74A03635-80E7-46A5-A004-631BE40D8E8A",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "F23CAE14-23D1-402C-81A3-32E091E67D0D",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "16A73042-9255-4B98-9236-2C0A17979995",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "74A03635-80E7-46A5-A004-631BE40D8E8A",
+                    "name" : "Image"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "F23CAE14-23D1-402C-81A3-32E091E67D0D",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "E52FED9A-2637-4911-9DB1-1DF3F5803EEA",
+                    "name" : "Image"
+                  }
+                }
+              ],
+              "mappings" : [
+
+              ],
+              "patches" : [
+                {
+                  "colors" : {
+                    "End" : {
+                      "a" : 1,
+                      "b" : 0.14,
+                      "g" : 0.07,
+                      "r" : 0.035
+                    },
+                    "Start" : {
+                      "a" : 1,
+                      "b" : 0.32,
+                      "g" : 0.22,
+                      "r" : 0.11
+                    }
+                  },
+                  "id" : "AC902775-CF4C-4BB3-A5E7-978B4D56B589",
+                  "kind" : "Gradient",
+                  "numbers" : {
+                    "Style" : 1
+                  },
+                  "position" : [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 0.35,
+                      "g" : 0.73,
+                      "r" : 1
+                    }
+                  },
+                  "id" : "AAC2A7C6-6B21-4E31-A216-38093217C57A",
+                  "kind" : "Circle",
+                  "numbers" : {
+                    "Radius" : 0.076,
+                    "Y" : 0.414
+                  },
+                  "position" : [
+                    250,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 0.9,
+                      "g" : 0.92,
+                      "r" : 0.38
+                    }
+                  },
+                  "id" : "BE070487-7B14-4B81-A96F-46B7E7D9E406",
+                  "kind" : "Circle",
+                  "numbers" : {
+                    "Radius" : 0.156,
+                    "Y" : 0.673
+                  },
+                  "position" : [
+                    250,
+                    510
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "6D167213-BB76-4731-9C5F-C0B7C19BCA37",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    500,
+                    390
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "313D7802-2DF6-4787-BF0A-1EC1B6A8DA51",
+                  "kind" : "Circle",
+                  "numbers" : {
+                    "Radius" : 0.195,
+                    "Y" : 0.46
+                  },
+                  "position" : [
+                    500,
+                    640
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "09FC78DF-464D-4B53-8017-F9DE88D21A05",
+                  "kind" : "Blend",
+                  "numbers" : {
+                    "Mode" : 3
+                  },
+                  "position" : [
+                    750,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "534FC0CD-9B10-4CAA-8EEE-4D2A8DCF6633",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    750,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 0.9,
+                      "g" : 0.92,
+                      "r" : 0.38
+                    }
+                  },
+                  "id" : "A403F2C1-B600-4E99-B5E8-40AF9F6714F8",
+                  "kind" : "Ring",
+                  "numbers" : {
+                    "Radius" : 0.214,
+                    "Width" : 0.004,
+                    "Y" : 0.46
+                  },
+                  "position" : [
+                    1000,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "466BF127-E8B6-498B-8C1A-1F598ED79191",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    1000,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 0.9,
+                      "g" : 0.92,
+                      "r" : 0.38
+                    }
+                  },
+                  "id" : "56C2C4C6-8B3B-46E9-9F78-36EC0DAA8B94",
+                  "kind" : "Text",
+                  "numbers" : {
+                    "Font" : 3,
+                    "Letter Spacing" : 0.16,
+                    "Size" : 0.032
+                  },
+                  "position" : [
+                    1250,
+                    500
+                  ],
+                  "text" : "SIDEBAND  \/  HOST"
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "8AD8DD38-359C-4C0C-94A5-DA54FEC5E35B",
+                  "kind" : "Transform",
+                  "numbers" : {
+                    "Y" : -0.354
+                  },
+                  "position" : [
+                    1250,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "48EFFDA6-39DA-407A-83EE-521E2F5DA54E",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    1250,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 1,
+                      "g" : 1,
+                      "r" : 1
+                    }
+                  },
+                  "id" : "16A73042-9255-4B98-9236-2C0A17979995",
+                  "kind" : "Text",
+                  "numbers" : {
+                    "Font" : 1,
+                    "Letter Spacing" : -0.03,
+                    "Size" : 0.087
+                  },
+                  "position" : [
+                    1500,
+                    500
+                  ],
+                  "text" : "Camera off"
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "74A03635-80E7-46A5-A004-631BE40D8E8A",
+                  "kind" : "Transform",
+                  "numbers" : {
+                    "Y" : 0.29000002
+                  },
+                  "position" : [
+                    1500,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "F23CAE14-23D1-402C-81A3-32E091E67D0D",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    1500,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "E52FED9A-2637-4911-9DB1-1DF3F5803EEA",
+                  "kind" : "Render",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    1750,
+                    0
+                  ]
+                }
+              ],
+              "ports" : [
+
+              ],
+              "presets" : [
+
+              ],
+              "version" : 10
+            },
+            "title" : "Camera off"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "8591C511-0DC8-4249-8509-017245204934",
+            "kind" : "Camera",
+            "numbers" : {
+              "Fit" : 1,
+              "Mirror" : 1
+            },
+            "position" : [
+              0,
+              300
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "DFEF8841-F514-4BAD-9426-A600A28DD755",
+            "kind" : "Media Mix",
+            "numbers" : {
+
+            },
+            "position" : [
+              250,
+              140
+            ]
+          },
+          {
+            "colors" : {
+              "Color" : {
+                "a" : 1,
+                "b" : 0.9,
+                "g" : 0.92,
+                "r" : 0.38
+              }
+            },
+            "id" : "5213F16D-4ED3-4121-A27B-0ED72ABA6842",
+            "kind" : "Tint",
+            "numbers" : {
+
+            },
+            "position" : [
+              500,
+              300
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "67295941-5845-4972-9593-1BEF043CBEEE",
+            "kind" : "Rectangle",
+            "numbers" : {
+              "Height" : 1,
+              "X" : 0.25
+            },
+            "position" : [
+              500,
+              550
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "FA14104A-F962-4ACE-819B-F1202B4C689E",
+            "kind" : "Blend",
+            "numbers" : {
+              "Mode" : 3
+            },
+            "position" : [
+              750,
+              320
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "F6F494FC-E429-499A-99AF-F3869C7C3D41",
+            "kind" : "Blend",
+            "numbers" : {
+              "Opacity" : 0
+            },
+            "position" : [
+              1000,
+              140
+            ]
+          },
+          {
+            "colors" : {
+              "Highlights" : {
+                "a" : 1,
+                "b" : 0.35,
+                "g" : 0.73,
+                "r" : 1
+              },
+              "Tint" : {
+                "a" : 1,
+                "b" : 0.9,
+                "g" : 0.92,
+                "r" : 0.38
+              }
+            },
+            "id" : "972558FD-561F-4E83-9844-49729C6E7D65",
+            "kind" : "Raster Displacement",
+            "numbers" : {
+              "Density" : 116,
+              "Mode" : 2,
+              "Orbit" : 0,
+              "Pitch" : 0,
+              "Relief" : 0.065,
+              "Source color" : 0.55,
+              "Thickness" : 2.4,
+              "Zoom" : 1
+            },
+            "position" : [
+              1250,
+              320
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "D4471D31-BA52-4D2E-94A5-B0E00A03986C",
+            "kind" : "Media Mix",
+            "numbers" : {
+              "Mix" : 0
+            },
+            "position" : [
+              1500,
+              140
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "D239A401-DC2F-4A9B-8546-3346DDDB22A1",
+            "kind" : "Envelope",
+            "numbers" : {
+              "Attack" : 0.08,
+              "Decay" : 0.65
+            },
+            "position" : [
+              1500,
+              430
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "D8E481C9-75CF-422A-A380-BE918FF4E946",
+            "kind" : "Multiply",
+            "numbers" : {
+              "B" : 0.052
+            },
+            "position" : [
+              1750,
+              430
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "25071B96-03E0-4E2E-8EEB-6A83C52A5E36",
+            "kind" : "Ripple",
+            "numbers" : {
+              "Rings" : 5
+            },
+            "position" : [
+              2000,
+              140
+            ]
+          },
+          {
+            "colors" : {
+              "Backdrop" : {
+                "a" : 1,
+                "b" : 0.14,
+                "g" : 0.07,
+                "r" : 0.035
+              }
+            },
+            "id" : "07114A4E-55B0-4961-BFCF-15045799E82F",
+            "kind" : "Render",
+            "numbers" : {
+
+            },
+            "position" : [
+              2250,
+              140
+            ]
+          }
+        ],
+        "ports" : [
+          {
+            "direction" : "input",
+            "id" : "DE90FD09-5221-431D-9DA8-189B7C32D939",
+            "label" : "Split",
+            "signal" : "number",
+            "socket" : {
+              "id" : "F6F494FC-E429-499A-99AF-F3869C7C3D41",
+              "name" : "Opacity"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "CAD64942-2D4E-475A-AC2B-8C2FB6E1E51B",
+            "label" : "Dust",
+            "signal" : "number",
+            "socket" : {
+              "id" : "D4471D31-BA52-4D2E-94A5-B0E00A03986C",
+              "name" : "Mix"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "A728A2E4-A426-48B0-B377-40B3F1B27845",
+            "label" : "Slip",
+            "signal" : "event",
+            "socket" : {
+              "id" : "D239A401-DC2F-4A9B-8546-3346DDDB22A1",
+              "name" : "Trigger"
+            }
+          }
+        ],
+        "presets" : [
+          {
+            "id" : "3B043F19-3BE4-4C88-9D9E-B9E9020518AE",
+            "name" : "Studio",
+            "values" : {
+              "@CAD64942-2D4E-475A-AC2B-8C2FB6E1E51B" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@DE90FD09-5221-431D-9DA8-189B7C32D939" : {
+                "number" : {
+                  "_0" : 0
+                }
+              }
+            }
+          },
+          {
+            "id" : "98B9627B-C313-49F2-9072-C946821379F5",
+            "name" : "Split",
+            "values" : {
+              "@CAD64942-2D4E-475A-AC2B-8C2FB6E1E51B" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@DE90FD09-5221-431D-9DA8-189B7C32D939" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "705A598E-281E-4E4C-8597-2CF00DEF3C16",
+            "name" : "Dust",
+            "values" : {
+              "@CAD64942-2D4E-475A-AC2B-8C2FB6E1E51B" : {
+                "number" : {
+                  "_0" : 0.73
+                }
+              },
+              "@DE90FD09-5221-431D-9DA8-189B7C32D939" : {
+                "number" : {
+                  "_0" : 0
+                }
+              }
+            }
+          }
+        ],
+        "version" : 10
+      },
+      "hold" : 16,
+      "id" : "C7DACFB9-90BA-4A60-9D16-8E6FED2347AE",
+      "name" : "Host",
+      "preset" : "3B043F19-3BE4-4C88-9D9E-B9E9020518AE"
+    },
+    {
+      "fade" : {
+        "duration" : 0.4,
+        "style" : "Dissolve",
+        "unit" : "Seconds"
+      },
+      "follow" : "Manual",
+      "graph" : {
+        "fadeSeconds" : 0,
+        "library" : [
+
+        ],
+        "links" : [
+          {
+            "source" : {
+              "id" : "97ACFE67-A09D-4313-983A-84AF878C603A",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "E14F2964-4957-4AE9-8471-49774839B1B1",
+              "name" : "A"
+            }
+          },
+          {
+            "source" : {
+              "id" : "0DF2241E-2E42-4123-B64C-E46EF6FAF6EB",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "E14F2964-4957-4AE9-8471-49774839B1B1",
+              "name" : "B"
+            }
+          },
+          {
+            "source" : {
+              "id" : "0DF2241E-2E42-4123-B64C-E46EF6FAF6EB",
+              "name" : "Active"
+            },
+            "target" : {
+              "id" : "E14F2964-4957-4AE9-8471-49774839B1B1",
+              "name" : "Mix"
+            }
+          },
+          {
+            "source" : {
+              "id" : "BB9696A6-0EAE-4444-A8E4-AAFFEDC93462",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "1C99B8AC-44D9-469D-815B-F7CBE891F465",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "F413CF87-F3FC-44DD-852E-97661B3D9BA4",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "E99830E2-7E4A-4CEE-B32D-25F23F2C8D85",
+              "name" : "Base"
+            }
+          },
+          {
+            "source" : {
+              "id" : "1C99B8AC-44D9-469D-815B-F7CBE891F465",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "E99830E2-7E4A-4CEE-B32D-25F23F2C8D85",
+              "name" : "Layer"
+            }
+          },
+          {
+            "source" : {
+              "id" : "E99830E2-7E4A-4CEE-B32D-25F23F2C8D85",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "FC71F842-2DF9-446F-A8F3-45A199877F86",
+              "name" : "Base"
+            }
+          },
+          {
+            "source" : {
+              "id" : "BB9696A6-0EAE-4444-A8E4-AAFFEDC93462",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "FC71F842-2DF9-446F-A8F3-45A199877F86",
+              "name" : "Layer"
+            }
+          },
+          {
+            "source" : {
+              "id" : "FC71F842-2DF9-446F-A8F3-45A199877F86",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "EA5DA522-11DA-4EC1-8A57-E5346F191F82",
+              "name" : "Image"
+            }
+          },
+          {
+            "source" : {
+              "id" : "4301E7A9-9854-4CD8-91B2-1259A6310205",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "AE0C649B-E05B-495B-ADF2-97575553E4F4",
+              "name" : "Value"
+            }
+          },
+          {
+            "source" : {
+              "id" : "4301E7A9-9854-4CD8-91B2-1259A6310205",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "1A1AB4B6-5222-4BC0-AE90-DAE136E25F5E",
+              "name" : "Value"
+            }
+          },
+          {
+            "source" : {
+              "id" : "AE0C649B-E05B-495B-ADF2-97575553E4F4",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "85A6744A-68EC-4688-B350-08B96A052EA4",
+              "name" : "A"
+            }
+          },
+          {
+            "source" : {
+              "id" : "1A1AB4B6-5222-4BC0-AE90-DAE136E25F5E",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "85A6744A-68EC-4688-B350-08B96A052EA4",
+              "name" : "B"
+            }
+          },
+          {
+            "source" : {
+              "id" : "AE0C649B-E05B-495B-ADF2-97575553E4F4",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "DA2985E9-FA2F-4418-82A8-B45805B153A5",
+              "name" : "A"
+            }
+          },
+          {
+            "source" : {
+              "id" : "1A1AB4B6-5222-4BC0-AE90-DAE136E25F5E",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "DA2985E9-FA2F-4418-82A8-B45805B153A5",
+              "name" : "B"
+            }
+          },
+          {
+            "source" : {
+              "id" : "4301E7A9-9854-4CD8-91B2-1259A6310205",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "EA5DA522-11DA-4EC1-8A57-E5346F191F82",
+              "name" : "Scale"
+            }
+          },
+          {
+            "source" : {
+              "id" : "85A6744A-68EC-4688-B350-08B96A052EA4",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "EA5DA522-11DA-4EC1-8A57-E5346F191F82",
+              "name" : "X"
+            }
+          },
+          {
+            "source" : {
+              "id" : "DA2985E9-FA2F-4418-82A8-B45805B153A5",
+              "name" : "Value"
+            },
+            "target" : {
+              "id" : "EA5DA522-11DA-4EC1-8A57-E5346F191F82",
+              "name" : "Y"
+            }
+          },
+          {
+            "source" : {
+              "id" : "E14F2964-4957-4AE9-8471-49774839B1B1",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "B893BC0B-4373-4A22-83E1-EEB12ACEA79F",
+              "name" : "Base"
+            }
+          },
+          {
+            "source" : {
+              "id" : "EA5DA522-11DA-4EC1-8A57-E5346F191F82",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "B893BC0B-4373-4A22-83E1-EEB12ACEA79F",
+              "name" : "Layer"
+            }
+          },
+          {
+            "source" : {
+              "id" : "B893BC0B-4373-4A22-83E1-EEB12ACEA79F",
+              "name" : "Image"
+            },
+            "target" : {
+              "id" : "0EB7610D-9292-469F-889E-286760331F19",
+              "name" : "Image"
+            }
+          }
+        ],
+        "mappings" : [
+
+        ],
+        "patches" : [
+          {
+            "colors" : {
+
+            },
+            "id" : "97ACFE67-A09D-4313-983A-84AF878C603A",
+            "kind" : "Stage",
+            "numbers" : {
+
+            },
+            "position" : [
+              0,
+              0
+            ],
+            "scene" : {
+              "fadeSeconds" : 0,
+              "library" : [
+
+              ],
+              "links" : [
+                {
+                  "source" : {
+                    "id" : "64630856-FE7E-484C-A8F9-58D4EAFE1B3A",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "8231FC25-9E91-43C3-B878-AFBE6093B983",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "1461BFEA-C4D3-42A5-B686-6D6CE16C8232",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "8231FC25-9E91-43C3-B878-AFBE6093B983",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "8231FC25-9E91-43C3-B878-AFBE6093B983",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "76CB15C3-435C-4E89-9ED5-D8A1C914C9B0",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "56334D17-DF73-43AB-AF65-F83ABD4B7305",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "76CB15C3-435C-4E89-9ED5-D8A1C914C9B0",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "76CB15C3-435C-4E89-9ED5-D8A1C914C9B0",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "4815A3E0-BD5E-42E1-8A0B-41A27C3AAACB",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "FCEE77EB-7E8F-4F7B-9E88-204E816789AA",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "4815A3E0-BD5E-42E1-8A0B-41A27C3AAACB",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "3F8503C7-13D0-4F28-96E2-E51EA44BE5B2",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "FCEE77EB-7E8F-4F7B-9E88-204E816789AA",
+                    "name" : "Image"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "4815A3E0-BD5E-42E1-8A0B-41A27C3AAACB",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "44EE2ABA-CB39-45DA-A232-5D8AB728F6A2",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "75AD0EFD-2D02-4B81-AD8E-DC92CBCD2FB9",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "44EE2ABA-CB39-45DA-A232-5D8AB728F6A2",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "44EE2ABA-CB39-45DA-A232-5D8AB728F6A2",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "55EDE845-55CD-4F09-AB75-5FF29B6A8788",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "E035B503-F832-4DF1-AB07-6E58EFA140E5",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "55EDE845-55CD-4F09-AB75-5FF29B6A8788",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "FE2AD479-A590-4C30-8B75-C00418B8F6F6",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "E035B503-F832-4DF1-AB07-6E58EFA140E5",
+                    "name" : "Image"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "55EDE845-55CD-4F09-AB75-5FF29B6A8788",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "A8166E9D-1F02-4BCF-9706-4CE20DCBEE28",
+                    "name" : "Base"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "390A07DA-77D0-4BC1-A615-F66A2577E228",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "A8166E9D-1F02-4BCF-9706-4CE20DCBEE28",
+                    "name" : "Layer"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "576142B5-6DB1-4E1C-A86C-5244A5618917",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "390A07DA-77D0-4BC1-A615-F66A2577E228",
+                    "name" : "Image"
+                  }
+                },
+                {
+                  "source" : {
+                    "id" : "A8166E9D-1F02-4BCF-9706-4CE20DCBEE28",
+                    "name" : "Image"
+                  },
+                  "target" : {
+                    "id" : "9FADEBC9-7F30-49BB-9CB4-05887F63638E",
+                    "name" : "Image"
+                  }
+                }
+              ],
+              "mappings" : [
+
+              ],
+              "patches" : [
+                {
+                  "colors" : {
+                    "End" : {
+                      "a" : 1,
+                      "b" : 0.14,
+                      "g" : 0.07,
+                      "r" : 0.035
+                    },
+                    "Start" : {
+                      "a" : 1,
+                      "b" : 0.32,
+                      "g" : 0.22,
+                      "r" : 0.11
+                    }
+                  },
+                  "id" : "64630856-FE7E-484C-A8F9-58D4EAFE1B3A",
+                  "kind" : "Gradient",
+                  "numbers" : {
+                    "Style" : 1
+                  },
+                  "position" : [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 0.35,
+                      "g" : 0.73,
+                      "r" : 1
+                    }
+                  },
+                  "id" : "1461BFEA-C4D3-42A5-B686-6D6CE16C8232",
+                  "kind" : "Rectangle",
+                  "numbers" : {
+                    "Height" : 0.18,
+                    "Width" : 0.146,
+                    "Y" : 0.46
+                  },
+                  "position" : [
+                    250,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "8231FC25-9E91-43C3-B878-AFBE6093B983",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    250,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 0.14,
+                      "g" : 0.07,
+                      "r" : 0.035
+                    }
+                  },
+                  "id" : "56334D17-DF73-43AB-AF65-F83ABD4B7305",
+                  "kind" : "Rectangle",
+                  "numbers" : {
+                    "Height" : 0.13,
+                    "Width" : 0.132,
+                    "Y" : 0.475
+                  },
+                  "position" : [
+                    500,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "76CB15C3-435C-4E89-9ED5-D8A1C914C9B0",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    500,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 1,
+                      "g" : 1,
+                      "r" : 1
+                    }
+                  },
+                  "id" : "3F8503C7-13D0-4F28-96E2-E51EA44BE5B2",
+                  "kind" : "Text",
+                  "numbers" : {
+                    "Font" : 1,
+                    "Letter Spacing" : -0.03,
+                    "Size" : 0.1
+                  },
+                  "position" : [
+                    750,
+                    500
+                  ],
+                  "text" : "↑"
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "FCEE77EB-7E8F-4F7B-9E88-204E816789AA",
+                  "kind" : "Transform",
+                  "numbers" : {
+                    "Y" : -0.030000001
+                  },
+                  "position" : [
+                    750,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "4815A3E0-BD5E-42E1-8A0B-41A27C3AAACB",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    750,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 0.35,
+                      "g" : 0.73,
+                      "r" : 1
+                    }
+                  },
+                  "id" : "75AD0EFD-2D02-4B81-AD8E-DC92CBCD2FB9",
+                  "kind" : "Ring",
+                  "numbers" : {
+                    "Radius" : 0.214,
+                    "Width" : 0.004,
+                    "Y" : 0.46
+                  },
+                  "position" : [
+                    1000,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "44EE2ABA-CB39-45DA-A232-5D8AB728F6A2",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    1000,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 0.35,
+                      "g" : 0.73,
+                      "r" : 1
+                    }
+                  },
+                  "id" : "FE2AD479-A590-4C30-8B75-C00418B8F6F6",
+                  "kind" : "Text",
+                  "numbers" : {
+                    "Font" : 3,
+                    "Letter Spacing" : 0.16,
+                    "Size" : 0.032
+                  },
+                  "position" : [
+                    1250,
+                    500
+                  ],
+                  "text" : "SIDEBAND  \/  DEMO"
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "E035B503-F832-4DF1-AB07-6E58EFA140E5",
+                  "kind" : "Transform",
+                  "numbers" : {
+                    "Y" : -0.354
+                  },
+                  "position" : [
+                    1250,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "55EDE845-55CD-4F09-AB75-5FF29B6A8788",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    1250,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+                    "Color" : {
+                      "a" : 1,
+                      "b" : 1,
+                      "g" : 1,
+                      "r" : 1
+                    }
+                  },
+                  "id" : "576142B5-6DB1-4E1C-A86C-5244A5618917",
+                  "kind" : "Text",
+                  "numbers" : {
+                    "Font" : 1,
+                    "Letter Spacing" : -0.03,
+                    "Size" : 0.087
+                  },
+                  "position" : [
+                    1500,
+                    500
+                  ],
+                  "text" : "Sharing off"
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "390A07DA-77D0-4BC1-A615-F66A2577E228",
+                  "kind" : "Transform",
+                  "numbers" : {
+                    "Y" : 0.29000002
+                  },
+                  "position" : [
+                    1500,
+                    250
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "A8166E9D-1F02-4BCF-9706-4CE20DCBEE28",
+                  "kind" : "Blend",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    1500,
+                    0
+                  ]
+                },
+                {
+                  "colors" : {
+
+                  },
+                  "id" : "9FADEBC9-7F30-49BB-9CB4-05887F63638E",
+                  "kind" : "Render",
+                  "numbers" : {
+
+                  },
+                  "position" : [
+                    1750,
+                    0
+                  ]
+                }
+              ],
+              "ports" : [
+
+              ],
+              "presets" : [
+
+              ],
+              "version" : 10
+            },
+            "title" : "Sharing off"
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "0DF2241E-2E42-4123-B64C-E46EF6FAF6EB",
+            "kind" : "Screen Capture",
+            "numbers" : {
+              "Fit" : 0
+            },
+            "position" : [
+              0,
+              300
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "E14F2964-4957-4AE9-8471-49774839B1B1",
+            "kind" : "Media Mix",
+            "numbers" : {
+
+            },
+            "position" : [
+              250,
+              140
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "BB9696A6-0EAE-4444-A8E4-AAFFEDC93462",
+            "kind" : "Scene Input",
+            "numbers" : {
+
+            },
+            "position" : [
+              250,
+              420
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "1C99B8AC-44D9-469D-815B-F7CBE891F465",
+            "kind" : "Transform",
+            "numbers" : {
+              "Scale" : 0.984
+            },
+            "position" : [
+              500,
+              420
+            ]
+          },
+          {
+            "colors" : {
+              "End" : {
+                "a" : 1,
+                "b" : 0.35,
+                "g" : 0.73,
+                "r" : 1
+              },
+              "Start" : {
+                "a" : 1,
+                "b" : 0.9,
+                "g" : 0.92,
+                "r" : 0.38
+              }
+            },
+            "id" : "F413CF87-F3FC-44DD-852E-97661B3D9BA4",
+            "kind" : "Gradient",
+            "numbers" : {
+
+            },
+            "position" : [
+              500,
+              690
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "E99830E2-7E4A-4CEE-B32D-25F23F2C8D85",
+            "kind" : "Blend",
+            "numbers" : {
+
+            },
+            "position" : [
+              750,
+              420
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "FC71F842-2DF9-446F-A8F3-45A199877F86",
+            "kind" : "Blend",
+            "numbers" : {
+              "Mode" : 3
+            },
+            "position" : [
+              1000,
+              420
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "4301E7A9-9854-4CD8-91B2-1259A6310205",
+            "kind" : "Range",
+            "numbers" : {
+              "To max" : 0.32,
+              "To min" : 0.15,
+              "Value" : 0.5
+            },
+            "position" : [
+              250,
+              990
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "AE0C649B-E05B-495B-ADF2-97575553E4F4",
+            "kind" : "Range",
+            "numbers" : {
+              "To max" : 0.03,
+              "To min" : -0.47
+            },
+            "position" : [
+              500,
+              990
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "1A1AB4B6-5222-4BC0-AE90-DAE136E25F5E",
+            "kind" : "Range",
+            "numbers" : {
+              "To max" : -0.03,
+              "To min" : 0.47
+            },
+            "position" : [
+              750,
+              990
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "85A6744A-68EC-4688-B350-08B96A052EA4",
+            "kind" : "Interpolation",
+            "numbers" : {
+              "Mix" : 0
+            },
+            "position" : [
+              1000,
+              790
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "DA2985E9-FA2F-4418-82A8-B45805B153A5",
+            "kind" : "Interpolation",
+            "numbers" : {
+              "Mix" : 1
+            },
+            "position" : [
+              1000,
+              1070
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "EA5DA522-11DA-4EC1-8A57-E5346F191F82",
+            "kind" : "Transform",
+            "numbers" : {
+
+            },
+            "position" : [
+              1250,
+              420
+            ]
+          },
+          {
+            "colors" : {
+
+            },
+            "id" : "B893BC0B-4373-4A22-83E1-EEB12ACEA79F",
+            "kind" : "Blend",
+            "numbers" : {
+              "Opacity" : 1
+            },
+            "position" : [
+              1500,
+              140
+            ]
+          },
+          {
+            "colors" : {
+              "Backdrop" : {
+                "a" : 1,
+                "b" : 0.14,
+                "g" : 0.07,
+                "r" : 0.035
+              }
+            },
+            "id" : "0EB7610D-9292-469F-889E-286760331F19",
+            "kind" : "Render",
+            "numbers" : {
+
+            },
+            "position" : [
+              1750,
+              140
+            ]
+          }
+        ],
+        "ports" : [
+          {
+            "direction" : "input",
+            "id" : "91D5624A-EB35-4F76-B536-940944DDCE9E",
+            "label" : "Size",
+            "signal" : "number",
+            "socket" : {
+              "id" : "4301E7A9-9854-4CD8-91B2-1259A6310205",
+              "name" : "Value"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "BF142CE8-E554-41D4-B227-D3A0866D7212",
+            "label" : "Across",
+            "signal" : "number",
+            "socket" : {
+              "id" : "85A6744A-68EC-4688-B350-08B96A052EA4",
+              "name" : "Mix"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "3F6AB88E-D21B-4982-AAD2-E7713F3B05E0",
+            "label" : "Down",
+            "signal" : "number",
+            "socket" : {
+              "id" : "DA2985E9-FA2F-4418-82A8-B45805B153A5",
+              "name" : "Mix"
+            }
+          },
+          {
+            "direction" : "input",
+            "id" : "8AE0BD05-9A55-4C53-A08E-7F1C1F00698C",
+            "label" : "Opacity",
+            "signal" : "number",
+            "socket" : {
+              "id" : "B893BC0B-4373-4A22-83E1-EEB12ACEA79F",
+              "name" : "Opacity"
+            }
+          }
+        ],
+        "presets" : [
+          {
+            "id" : "6F735E19-78EA-495F-98CA-E04A4F37ADA5",
+            "name" : "Lower L",
+            "values" : {
+              "@3F6AB88E-D21B-4982-AAD2-E7713F3B05E0" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@8AE0BD05-9A55-4C53-A08E-7F1C1F00698C" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@BF142CE8-E554-41D4-B227-D3A0866D7212" : {
+                "number" : {
+                  "_0" : 0
+                }
+              }
+            }
+          },
+          {
+            "id" : "3CC67BF4-F6E7-474D-A297-F02FC10572B7",
+            "name" : "Lower R",
+            "values" : {
+              "@3F6AB88E-D21B-4982-AAD2-E7713F3B05E0" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@8AE0BD05-9A55-4C53-A08E-7F1C1F00698C" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@BF142CE8-E554-41D4-B227-D3A0866D7212" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "80B324C2-DCAD-43A4-87FD-127169F665D9",
+            "name" : "Upper L",
+            "values" : {
+              "@3F6AB88E-D21B-4982-AAD2-E7713F3B05E0" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@8AE0BD05-9A55-4C53-A08E-7F1C1F00698C" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@BF142CE8-E554-41D4-B227-D3A0866D7212" : {
+                "number" : {
+                  "_0" : 0
+                }
+              }
+            }
+          },
+          {
+            "id" : "D81AC01B-B8F1-46ED-8441-C0E8153C8F68",
+            "name" : "Upper R",
+            "values" : {
+              "@3F6AB88E-D21B-4982-AAD2-E7713F3B05E0" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@8AE0BD05-9A55-4C53-A08E-7F1C1F00698C" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@BF142CE8-E554-41D4-B227-D3A0866D7212" : {
+                "number" : {
+                  "_0" : 1
+                }
+              }
+            }
+          },
+          {
+            "id" : "925064F3-CA50-466D-9B0F-331BB9E4A598",
+            "name" : "Hide",
+            "values" : {
+              "@3F6AB88E-D21B-4982-AAD2-E7713F3B05E0" : {
+                "number" : {
+                  "_0" : 1
+                }
+              },
+              "@8AE0BD05-9A55-4C53-A08E-7F1C1F00698C" : {
+                "number" : {
+                  "_0" : 0
+                }
+              },
+              "@BF142CE8-E554-41D4-B227-D3A0866D7212" : {
+                "number" : {
+                  "_0" : 0
+                }
+              }
+            }
+          }
+        ],
+        "version" : 10
+      },
+      "hold" : 16,
+      "id" : "43F04AA9-ED70-47B8-A42D-CCCA5E79E042",
+      "name" : "Demo",
+      "preset" : "6F735E19-78EA-495F-98CA-E04A4F37ADA5"
+    }
+  ],
+  "grid" : "Now",
+  "loop" : true,
+  "minimumReaderBuild" : 27,
+  "size" : {
+    "height" : 1080,
+    "width" : 1920
+  },
+  "version" : 4
+}

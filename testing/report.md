@@ -23,6 +23,23 @@
 
 For first use, include elapsed time, first hesitation and any hint for every case, even a pass. Distinguish independent success from completion after help.
 
+## Build 35 observations
+
+For the [Compare checks](README.md#build-35-checks), record the Editor build and display size. Use the names of the bundled pictures. No screenshots or personal photos are needed.
+
+- **B35-01 · Original and Output.** Which pane changed when you switched between Lotus and Morpho while paused? Which moved after you resumed? Could you read both labels before and after **⌘Return**?
+- **B35-02 · Detached output.** What appeared in the separate window? Did both pictures return when you docked it? How many panes appeared when you reopened Chrysalis in Edit?
+
+## Build 34 observations
+
+For the [Build 34 checks](README.md#build-34-checks), record each app separately. Keep personal filenames, window titles, voices and recordings private.
+
+- **Kit.** Which of `patches`, `inspect copy.fluxpack` and **cue 1’s stored mix** appeared in the installed tool’s command list or usage? Did you replace an earlier 34 manually?
+- **Playback.** Record display refresh, render width, Adaptive resolution, Match display refresh, shown/sent rates and the Playback Health message. Note what you saw and heard.
+- **Mesh.** Which object was sharper at each Focus value? Did the pack in Player match Editor?
+- **Sideband and recording.** Which sources did you allow? When did the picture and sound reach Program, and what stayed connected after Stop recording or Stop sharing? Did Mute leave your narration audible?
+- **Show and pack.** Record the command’s app, the cue warning, the show’s master level and whether the pack inspection listed its media count.
+
 ## Build 32 observations
 
 For the [frame counter check](https://revivission.github.io/flux-community/release/#read-the-frame-counter), record each app separately. Note the project, render width, display refresh rate, audio output and whether Adaptive resolution and Match display refresh were enabled. Keep the opening seconds separate from steady playback.

@@ -16,8 +16,18 @@
   },
   {
     "path": "files/Flux-examples.zip",
-    "tag": "library-1",
-    "sha256": "d576f1af22fed5921a90dca3c92439cca624850f0517f109b938c9a3644b50f3"
+    "tag": "library-4",
+    "sha256": "9d7234a94dc5647e14dffe1552be1dd51e25dcfc51a0ca830379db250d9fc681"
+  },
+  {
+    "path": "files/Sideband.fluxshow",
+    "tag": "library-4",
+    "sha256": "7b7ddc49656aa161996ca66a135f9643d200d090c53f77a604b320c6fff77aeb"
+  },
+  {
+    "path": "files/study-mesh.flux",
+    "tag": "library-4",
+    "sha256": "651263bda6affc80581bb82b9f2bad9355483c147b1185486bcd23bc16dfa9c8"
   },
   {
     "path": "projects/a-light-in-every-window/a-light-in-every-window.flux",
