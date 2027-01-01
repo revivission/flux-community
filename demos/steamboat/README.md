@@ -6,7 +6,7 @@ Willie whistles as he steers. Down on deck, Little Whistle tries to answer. Bone
 
 ![Willie winks at the wheel. On deck, Little Whistle lets out a cloud of steam and Bones starts to come apart.](preview.jpg)
 
-Start at low volume for a sharp pop and a loud whistle blast. The scene plays offline on a Mac with Flux. All media are embedded. Tested in Flux Player, Flux Editor and the Editor command line on one Mac with 1.8 beta 8 (build 34).
+Start at low volume for a sharp pop and a loud whistle blast. The scene plays offline on a Mac with Flux. All media are embedded. The updated scene and pack were tested in Flux Player and Flux Editor 1.8 beta 6 (build 32) on one Mac.
 
 [Player pack · 28.2 MiB](https://github.com/revivission/flux-community/releases/download/library-4/steamboat.fluxpack) · [Editable scene · 44.3 MiB](https://github.com/revivission/flux-community/releases/download/library-4/steamboat.flux)
 
@@ -33,5 +33,7 @@ The two Stages share a clock. Open **Willie at the Wheel** or **A Little Too Lou
 ## Repeat the check
 
 The [regression case](regression.json) gives the file hashes and render settings. Compare one full loop at each Music setting. The picture stays identical across all 432 frames. The music drops out of both scenes.
+
+For a slow playback check, run two loops at 2 fps with **Music** at **0.80**. Count 14 sound starts per loop. Repeat after pausing and rewinding. Listen for the cap pop, the wheel swinging back and the first puff of steam on deck.
 
 **Credits and reuse** · Revivission Studio made this independent study with AI assistance for drawing, animation and sound. Visual references were the deckhand and small whistle in *Steamboat Willie* (1928) and a dancer in *The Skeleton Dance* (1929). The drawings and staging are new. OpenAI Sound supplied Willie’s whistling and the original music. The other effects were synthesized for these scenes. No film frames or film audio are included. See **Help → Sample License** in Flux for remix and sharing terms.

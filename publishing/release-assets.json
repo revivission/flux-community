@@ -1446,12 +1446,12 @@
   {
     "path": "projects/steamboat/steamboat.flux",
     "tag": "library-4",
-    "sha256": "dac3e47a8940398ffa8bdfb263f3077f0bed43a93a7c9d24fc1a16e753c96544"
+    "sha256": "92d7068525be9f33c5af296b9c3a4b47b8592b9f31d58b636d034a602fef81b0"
   },
   {
     "path": "projects/steamboat/steamboat.fluxpack",
     "tag": "library-4",
-    "sha256": "1764d57d9013fb610eb39d0ec8a6b875b3fc6d0f939536965a5dc6301614d78a"
+    "sha256": "8dcb3014b1ed88e25c20b246fb75e537b72715cf6ecd0c9afff4f901ff2de34b"
   },
   {
     "path": "projects/the-callback-voice/comparison.mp4",
