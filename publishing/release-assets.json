@@ -160,6 +160,16 @@
     "sha256": "f2fe11ca92600680d512828a1f3a3c5913a25da071b29901286f28a504bf4554"
   },
   {
+    "path": "projects/two-qubits/two-qubits.flux.zip",
+    "tag": "library-4",
+    "sha256": "c52acc43566ad6238318db630a6163f827f57ab93305f63dfb3f71177ff320fa"
+  },
+  {
+    "path": "projects/two-qubits/two-qubits.fluxpack",
+    "tag": "library-4",
+    "sha256": "a0a0c74d16ee559da5580550cd18e8fb7ef7c61182815f618e3bb14663a09161"
+  },
+  {
     "path": "characters/accordion/accordion-practice.flux",
     "tag": "library-3",
     "sha256": "005089b965b8f6a253ef4322a40b84667b9668de2623b39b86732df7b702be32"

@@ -8,7 +8,7 @@ One extra gate turns 64 readings of 00 into 64 readings of 10. Why do the odds s
 
 Expect moving arrows, changing numbers, speech and short clicks. Start with the volume low. The scene plays offline on a Mac with Flux. All media are embedded. Use a mouse or trackpad. No camera, microphone, account or quantum hardware is required. The recording needs reader build 26 or later. Tested with the Flux Editor and Player command-line tools in 1.8 beta 6 (build 32). Live pointer testing used Player 1.8 beta 3 (build 29).
 
-[Play in Flux Player](two-qubits.fluxpack) · [Download the editable scene (ZIP)](two-qubits.flux.zip)
+[Play in Flux Player](https://github.com/revivission/flux-community/releases/download/library-4/two-qubits.fluxpack) · [Download the editable scene (ZIP)](https://github.com/revivission/flux-community/releases/download/library-4/two-qubits.flux.zip)
 
 ## First play
 
