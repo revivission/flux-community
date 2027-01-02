@@ -44,10 +44,12 @@ jobs:
             | with_entries(select(.value | type == "number"))') || counts='{}'
           echo "counts=$counts" >> "$GITHUB_OUTPUT"
 
-          # Skip the full checkout, tests and deployment when the numbers match.
+          # A scheduled run can replace a queued push in the concurrency group.
+          # Skip the full build only if this revision is already live too.
           if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
             url=https://revivission.github.io/flux-community/roadmap/player-votes.json
-            if previous=$(curl -fsS --max-time 15 "$url") && [[ "$counts" == "$previous" ]]; then
+            if curl -fsS --max-time 15 "$url" | jq -e --argjson counts "$counts" \
+                '.revision == env.GITHUB_SHA and .counts == $counts' >/dev/null; then
               echo "unchanged=true" >> "$GITHUB_OUTPUT"
             fi
           fi

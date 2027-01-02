@@ -7,7 +7,7 @@ const players = [
 ]
 
 // Apply this to the staged site so a fresh documentation export keeps the links.
-export function stagePlayerIdeas(directory, raw) {
+export function stagePlayerIdeas(directory, raw, revision) {
   const path = join(directory, 'index.html')
   const page = readFileSync(path, 'utf8')
   const anchor = '<div class="sl-heading-wrapper level-h2"><h2 id="gap-analysis">'
@@ -39,5 +39,5 @@ export function stagePlayerIdeas(directory, raw) {
     .player-links a strong{margin:0;font-size:.9em;font-variant-numeric:tabular-nums}
   </style>`
   writeFileSync(path, page.slice(0, offset).replace('</head>', css + '</head>') + section + page.slice(offset))
-  writeFileSync(join(directory, 'player-votes.json'), JSON.stringify(counts) + '\n')
+  writeFileSync(join(directory, 'player-votes.json'), JSON.stringify({ revision, counts }) + '\n')
 }

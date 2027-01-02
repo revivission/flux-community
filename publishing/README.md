@@ -4,7 +4,7 @@
 
 ## Player discussions on the roadmap
 
-The [roadmap](https://revivission.github.io/flux-community/roadmap/#player-ideas) links to [iPad Player](https://github.com/revivission/flux-community/discussions/85) and [Browser Player](https://github.com/revivission/flux-community/discussions/86). The Pages workflow reads each discussion’s `upvoteCount` on main and checks hourly. On a scheduled run it compares the two totals with the published `roadmap/player-votes.json` and skips the site build when they match. GitHub can delay scheduled checks.
+The [roadmap](https://revivission.github.io/flux-community/roadmap/#player-ideas) links to [iPad Player](https://github.com/revivission/flux-community/discussions/85) and [Browser Player](https://github.com/revivission/flux-community/discussions/86). The Pages workflow reads each discussion’s `upvoteCount` on main and checks hourly. On a scheduled run it compares the two totals and the site revision with the published `roadmap/player-votes.json` and skips the site build when they match. GitHub can delay scheduled checks.
 
 The read-only job passes only counts to the publisher. Pull requests, local builds and unavailable counts still show the discussion links. To preview totals locally, set `PLAYER_VOTES='{"85":0,"86":3}'` for the build command. Keep the query in `pages.yml` and the discussion IDs in `roadmap.mjs` together when changing the featured ideas.
 
