@@ -1,6 +1,6 @@
 import { copyFileSync, existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { base, catalog, checkPreview, readCatalog } from './asset-catalog.mjs'
+import { base, gallery, catalog, checkPreview, readCatalog } from './asset-catalog.mjs'
 import { render } from './asset-pages.mjs'
 
 const read = path => readFileSync(path,'utf8')
@@ -14,8 +14,11 @@ function navigation(output, collections) {
     if (!name.endsWith('index.html')) continue
     const target = join(output,name)
     const before = read(target)
-    let html = before.replace(name === 'index.html' ? landing : sidebar, link =>
-      link + link.replace(prefix+'characters/',base).replace('Character library','Asset catalog').replace(' aria-current="page"',''))
+    let html = before.replace(name === 'index.html' ? landing : sidebar, link => {
+      const entry = (url, title) => link.replace(prefix+'characters/',url)
+        .replace('Character library',title).replace(' aria-current="page"','')
+      return link + entry(gallery,'Collections') + entry(base,'Asset catalog')
+    })
     if (['index.html','characters/index.html','library/index.html'].includes(name) && html === before)
       throw Error('Missing asset navigation in ' + name)
     for (const c of collections) {

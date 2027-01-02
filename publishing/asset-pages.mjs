@@ -1,7 +1,11 @@
-import {base, groups, types} from './asset-catalog.mjs'
+import {base, gallery, groups, types} from './asset-catalog.mjs'
 
 const icons = {
   "layers": "<path d=\"m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5\"/>",
+  "cast": '<circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0zM15 4a3.5 3.5 0 0 1 0 7M17 13a6 6 0 0 1 5 6h-3"/>',
+  "set": '<path d="M2 19 9 9l8 10zM11 11l4-6 8 14h-6"/><circle cx="5" cy="5" r="2"/>',
+  "glass": '<rect x="2" y="4" width="20" height="16" rx="1"/><path d="m6 11 3-3m-2 7 7-7"/>',
+  "sounds": '<path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/>',
   "arrow": "<path d=\"M4 12h16m-6-6 6 6-6 6\"/>",
   "back": "<path d=\"M20 12H4m6-6-6 6 6 6\"/>",
   "external": "<path d=\"M6 18 18 6M7 6h11v11\"/>",
@@ -121,6 +125,46 @@ function card(r) {
 
 const links = collections => collections.map(c => `<a href="${c.page}">${e(c.name)}</a>`).join(' · ')
 
+// A collection pins each asset once. Multiple file roles and the ZIP never
+// contribute extra entries, and a shared asset belongs to each of its sets.
+function collectionEntry(c, index) {
+  const members = c.groups.flatMap(g => g.items.map(pin => index.get(pin.split('@')[0])))
+  const count = new Set(members.map(r => r.id)).size
+  const sections = c.groups.map(g => `<li>${icon(g.id)}${e(g.label)}</li>`).join('')
+  // Use real guide previews. Prefer a mix of characters, scenery and props.
+  const candidates = [members.find(r => r.type === 'character'), members.find(r => r.type === 'scenery'),
+    members.find(r => r.withoutProp), ...members]
+  const seen = new Set([c.cover])
+  const frames = []
+  for (const r of candidates) {
+    if (!r?.preview || r.type === 'sound-effect' || seen.has(r.preview)) continue
+    seen.add(r.preview)
+    // Show the prop in place instead of a mostly transparent cutout.
+    const scene = r.withoutProp && r.context
+    frames.push(`<a href="${r.page}?from=${c.id}" title="${e(r.name)}">
+      <img${scene ? ' class="prop-detail"' : ''} loading="lazy" src="${scene || r.preview}" alt="${e(r.name)}"></a>`)
+    if (frames.length === 3) break
+  }
+  return `<article data-collection="${c.id}" aria-labelledby="collection-${c.id}">
+    <div class="artwork">
+      <a class="cover" data-collection href="${c.page}" aria-label="Explore ${e(c.name)}"><img src="${c.cover}" alt=""></a>
+      ${frames.length ? `<div class="filmstrip">${frames.join('')}</div>` : ''}
+    </div>
+    <div class="overview">
+      <h2 id="collection-${c.id}">${e(c.name)}</h2><p>${e(c.summary)}</p>
+      <ul>${sections}</ul>
+      <div class="explore"><a data-collection href="${c.page}" aria-label="Explore collection · ${e(c.name)}">Explore collection ${icon('arrow')}</a>
+        <span class="asset-count">${count} ${count === 1 ? 'asset' : 'assets'}</span></div>
+    </div>
+  </article>`
+}
+
+function collectionsPage(data, index) {
+  return `<div class="mast"><h1>Collections</h1>
+    <p>Explore the art, sounds and scenes behind Flux projects.</p></div>
+    <div class="editions">${data.collections.map(c => collectionEntry(c,index)).join('')}</div>`
+}
+
 function browse(data, collection, index) {
   const items = data.items.filter(r => !collection || r.collections.includes(collection.id))
   const shelves = collection?.groups ?? Object.entries(groups).map(([id,[label,...kinds]]) =>
@@ -137,8 +181,8 @@ function browse(data, collection, index) {
   return `<div class="mast"><h1>${e(collection?.name || 'Asset catalog')}</h1>
     <p>${e(collection?.summary || 'Find a sound, try a gesture or build a scene in Flux.')}</p>
     <nav class="collections" aria-label="Collections">${collection ?
-      `<a data-collection href="${base}">All collections</a> · <a href="${project(collection.projects[0])}">Source project</a>` :
-      'Collections · '+links(data.collections).replaceAll('<a ','<a data-collection ')}</nav></div>
+      `<a data-collection href="${gallery}">All collections</a> · <a data-collection href="${base}">Asset catalog</a> · <a href="${project(collection.projects[0])}">Source project</a>` :
+      `<a data-collection href="${gallery}">Browse collections</a>`}</nav></div>
     <div class="toolbar enhance"><div class="tools">
     <div class="filters" role="group" aria-label="Filter by asset type">
       <button data-kind-filter="" aria-pressed="true">All assets</button>${filters}</div>
@@ -204,19 +248,26 @@ export function render(data, actors = new Set()) {
   const pages = new Map()
   const index = new Map(data.items.map(r => [r.id,r]))
   function page(url,title,body,c) {
+    const isGallery = url === gallery
+    const nav = isGallery ? `<nav aria-label="Community">
+      <a href="${gallery}" aria-current="page">Collections</a>
+      <a data-collection href="${base}">Asset catalog</a>
+      <a href="/flux-community/characters/">Character library</a></nav>` :
+      `<a class="division" href="${base}">Asset catalog</a>
+      <a class="source" href="/flux-community/characters/">Character library</a>${c ? pack(c) : ''}`
     pages.set(url, `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · Flux Community</title><link rel="canonical" href="https://revivission.github.io${url}">
 <link rel="stylesheet" href="${base}catalog.css"><script defer src="${base}catalog.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
+<body${isGallery ? ' class="gallery"' : ''}><a class="skip" href="#main">Skip to content</a>
 <header><a class="brand" href="/flux-community/">${icon('layers')}Flux Community</a>
-<a class="division" href="${base}">Asset catalog</a>
-<a class="source" href="/flux-community/characters/">Character library</a>${c ? pack(c) : ''}</header>
+${nav}</header>
 <main id="main" data-pagefind-body>${body}</main>
 <footer><div class="seal">Revivission Studio</div><a href="/flux-community/library/">Project library</a>
-<a href="/flux-community/characters/">Character library</a>${license}</footer></body></html>\n`)
+${isGallery ? '' : `<a href="${gallery}">Collections</a><a href="/flux-community/characters/">Character library</a>`}${license}</footer></body></html>\n`)
   }
   page(base,'Asset catalog',browse(data,null,index),data.collections.length === 1 ? data.collections[0] : null)
+  page(gallery,'Collections',collectionsPage(data,index))
   for (const c of data.collections) page(c.page,c.name+' collection',browse(data,c,index),c)
   for (const r of data.items) {
     const collections = data.collections.filter(c => r.collections.includes(c.id))

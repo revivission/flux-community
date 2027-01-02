@@ -28,6 +28,7 @@ export function checkSize(output, budget = 1_000_000_000) {
       checkPreview(join(output,name),key,previews.get(key))
       previews.delete(key)
     } else if (name.startsWith('assets/') ?
+      name !== 'assets/collections/index.html' &&
       !/^assets\/(?:catalog\.(?:css|js|v1\.json)|(?:(?:items|collections)\/[a-z0-9-]+\/)?index\.html)$/.test(name) :
       !siteResource(name)) unexpected.push(name)
     bytes += info.size

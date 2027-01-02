@@ -25,11 +25,32 @@ function bind(input) {
   return input
 }
 
+function checkGallery(data, pages) {
+  const url = base+'collections/'
+  const html = pages.get(url)
+  assert.ok(html,'Missing collections gallery')
+  assert.doesNotMatch(html,/releases\/download\/|href="[^"]*\.zip\b|<a\b[^>]*\sdownload\b/i)
+  for (const page of [base,...data.collections.map(c=>c.page)])
+    assert.ok(pages.get(page).includes(`href="${url}"`),'Missing gallery link on '+page)
+  const cards = [...html.matchAll(/<article\b[^>]*data-collection="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
+  assert.equal(cards.length,data.collections.length)
+  for (const c of data.collections) {
+    const card = cards.find(([,id])=>id===c.id)?.[2]
+    assert.ok(card,'Missing gallery card for '+c.id)
+    assert.equal(card.match(/<a\b[^>]*\shref="([^"]+)"/)?.[1],c.page)
+    assert.equal(card.match(/<img\b[^>]*\ssrc="([^"]+)"/)?.[1],c.cover)
+    const count = new Set(c.groups.flatMap(g=>g.items)).size
+    const label = card.match(/class="asset-count"[^>]*>([^<]*)</)?.[1].trim()
+    assert.equal(label,`${count} ${count===1 ? 'asset' : 'assets'}`,c.id)
+  }
+}
+
 test('one approved identity per download in static pages and the versioned index', () => {
   const input = bind(fixture())
   const data = stage(input), pages = render(data)
   assert.deepEqual(render(stage(input)),pages)
-  assert.equal(pages.size,1+data.items.length+data.collections.length)
+  assert.equal(pages.size,2+data.items.length+data.collections.length)
+  checkGallery(data,pages)
   const html = [...pages.values()].join('')
   assert.doesNotMatch(html,/undefined|file:\/\/|attachments\/|autoplay/)
   const urls = new Set([...html.matchAll(/href="(https:\/\/github.com\/[^"]+)"/g)].map(m=>m[1]))
@@ -47,17 +68,29 @@ test('one approved identity per download in static pages and the versioned index
     checkPreview(join(root,'catalog/previews',name),name,digest)
 })
 
-test('a sound in two editions has one page and withdrawal also disables both ZIPs', () => {
+test('a shared sound counts once in each collection and withdrawal disables both ZIPs', () => {
   const input = fixture(), r = peep(input)
   const c = structuredClone(input.collections.find(c=>c.id === 'steamboat'))
   const file = r.files[0]
   c.id = 'river-sounds'
-  c.name = 'River sounds'
+  c.name = 'River <sounds> & whistles'
+  c.summary = 'Play <strong>peeps</strong> & blasts.'
+  c.cover = r.context
+  // Sound effects use audio previews. Only the collection cover is an image here.
+  r.preview = 'unused-sound-preview.webp'
   c.groups = [{id:'sounds',label:'Whistles',items:[r.id+'@'+r.version]}]
   c.bundle = {...c.bundle,name:'river-sounds.zip',sha256:'b'.repeat(64),members:{[file.member]:file.sha256}}
   input.collections.push(c)
+  const pending = stage(input)
+  checkGallery(pending,render(pending))
   bind(input)
   const data = stage(input), pages = render(data)
+  checkGallery(data,pages)
+  const gallery = pages.get(base+'collections/')
+  assert.ok(!gallery.includes(r.preview))
+  assert.match(gallery,/River &lt;sounds&gt; &amp; whistles/)
+  assert.match(gallery,/Play &lt;strong&gt;peeps&lt;\/strong&gt; &amp; blasts\./)
+  assert.ok(!gallery.includes(c.name) && !gallery.includes(c.summary))
   const item = data.items.find(a=>a.id === r.id)
   assert.deepEqual(item.collections,['steamboat','river-sounds'])
   for (const collection of data.collections.filter(c=>item.collections.includes(c.id)))
@@ -69,7 +102,9 @@ test('a sound in two editions has one page and withdrawal also disables both ZIP
   assert.equal(changed.items.find(a=>a.id === r.id).page,item.page)
   for (const collection of changed.collections.filter(c=>item.collections.includes(c.id)))
     assert.equal(collection.bundle.url,null)
-  assert.ok(![...render(changed).values()].join('').includes(item.files[0].url))
+  const held = render(changed)
+  checkGallery(changed,held)
+  assert.ok(![...held.values()].join('').includes(item.files[0].url))
 })
 
 test('reject invalid sources, pins, file mappings and bindings with field diagnostics', () => {
@@ -103,6 +138,19 @@ test('reject invalid sources, pins, file mappings and bindings with field diagno
     assert.throws(()=>stage(input),expected)
   }
   assert.throws(()=>catalog(clean,projects,[{tag:'library-999999',path:'old',asset:peep(clean).files[0].name.toUpperCase()}]),/destination/)
+})
+
+test('Pages permits the collections index and rejects an items index', t => {
+  const site = mkdtempSync(join(tmpdir(),'asset-gallery-'))
+  t.after(()=>rmSync(site,{recursive:true,force:true}))
+  const gallery = join(site,'assets/collections')
+  const items = join(site,'assets/items')
+  mkdirSync(gallery,{recursive:true})
+  writeFileSync(join(gallery,'index.html'),'<h1>Collections</h1>')
+  assert.doesNotThrow(()=>checkSize(site))
+  mkdirSync(items)
+  writeFileSync(join(items,'index.html'),'<h1>Items</h1>')
+  assert.throws(()=>checkSize(site),/Unexpected files.*\nassets\/items\/index\.html/)
 })
 
 test('Pages fails closed on unbound downloads, symlinks, disguised media, oversized or undeclared previews', t => {

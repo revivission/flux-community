@@ -259,7 +259,7 @@ function setupLibrary(root) {
     if (location.hash !== fragment && (fragment || location.hash!=='#main')) {
       history.replaceState(null,'',location.href.split('#')[0]+fragment);
     }
-    for (const a of all(document,'[data-collection]')) a.hash = fragment;
+    for (const a of all(document,'a[data-collection]')) a.hash = fragment;
     reset.hidden = !search.value;
     for (const b of types) setPressed(b,b.dataset.kindFilter ? selected.has(b.dataset.kindFilter) : !selected.size);
     for (const b of tagButtons) setPressed(b,tags.has(b.dataset.tag));
@@ -341,9 +341,9 @@ function setupLibrary(root) {
 }
 
 const library = one(document,'#library');
+const back = one(document,'[data-back]');
 if (library) setupLibrary(library);
-else {
-  const back = one(document,'[data-back]');
+else if (back) {
   const from = new URLSearchParams(location.search).get('from');
   const source = all(document,'.collections a').find(a=>a.pathname === '/flux-community/assets/collections/'+from+'/');
   if (source) {
@@ -355,5 +355,13 @@ else {
     if (source) a.search = '?from='+from;
     a.hash = location.hash;
   }
+} else {
+  // Carry a catalog search through the gallery without filtering the covers.
+  const forward = () => {
+    for (const a of all(document,'a[data-collection],.filmstrip a'))
+      a.hash = location.hash === '#main' ? '' : location.hash;
+  };
+  forward();
+  window.addEventListener('hashchange',forward);
 }
 document.documentElement.classList.add('js');

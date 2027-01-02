@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import {filePin,resolveDependencies} from './asset-dependencies.mjs'
 
 export const base = '/flux-community/assets/'
+export const gallery = base + 'collections/'
 export const types = {
   character: 'Characters', scenery: 'Scenery', prop: 'Props', texture: 'Textures',
   'sound-effect': 'Sound effects', template: 'Templates',
@@ -153,7 +154,7 @@ export function catalog(input, projects, prior = []) {
     check(c.schemaVersion === 1 && id(key) && !keys.has(key) && /^[1-9]\d*$/.test(c.edition) &&
       checkProjects(c.projects) && text(c.name) && text(c.summary), key + ' collection, edition or projects')
     keys.add(key)
-    c.page = base + 'collections/' + key + '/'
+    c.page = gallery + key + '/'
     c.cover = media(c.cover)
     const zip = c.bundle
     bind(zip,'collection',key)
