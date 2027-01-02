@@ -7,6 +7,7 @@ import { stageReleaseAssets } from './release-assets.mjs'
 import { stageViewing } from './viewing.mjs'
 import { stageProjects } from './projects.mjs'
 import { stageCharacters } from './characters.mjs'
+import { stagePlayerIdeas } from './roadmap.mjs'
 
 const repo = 'https://github.com/revivission/flux-community'
 const git = (root, ...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' })
@@ -156,6 +157,7 @@ export function build(root, releaseAssets = [], videos = []) {
   stageProjects(root, output, revision)
   if (releaseAssets.length) stageReleaseAssets(output, releaseAssets)
   if (videos.length) stageViewing(output, videos)
+  return revision
 }
 
 if (import.meta.main) {
@@ -163,5 +165,6 @@ if (import.meta.main) {
   if (!Array.isArray(assets)) throw new Error('Expected an array of library downloads')
   const videos = JSON.parse(readFileSync(join(import.meta.dirname, 'videos.json')))
   if (!Array.isArray(videos) || !videos.length) throw new Error('Expected a list of YouTube videos')
-  build(join(import.meta.dirname, '..'), assets, videos)
+  const revision = build(join(import.meta.dirname, '..'), assets, videos)
+  stagePlayerIdeas(join(import.meta.dirname, '../_site/roadmap'), process.env.PLAYER_VOTES, revision)
 }
