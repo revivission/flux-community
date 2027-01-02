@@ -5,6 +5,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
 
 permissions:
   contents: read
@@ -16,7 +18,45 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  player-votes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      discussions: read
+    outputs:
+      counts: ${{ steps.votes.outputs.counts }}
+      unchanged: ${{ steps.votes.outputs.unchanged }}
+    steps:
+      - name: Read player discussion upvotes
+        id: votes
+        if: github.repository == 'revivission/flux-community' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          # Only publish the two counts. An unavailable discussion keeps its link.
+          counts=$(gh api graphql -f query='query {
+            repository(owner:"revivission", name:"flux-community") {
+              ipad: discussion(number:85) { upvoteCount }
+              web: discussion(number:86) { upvoteCount }
+            }
+          }' | jq -ce '.data.repository | {"85": .ipad.upvoteCount, "86": .web.upvoteCount}
+            | with_entries(select(.value | type == "number"))') || counts='{}'
+          echo "counts=$counts" >> "$GITHUB_OUTPUT"
+
+          # A scheduled run can replace a queued push in the concurrency group.
+          # Skip the full build only if this revision is already live too.
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            url=https://revivission.github.io/flux-community/roadmap/player-votes.json
+            if curl -fsS --max-time 15 "$url" | jq -e --argjson counts "$counts" \
+                '.revision == env.GITHUB_SHA and .counts == $counts' >/dev/null; then
+              echo "unchanged=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
   audio-cues:
+    needs: player-votes
+    if: needs.player-votes.outputs.unchanged != 'true'
     name: Audio cue timing
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -35,6 +75,8 @@ jobs:
         run: python3 -I publishing/check_audio_cues.py
 
   build:
+    needs: player-votes
+    if: needs.player-votes.outputs.unchanged != 'true'
     runs-on: ubuntu-latest
     outputs:
       publish: ${{ steps.pages.outputs.publish }}
@@ -49,6 +91,8 @@ jobs:
       - run: npm ci --ignore-scripts --prefix publishing
       - run: npm test --prefix publishing
       - run: npm run build --prefix publishing
+        env:
+          PLAYER_VOTES: ${{ needs.player-votes.outputs.counts }}
 
       - name: Check the Pages publishing source
         id: pages

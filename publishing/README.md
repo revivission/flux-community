@@ -2,6 +2,12 @@
 
 [Community documentation](../.github/workflows/pages.yml) builds the public site on pull requests and every push to `main`. Only a successful build on `main` can deploy, and only when the Pages source is **GitHub Actions**. Pull requests validate without publishing.
 
+## Player discussions on the roadmap
+
+The [roadmap](https://revivission.github.io/flux-community/roadmap/#player-ideas) links to [iPad Player](https://github.com/revivission/flux-community/discussions/85) and [Browser Player](https://github.com/revivission/flux-community/discussions/86). The Pages workflow reads each discussion’s `upvoteCount` on main and checks hourly. On a scheduled run it compares the two totals and the site revision with the published `roadmap/player-votes.json` and skips the site build when they match. GitHub can delay scheduled checks.
+
+The read-only job passes only counts to the publisher. Pull requests, local builds and unavailable counts still show the discussion links. To preview totals locally, set `PLAYER_VOTES='{"85":0,"86":3}'` for the build command. Keep the query in `pages.yml` and the discussion IDs in `roadmap.mjs` together when changing the featured ideas.
+
 ## How a skill reaches the library
 
 1. Add a [skill folder](../skills/README.md#contribute-a-skill) to a pull request. Review everything in the folder, including scripts and embedded media. The build checks the format. Reviewers still need to try the skill and verify reuse rights.
@@ -97,6 +103,8 @@ The build replaces `_site/`. Serve that directory at `/flux-community/` to test 
 [Library 1](https://github.com/revivission/flux-community/releases/tag/library-1) includes the Billboard Marketing show, Mark’s audition and the original examples archive. [Library 2](https://github.com/revivission/flux-community/releases/tag/library-2) includes the earlier demos, the full Quiet Year reading and the Character Stages exercises. [Library 3](https://github.com/revivission/flux-community/releases/tag/library-3) supplies five project pairs including the corrected Second Rain, individual examples and shows, character and skill downloads, and both Callback films with captions.
 
 [Library 4](https://github.com/revivission/flux-community/releases/tag/library-4) supplies the revised `Flux-examples.zip`, `Sideband.fluxshow` and `study-mesh.flux`. Check all three against its [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/library-4/SHA256SUMS). Library 1 keeps the earlier archive with the same filename for existing links.
+
+[Library 5](https://github.com/revivission/flux-community/releases/tag/library-5) adds 18 editable compositions and updates [Flux-examples.zip](https://github.com/revivission/flux-community/releases/download/library-5/Flux-examples.zip) to 108 examples. Verify all 19 files against [SHA256SUMS](https://github.com/revivission/flux-community/releases/download/library-5/SHA256SUMS). Library 4 retains the previous archive, Sideband and the standalone mesh study.
 
 Source files remain in the repository for editing and regression checks. Pages serves the guides, previews and search. The publisher matches staged downloads against [release-assets.json](release-assets.json), rewrites links to the exact release and leaves a small HTML redirect and fallback link at each old path. Scripts and download managers should use the release URL directly.
 
