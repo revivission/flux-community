@@ -2,6 +2,12 @@
 
 [Community documentation](../.github/workflows/pages.yml) builds the public site on pull requests and every push to `main`. Only a successful build on `main` can deploy, and only when the Pages source is **GitHub Actions**. Pull requests validate without publishing.
 
+## Player discussions on the roadmap
+
+The [roadmap](https://revivission.github.io/flux-community/roadmap/#player-ideas) links to [iPad Player](https://github.com/revivission/flux-community/discussions/85) and [Browser Player](https://github.com/revivission/flux-community/discussions/86). The Pages workflow reads each discussion’s `upvoteCount` on main and checks hourly. On a scheduled run it compares the two totals with the published `roadmap/player-votes.json` and skips the site build when they match. GitHub can delay scheduled checks.
+
+The read-only job passes only counts to the publisher. Pull requests, local builds and unavailable counts still show the discussion links. To preview totals locally, set `PLAYER_VOTES='{"85":0,"86":3}'` for the build command. Keep the query in `pages.yml` and the discussion IDs in `roadmap.mjs` together when changing the featured ideas.
+
 ## How a skill reaches the library
 
 1. Add a [skill folder](../skills/README.md#contribute-a-skill) to a pull request. Review everything in the folder, including scripts and embedded media. The build checks the format. Reviewers still need to try the skill and verify reuse rights.
