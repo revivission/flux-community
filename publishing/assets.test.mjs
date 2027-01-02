@@ -271,6 +271,24 @@ test('dependencies resolve across roles in any order and reject missing pins, cy
   assert.throws(()=>catalog(input,projects,prior),/demo binding/)
 })
 
+test('Moorings points to the visible Blend and Transform connections in Glass deck', () => {
+  const data = stage(fixture())
+  const guide = item(data,'moorings').steps.flat().join(' ')
+  const graph = JSON.parse(readFileSync(join(root,'catalog/recipes/steamboat/glass-deck.json'),'utf8'))
+  const stack = graph.patches.filter(p=>p.kind==='Blend').sort((a,b)=>a.position[1]-b.position[1])
+  const middle = stack[1]
+  const right = graph.patches.filter(p=>p.kind==='Transform').sort((a,b)=>b.position[0]-a.position[0])[0]
+  function input(patch, port) {
+    const link = graph.links.find(l=>l.target.id===patch.id && l.target.name===port)
+    return graph.patches.find(p=>p.id===link.source.id)
+  }
+  assert.equal(input(middle,'Layer'),right)
+  assert.match(guide,/middle Blend.*Inspector.*Opacity.*to 0.*rightmost Transform/)
+  for (const [patch,port] of [[middle,'Layer'],[middle,'Base'],[right,'Image'],[right,'X']])
+    assert.ok(guide.includes(input(patch,port).title),port)
+  assert.match(guide,/Image output.*Image input.*Opacity to 1.*Play.*Travel.*Don’t Save/)
+})
+
 test('Steamboat guides start from named files, match app modes and separate character controls', () => {
   const data = stage(bind(fixture()))
   const pages = render(data)

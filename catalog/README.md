@@ -34,9 +34,9 @@ python3 -I publishing/prepare-steamboat.py --cast "$CAST" --output "$work/upload
 (cd "$work/upload" && shasum -a 256 -c SHA256SUMS)
 ```
 
-Expect the individual files listed in the catalog plus `steamboat-v2-collection.zip` and `SHA256SUMS`. The ZIP is 63,013,420 bytes with SHA-256 `87bf970d13977d390074fe910b5e0f163cf0e18921021d4de6f7cfee3f1c07f1`. The [file records](assets/steamboat.json) give the release name, exact size and digest of every individual download. The [collection](collections/steamboat.json) pins every member. The reference ZIP used Python 3.12 with zlib 1.2.12, compression level 4. If compression differs, recover the exact approved archive or reproduce the reviewed environment. Stop on a digest mismatch.
+Expect the individual files listed in the catalog plus `steamboat-v3-collection.zip` and `SHA256SUMS`. The [file records](assets/steamboat.json) give the release name, exact size and digest of every individual download. The [collection record](collections/steamboat.json) gives the ZIP size, SHA-256 and digest of each member. The reference ZIP used Python 3.9.6 with zlib 1.2.12, compression level 4. If compression differs, recover the exact approved archive or reproduce the reviewed environment. Stop on a digest mismatch.
 
-Edition 2 retains the version 1 downloads. The revised offline HTML and Markdown guides use the same instructions as the website, substituting the relative path of each archive member. The packager regenerates the internal checksums. Use the new ZIP and matching SHA256SUMS together.
+Edition 3 retains the version 1 downloads. The Moorings instructions identify the middle Blend and rightmost Transform by their positions and Inspector connections. The offline HTML and Markdown guides use the same steps as the website with paths relative to the extracted folder. Use the new ZIP and matching `SHA256SUMS` together.
 
 - Review rights and credits, then complete the [independent walkthrough](#independent-walkthrough) with a new extraction.
 - Follow the [Community release procedure](../publishing/README.md#publish-downloads-on-github-releases) for the next unused `library-N` prerelease with `--latest=false`. Upload the verified files and checksums. Preserve the previous releases.

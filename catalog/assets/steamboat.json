@@ -993,27 +993,35 @@
       "steps": [
         [
           "Open the shot",
-          "In Flux Editor open a copy of steamboat-v1-glass-deck.flux. You should see Bones behind the rope. If you see the patch canvas, press ⌘E for Play. Below Media Inputs set Perform to 0 and Depth to 1."
+          "Open a copy of steamboat-v1-glass-deck.flux in Flux Editor. If you see the patch canvas, press ⌘E for Play. Keep playback running. Below Media Inputs, set Perform to 0 and Depth to 1. Look for the rope and posts in front of Bones."
         ],
         [
-          "Make room for the rope",
-          "From Play press ⌘E to switch to Edit. Select the Blend named Near glass 014 layer. Set Opacity to 0. Only the posts and rope should disappear."
+          "Find the middle Blend",
+          "Press ⌘E to switch to Edit. Near the lower right, find three Blend patches stacked vertically. Select the middle Blend. In the Inspector, check that Layer comes from Near glass 012 place and Base comes from Bones • placement."
+        ],
+        [
+          "Check the foreground",
+          "Set Opacity on that Blend to 0. Only the rope and posts should disappear. If anything else vanishes, set Opacity back to 1 and check the Layer and Base connections again."
         ],
         [
           "Import the replacement",
-          "Choose File → Import Media… and select steamboat-v1-moorings.png. Click its thumbnail or drag it onto the canvas to create an Image Loader."
+          "Choose File → Import Media… and select steamboat-v1-moorings.png. Click its thumbnail or drag it onto an empty spot on the canvas to create an Image Loader."
+        ],
+        [
+          "Find the moving layer",
+          "Follow the middle Blend’s Layer cable back to the rightmost Transform above the stack. Select it. In the Inspector, Image should come from Mooring lines and X from Near glass 011 motion."
         ],
         [
           "Replace the artwork",
-          "Drag the new Image Loader’s Image output to the Image input of the Transform named Near glass 012 place. This replaces the cable from Mooring lines. Leave the Transform’s output connected."
+          "Drag the new Image Loader’s Image output to that Transform’s Image input. Select the Transform again. Check that Image now shows the imported PNG filename and X still comes from Near glass 011 motion. Leave the Transform’s output connected to the Blend."
         ],
         [
           "Try the movement",
-          "Set Opacity on Near glass 014 layer back to 1. The posts should reappear in front of Bones. Switch to Play with ⌘E. Sweep Travel with Perform at 0 and Depth at 1. The posts move against the bank."
+          "Select the middle Blend and restore Opacity to 1. The posts should reappear. Press ⌘E for Play. Check Perform is 0 and Depth is 1 here, even if Edit showed different values. Move Travel from 0 to 1. The posts and riverbank move in opposite directions while Bones and the deck stay put."
         ],
         [
           "Reset",
-          "Reopen the original Glass deck without saving the edited copy. The original cable and moving shot return."
+          "Reopen the original Glass deck. Choose Don’t Save if asked about the edited copy. Press ⌘P if playback is paused. The original Mooring lines cable and automatic movement should return."
         ]
       ],
       "hint": "Replacing a drawing at the Transform input keeps its motion. In a new scene, use a normal Blend with the scene on Base and the rope on Layer.",

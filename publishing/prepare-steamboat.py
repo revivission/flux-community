@@ -170,11 +170,19 @@ def check_embeds(parts, source):
 
 def prepare(cast, output):
     parts = originals(cast)
-    bundle = json.loads(read(CATALOG, "collections/steamboat.json"))["bundle"]
+    collection = json.loads(read(CATALOG, "collections/steamboat.json"))
+    bundle = collection["bundle"]
+    edition = collection["edition"]
+    if not edition.isdecimal() or bundle["name"] != f"steamboat-v{edition}-collection.zip":
+        raise ValueError("Expected collection filename to match its edition")
     source = json.loads(read(CATALOG, "assets/steamboat.json"))
     check_embeds(parts, source)
-    items = source["items"]
-    files = [f for item in items for f in item["files"]]
+    files = []
+    for item in source["items"]:
+        for f in item["files"]:
+            if not f["name"].startswith(f"steamboat-v{item['version']}-"):
+                raise ValueError("Expected individual filename to match its asset version")
+            files.append(f)
     members = {"steamboat/"+k: sha256(v).hexdigest() for k, v in parts.items()}
     if members != bundle["members"]:
         raise ValueError("Check source revisions for " + str(
@@ -196,7 +204,7 @@ def prepare(cast, output):
     for f in files + [bundle]:
         name = f["name"]
         data = payloads[name]
-        if "/" in name or "\\" in name or not name.startswith(("steamboat-v1-", "steamboat-v2-")):
+        if "/" in name or "\\" in name:
             raise ValueError(name)
         if len(data) != f["bytes"] or sha256(data).hexdigest() != f["sha256"]:
             raise ValueError(f"Release mismatch for {name}. Check sources and zlib before continuing.")
