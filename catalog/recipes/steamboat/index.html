@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steamboat · Revivission Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f0e6;color:#252523;font:16px/1.5 system-ui,sans-serif}
+main,header,footer{width:min(1160px,92%);margin:auto}header{text-align:center;padding:32px 0 14px}
+.flag{display:flex;gap:1rem;align-items:center;justify-content:center;font:bold .77rem/1.4 system-ui;letter-spacing:.24em;text-transform:uppercase}
+.flag:before,.flag:after{content:"";flex:1;border-top:4px double}
+h1,h2,h3{font-family:Georgia,serif;margin:0;line-height:1.05}
+h1{font-size:clamp(2.2rem,9vw,7.8rem);letter-spacing:.04em;text-transform:uppercase;margin:16px 0 12px}
+header p{font:italic 1.2rem/1.4 Georgia,serif;margin:0 0 22px}
+nav{display:flex;justify-content:center;gap:clamp(.8rem,5vw,4.8rem);border-block:1px solid;padding:12px 0}
+a{color:#843627;text-underline-offset:4px;font-weight:640}a:hover{color:#161612}a:focus-visible{outline:3px solid #843627;outline-offset:4px}
+nav a{font-size:.83rem;text-transform:uppercase;text-decoration:none;letter-spacing:.1em}
+section{padding:22px 0 28px}section+section,footer{border-top:4px double}
+h2{font-size:clamp(2.1rem,4.5vw,3rem);margin-bottom:12px}p{margin:.4em 0 1em}
+#cast p,.lead{max-width:78ch}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;margin-top:26px}
+figure{margin:0;display:flex;flex-direction:column}
+img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid #242423}
+h3{font-size:1.7rem;margin:15px 0 5px}.files{margin-top:auto;display:flex;gap:1em;flex-wrap:wrap;align-items:center}
+.files a:first-child{padding:8px 16px;background:#282824;color:#fff9eb;text-decoration:none}
+summary{font-size:.93rem;cursor:pointer}details{margin:0 0 18px}dl{font-size:.93rem}dt{font-weight:bold}dd{margin-left:0;margin-bottom:8px}
+.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.layers img{background:#dad5ca;margin-bottom:6px}.sounds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px}
+audio{width:100%;display:block;margin-top:4px;min-height:40px}footer{padding:24px 0 50px;font-size:.87rem}
+@media(max-width:760px){.grid,.sounds{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr}nav a{font-size:.76rem}.flag{font-size:.64rem}.files{gap:.9em}h1{letter-spacing:0}header p{font-size:1rem}}
+#guides article{max-width:76ch;scroll-margin-top:18px;padding:25px 0;border-bottom:1px solid #aaa399;overflow-wrap:anywhere}
+#guides h4{margin:20px 0 4px}#guides li{margin-bottom:10px}
+#guides article:target h3{color:#913a22}
+.how{display:block;font:600 .95rem system-ui;margin:8px 0 16px}
+nav{flex-wrap:wrap}
+</style></head>
+<body id="top">
+<header>
+<div class="flag">Revivission Studio · Flux</div>
+<h1>Steamboat</h1>
+<p>Willie loses his hat. Bones loses everything.</p>
+<nav><a href="#cast">Cast</a><a href="#glass">Glass panels</a><a href="#effects">Effects</a><a href="#guides">Use in Flux</a></nav>
+</header>
+<main>
+<section id="cast">
+<h2>Meet the cast</h2>
+<p>Choose one path. Load a manual Stage in Editor and connect Number patches to its gesture inputs. For the editable rehearsal or Player loop, leave playback running and set <b>Perform</b> to <b>0</b> to take over or <b>1</b> to resume.</p>
+<div class="grid"><figure><img alt="Little Whistle in rehearsal" src="cast/little-whistle/preview.jpg">
+<h3>Little Whistle</h3><p>The smallest pipe on the boat has the biggest opinion. Pull the ring, pause, then let out a puff.</p><details><summary>Direct Little Whistle</summary><dl><dt>Squash</dt><dd>Squeeze the bellows with Puff at zero.</dd><dt>Bow</dt><dd>Tip the pipe toward the listener.</dd><dt>Pull</dt><dd>Tug the ring down to build pressure.</dd><dt>Puff</dt><dd>Open the mouth and send out a steam cloud.</dd></dl></details>
+<div class="files"><a href="cast/little-whistle/little-whistle.flux">Stage</a><a href="cast/little-whistle/little-whistle-practice.flux">Edit rehearsal</a><a href="cast/little-whistle/little-whistle-practice.fluxpack">Player loop</a></div><a class="how" href="#guide-steamboat-little-whistle">Use in Flux →</a></figure>
+<figure><img alt="Bones in rehearsal" src="cast/bones/preview.jpg">
+<h3>Bones</h3><p>One foot stays planted through the whole dance. Hold the other knee up for a beat before the kick.</p><details><summary>Direct Bones</summary><dl><dt>Step</dt><dd>Tuck the knee halfway, then extend the leg.</dd><dt>Rock</dt><dd>Counterbalance the kick with the rib cage.</dd><dt>Nod</dt><dd>Let the head follow one beat late.</dd><dt>Jaw</dt><dd>Open the grin for the final accent.</dd></dl></details>
+<div class="files"><a href="cast/bones/bones.flux">Stage</a><a href="cast/bones/bones-practice.flux">Edit rehearsal</a><a href="cast/bones/bones-practice.fluxpack">Player loop</a></div><a class="how" href="#guide-steamboat-bones">Use in Flux →</a></figure>
+<figure><img alt="Bones Apart in rehearsal" src="cast/bones-apart/preview.jpg">
+<h3>Bones Apart</h3><p>A sharp noise scatters Bones across the deck. His feet find their way home first. His head takes a detour.</p><details><summary>Direct Bones Apart</summary><dl><dt>Action</dt><dd>Scrub the gag. Stop at 0.45 for flight or 0.63 for the skull on the post.</dd><dt>Track</dt><dd>Slide the near glass. The skull rides the post while the ribs stay on deck.</dd></dl></details>
+<div class="files"><a href="cast/bones-apart/bones-apart.flux">Stage</a><a href="cast/bones-apart/bones-apart-practice.flux">Edit rehearsal</a><a href="cast/bones-apart/bones-apart-practice.fluxpack">Player loop</a></div><a class="how" href="#guide-steamboat-bones-apart">Use in Flux →</a></figure>
+<figure><img alt="Willie at the Wheel in rehearsal" src="cast/willie/preview.jpg">
+<h3>Willie at the Wheel</h3><p>The wheel fights back. Willie checks whether anyone saw his hat fly off.</p><details><summary>Direct Willie at the Wheel</summary><dl><dt>Helm</dt><dd>Turn the wheel with both hands on the spokes.</dd><dt>Nod</dt><dd>Tilt the head and bring the cap with it.</dd><dt>Face</dt><dd>Move from a whistle to a scowl, a sideways glance and a wink.</dd><dt>Cap</dt><dd>Drop the brim over his eyes or float the hat above his ears.</dd></dl></details>
+<div class="files"><a href="cast/willie/willie.flux">Stage</a><a href="cast/willie/willie-practice.flux">Edit rehearsal</a><a href="cast/willie/willie-practice.fluxpack">Player loop</a></div><a class="how" href="#guide-steamboat-willie">Use in Flux →</a></figure></div>
+</section>
+<section id="glass">
+<h2>Set the scene</h2>
+<p class="lead">Open a copy of <a href="glass/glass-deck.flux">Glass deck</a> in Editor. Use Play for the controls. From Play switch to Edit with ⌘E before changing patches or cables. Set Perform and Depth to 0 and sweep Travel. Try again with Depth at 1. Look through Bones’s ribs as the bank moves behind him.</p><a class="how" href="#guide-steamboat-glass-deck">Use in Flux →</a>
+<div class="layers"><div><a href="glass/riverbank.png"><img alt="" src="glass/riverbank.png">Far bank</a><a class="how" href="#guide-steamboat-riverbank">Use in Flux →</a></div>
+<div><a href="glass/deck.png"><img alt="" src="glass/deck.png">Planks and rail</a><a class="how" href="#guide-steamboat-deck">Use in Flux →</a></div>
+<div><a href="glass/wheel-support.png"><img alt="" src="glass/wheel-support.png">Wheel support and ring</a><a class="how" href="#guide-steamboat-wheel-support">Use in Flux →</a></div>
+<div><a href="glass/canopy.png"><img alt="" src="glass/canopy.png">Canopy and bell</a><a class="how" href="#guide-steamboat-canopy">Use in Flux →</a></div>
+<div><a href="glass/moorings.png"><img alt="" src="glass/moorings.png">Rope and posts</a><a class="how" href="#guide-steamboat-moorings">Use in Flux →</a></div>
+<div><a href="glass/print-grain.png"><img alt="" src="glass/print-grain.png">Print grain</a><a class="how" href="#guide-steamboat-print-grain">Use in Flux →</a></div></div>
+</section>
+<section id="effects">
+<h2>Listen to the props</h2>
+<p>Start quietly. The whistle and clatter have sharp attacks. Select a name to open the individual WAV.</p>
+<div class="sounds"><div><a href="effects/wheel-easy.wav">Wheel easy</a><audio controls preload="metadata" aria-label="Wheel easy" src="effects/wheel-easy.wav"></audio><a class="how" href="#guide-steamboat-wheel-easy">Use in Flux →</a></div>
+<div><a href="effects/wheel-tight.wav">Wheel tight</a><audio controls preload="metadata" aria-label="Wheel tight" src="effects/wheel-tight.wav"></audio><a class="how" href="#guide-steamboat-wheel-tight">Use in Flux →</a></div>
+<div><a href="effects/wheel-back.wav">Wheel back</a><audio controls preload="metadata" aria-label="Wheel back" src="effects/wheel-back.wav"></audio><a class="how" href="#guide-steamboat-wheel-back">Use in Flux →</a></div>
+<div><a href="effects/wheel-stop.wav">Wheel stop</a><audio controls preload="metadata" aria-label="Wheel stop" src="effects/wheel-stop.wav"></audio><a class="how" href="#guide-steamboat-wheel-stop">Use in Flux →</a></div>
+<div><a href="effects/cap-pop.wav">Cap pop</a><audio controls preload="metadata" aria-label="Cap pop" src="effects/cap-pop.wav"></audio><a class="how" href="#guide-steamboat-cap-pop">Use in Flux →</a></div>
+<div><a href="effects/valve-sputter.wav">Valve sputter</a><audio controls preload="metadata" aria-label="Valve sputter" src="effects/valve-sputter.wav"></audio><a class="how" href="#guide-steamboat-valve-sputter">Use in Flux →</a></div>
+<div><a href="effects/steam-intake.wav">Steam intake</a><audio controls preload="metadata" aria-label="Steam intake" src="effects/steam-intake.wav"></audio><a class="how" href="#guide-steamboat-steam-intake">Use in Flux →</a></div>
+<div><a href="effects/whistle-blast.wav">Whistle blast</a><audio controls preload="metadata" aria-label="Whistle blast" src="effects/whistle-blast.wav"></audio><a class="how" href="#guide-steamboat-whistle-blast">Use in Flux →</a></div>
+<div><a href="effects/whistle-peep.wav">Whistle peep</a><audio controls preload="metadata" aria-label="Whistle peep" src="effects/whistle-peep.wav"></audio><a class="how" href="#guide-steamboat-whistle-peep">Use in Flux →</a></div>
+<div><a href="effects/bones-scatter.wav">Bones scatter</a><audio controls preload="metadata" aria-label="Bones scatter" src="effects/bones-scatter.wav"></audio><a class="how" href="#guide-steamboat-bones-scatter">Use in Flux →</a></div>
+<div><a href="effects/bones-rejoin.wav">Bones rejoin</a><audio controls preload="metadata" aria-label="Bones rejoin" src="effects/bones-rejoin.wav"></audio><a class="how" href="#guide-steamboat-bones-rejoin">Use in Flux →</a></div></div>
+</section>
+<!-- GUIDES -->
+</main>
+<footer>
+<p><a href="README.md">Casting instructions and credits</a> · <a href="sha256.txt">File checksums</a></p>
+Revivission Studio · Drawn and animated with AI assistance. Inspired by <i>Steamboat Willie</i> (1928) and <i>The Skeleton Dance</i> (1929). See Help → Sample License in Flux.
+</footer>
+</body></html>

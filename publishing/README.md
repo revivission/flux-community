@@ -30,6 +30,10 @@ For an editable scene too large for a single Git file, use a ZIP like [The Next 
 
 The exported library and One More Touch page provide the HTML templates. Include both on a full documentation refresh. Check the staged site size as more projects are added.
 
+## Asset catalog
+
+The [catalog guide](../catalog/README.md) covers contributions, manual use, verification and release recovery. The publisher generates the asset index, the visual Collections gallery at `assets/collections/`, collection and item pages, navigation and sitemap entries before Pagefind. It reads only catalog records and small, pinned WebP and mono MP3 previews. Studio hosts the originals and ZIPs on GitHub Releases and supplies [the catalog receipts](../catalog/receipts.json) after anonymous readback. The final Pages check blocks unassigned downloads. Existing staged library downloads still use [release-assets.json](release-assets.json). The [dependency rules](../catalog/README.md#track-what-a-file-contains) cover nested copies and shared collections. Check the original demo warnings and follow the [withdrawal procedure](../catalog/README.md#recovery-and-retention) before publishing.
+
 ## Character library
 
 The [Character library](https://revivission.github.io/flux-community/characters/) is built from [the original cast](../demos/character-stages/). Each role has one manual Stage, one rehearsal and one matching Player pack. The publishing step adds an optional **Voice** input to a copy of the Stage. The originals and their existing links stay intact. No voice recordings ship in the character files. The **Through** output passes audio on to the scene’s mixer.

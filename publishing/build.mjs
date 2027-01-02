@@ -7,6 +7,7 @@ import { stageReleaseAssets } from './release-assets.mjs'
 import { stageViewing } from './viewing.mjs'
 import { stageProjects } from './projects.mjs'
 import { stageCharacters } from './characters.mjs'
+import { stageAssets } from './assets.mjs'
 import { stagePlayerIdeas } from './roadmap.mjs'
 
 const repo = 'https://github.com/revivission/flux-community'
@@ -157,6 +158,7 @@ export function build(root, releaseAssets = [], videos = []) {
   stageProjects(root, output, revision)
   if (releaseAssets.length) stageReleaseAssets(output, releaseAssets)
   if (videos.length) stageViewing(output, videos)
+  stageAssets(root, output, releaseAssets)
   return revision
 }
 
