@@ -258,6 +258,7 @@ export function render(data, actors = new Set()) {
     pages.set(url, `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · Flux Community</title><link rel="canonical" href="https://revivission.github.io${url}">
+<link rel="icon" href="/flux-community/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${base}catalog.css"><script defer src="${base}catalog.js"></script></head>
 <body${isGallery ? ' class="gallery"' : ''}><a class="skip" href="#main">Skip to content</a>
 <header><a class="brand" href="/flux-community/">${icon('layers')}Flux Community</a>
