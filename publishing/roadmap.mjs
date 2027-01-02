@@ -26,8 +26,8 @@ export function stagePlayerIdeas(directory, raw, revision) {
       <span><b>${name}</b>${total}</span>${detail}</a>`
   })
   const section = `<section aria-labelledby="player-ideas">
-    <h2 id="player-ideas">Which player would you use?</h2>
-    <p>Open a GitHub discussion to upvote an idea or tell us what you’d make.${Object.keys(counts).length ? ' We check upvotes hourly.' : ''}</p>
+    <h2 id="player-ideas">Which player first?</h2>
+    <p>Upvote or comment on GitHub.${Object.keys(counts).length ? ' We check totals hourly.' : ''}</p>
     <div class="player-links">${links.join('')}</div>
   </section>\n`
   const css = `<style>
