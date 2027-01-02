@@ -45,6 +45,14 @@ function checkGallery(data, pages) {
   }
 }
 
+test('every catalog page uses the Community favicon under the Pages project path', () => {
+  assert.match(readFileSync(join(root,'docs/mark.svg'),'utf8'), /<svg\b/)
+  for (const [url,html] of render(stage(fixture()))) {
+    const head = html.split('</head>')[0]
+    assert.ok(head.includes('<link rel="icon" href="/flux-community/mark.svg" type="image/svg+xml">'), url)
+  }
+})
+
 test('one approved identity per download in static pages and the versioned index', () => {
   const input = bind(fixture())
   const data = stage(input), pages = render(data)
